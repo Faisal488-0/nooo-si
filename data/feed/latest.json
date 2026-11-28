@@ -1,7 +1,35 @@
 {
-  "generatedAt": "2026-11-28T07:42:44Z",
-  "total": 217,
+  "generatedAt": "2026-11-28T16:51:14Z",
+  "total": 218,
   "items": [
+    {
+      "id": "20261128-165114-office-9f418967",
+      "createdAt": "2026-11-28T16:51:14Z",
+      "category": "office",
+      "locale": "en",
+      "eyebrow": "Office life",
+      "headline": "Let's make this meeting a recurring meeting.",
+      "body": "Muting myself now. Permanently.",
+      "kicker": "Certified by the Department of No.",
+      "visualPreset": {
+        "background": "zigzag",
+        "palette": "bubblegum",
+        "character": "laptop",
+        "expression": "shocked",
+        "sticker": "NAH",
+        "animation": "wobble",
+        "layout": "left",
+        "seed": 73373
+      },
+      "effect": "zoom",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 8,
+        "reply": 0
+      },
+      "contentHash": "9f41896716222720ea9220d48940b627632aaae2193e0f7fb12edd725dccae0a",
+      "verified": null
+    },
     {
       "id": "20261128-074244-morse-6b567d7e",
       "createdAt": "2026-11-28T07:42:44Z",
@@ -900,34 +928,6 @@
         "reply": 11
       },
       "contentHash": "52b3e480815ee313168a85d64c30f976897935ffb3707ae3a940b6637017548c",
-      "verified": null
-    },
-    {
-      "id": "20261118-130539-office-dda95d80",
-      "createdAt": "2026-11-18T13:05:39Z",
-      "category": "office",
-      "locale": "en",
-      "eyebrow": "Office life",
-      "headline": "Can you train the new intern, the new system, and the new plant?",
-      "body": "Out of office, out of patience, out of here.",
-      "kicker": "Approved by cats everywhere.",
-      "visualPreset": {
-        "background": "dots",
-        "palette": "lime",
-        "character": "mug",
-        "expression": "unbothered",
-        "sticker": "NOPE",
-        "animation": "tilt",
-        "layout": "right",
-        "seed": 66650
-      },
-      "effect": "zoom",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "ask": 11,
-        "reply": 5
-      },
-      "contentHash": "dda95d803bf40e53f54fca9b2fe437a8a44d87870c0e0e23342b09052620d468",
       "verified": null
     }
   ]

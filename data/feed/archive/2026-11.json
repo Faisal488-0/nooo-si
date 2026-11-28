@@ -2,6 +2,34 @@
   "month": "2026-11",
   "items": [
     {
+      "id": "20261128-165114-office-9f418967",
+      "createdAt": "2026-11-28T16:51:14Z",
+      "category": "office",
+      "locale": "en",
+      "eyebrow": "Office life",
+      "headline": "Let's make this meeting a recurring meeting.",
+      "body": "Muting myself now. Permanently.",
+      "kicker": "Certified by the Department of No.",
+      "visualPreset": {
+        "background": "zigzag",
+        "palette": "bubblegum",
+        "character": "laptop",
+        "expression": "shocked",
+        "sticker": "NAH",
+        "animation": "wobble",
+        "layout": "left",
+        "seed": 73373
+      },
+      "effect": "zoom",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 8,
+        "reply": 0
+      },
+      "contentHash": "9f41896716222720ea9220d48940b627632aaae2193e0f7fb12edd725dccae0a",
+      "verified": null
+    },
+    {
       "id": "20261128-074244-morse-6b567d7e",
       "createdAt": "2026-11-28T07:42:44Z",
       "category": "morse",
