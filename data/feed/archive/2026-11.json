@@ -2,6 +2,34 @@
   "month": "2026-11",
   "items": [
     {
+      "id": "20261128-224652-monday-b6ac56d8",
+      "createdAt": "2026-11-28T22:46:52Z",
+      "category": "monday",
+      "locale": "en",
+      "eyebrow": "Monday morning",
+      "headline": "Monday: new week, new goals!",
+      "body": "My body is here. My soul RSVP'd no.",
+      "kicker": "Approved by cats everywhere.",
+      "visualPreset": {
+        "background": "burst",
+        "palette": "grape",
+        "character": "bed",
+        "expression": "smug",
+        "sticker": "HARD NO",
+        "animation": "shake",
+        "layout": "right",
+        "seed": 672990
+      },
+      "effect": "echo",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 6,
+        "reply": 3
+      },
+      "contentHash": "b6ac56d82bb14665bf2174bf812053ee216895b0da7647bc6d907785385f550b",
+      "verified": null
+    },
+    {
       "id": "20261128-165114-office-9f418967",
       "createdAt": "2026-11-28T16:51:14Z",
       "category": "office",
