@@ -2,6 +2,44 @@
   "month": "2026-11",
   "items": [
     {
+      "id": "20261129-214456-photo-3ad512ea",
+      "createdAt": "2026-11-29T21:44:56Z",
+      "category": "photo",
+      "locale": "ar",
+      "eyebrow": null,
+      "headline": "البومة حين تسمع «نعود إلى هذا لاحقًا»:",
+      "body": "أنا أحوم ليلًا. وهذه ليست دائرة. لا.",
+      "kicker": "مختومة ومرفوضة.",
+      "visualPreset": {
+        "background": "checker",
+        "palette": "mint",
+        "character": "printer",
+        "expression": "angry",
+        "sticker": "مستحيل",
+        "animation": "tilt",
+        "layout": "right",
+        "seed": 404728
+      },
+      "effect": "stamp",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "theme": 2
+      },
+      "contentHash": "3ad512eaeb080e2887e0098c6752e89502eaf542f4f0c04375511a32c85f326f",
+      "verified": null,
+      "photo": {
+        "file": "data/feed/img/20261129-214456-ec3cc0b2.jpg",
+        "sourceId": "ec3cc0b2-bc03-48c1-8385-d29fb7a987f5",
+        "theme": "owl",
+        "title": "Brooch in the form of an owl head",
+        "creator": "Castellani",
+        "provider": "met",
+        "license": "cc0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "landingUrl": "https://www.metmuseum.org/art/collection/search/238030"
+      }
+    },
+    {
       "id": "20261129-132002-boss-5ee50557",
       "createdAt": "2026-11-29T13:20:02Z",
       "category": "boss",
