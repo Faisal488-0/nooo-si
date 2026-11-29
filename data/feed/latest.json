@@ -1,7 +1,35 @@
 {
-  "generatedAt": "2026-11-29T03:43:50Z",
-  "total": 220,
+  "generatedAt": "2026-11-29T13:20:02Z",
+  "total": 221,
   "items": [
+    {
+      "id": "20261129-132002-boss-5ee50557",
+      "createdAt": "2026-11-29T13:20:02Z",
+      "category": "boss",
+      "locale": "ar",
+      "eyebrow": "المدير يسأل",
+      "headline": "عدّلها، بس تكون نفسها، بس مختلفة.",
+      "body": "أقدر أسويها، أو أسويها صح، أو أروح البيت. اخترت البيت.",
+      "kicker": "بدون ندم. بس لا.",
+      "visualPreset": {
+        "background": "checker",
+        "palette": "lime",
+        "character": "mug",
+        "expression": "dramatic",
+        "sticker": "لااا!",
+        "animation": "wobble",
+        "layout": "right",
+        "seed": 350611
+      },
+      "effect": "confetti",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 10,
+        "reply": 11
+      },
+      "contentHash": "5ee50557bf039732b67e7776278e819f2e72fd1e600b3dbb0469e484ff363c8d",
+      "verified": null
+    },
     {
       "id": "20261129-034350-global-4acace1b",
       "createdAt": "2026-11-29T03:43:50Z",
@@ -901,34 +929,6 @@
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
         "landingUrl": "https://www.metmuseum.org/art/collection/search/38347"
       }
-    },
-    {
-      "id": "20261119-125908-boss-8ad90394",
-      "createdAt": "2026-11-19T12:59:08Z",
-      "category": "boss",
-      "locale": "en",
-      "eyebrow": "The boss asks",
-      "headline": "Could you just check your email on vacation?",
-      "body": "Unfortunately my capacity is at 100% and my patience is at 3%.",
-      "kicker": "Echo: no… no… no…",
-      "visualPreset": {
-        "background": "burst",
-        "palette": "tomato",
-        "character": "phone",
-        "expression": "unbothered",
-        "sticker": "NOT TODAY",
-        "animation": "pulse",
-        "layout": "left",
-        "seed": 446730
-      },
-      "effect": "zoom",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "ask": 2,
-        "reply": 2
-      },
-      "contentHash": "8ad90394f1c8bd812faddc8ebadfb605d13001f21a6e658a3741dd4d2d280646",
-      "verified": null
     }
   ]
 }

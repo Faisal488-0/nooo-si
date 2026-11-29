@@ -2,6 +2,34 @@
   "month": "2026-11",
   "items": [
     {
+      "id": "20261129-132002-boss-5ee50557",
+      "createdAt": "2026-11-29T13:20:02Z",
+      "category": "boss",
+      "locale": "ar",
+      "eyebrow": "المدير يسأل",
+      "headline": "عدّلها، بس تكون نفسها، بس مختلفة.",
+      "body": "أقدر أسويها، أو أسويها صح، أو أروح البيت. اخترت البيت.",
+      "kicker": "بدون ندم. بس لا.",
+      "visualPreset": {
+        "background": "checker",
+        "palette": "lime",
+        "character": "mug",
+        "expression": "dramatic",
+        "sticker": "لااا!",
+        "animation": "wobble",
+        "layout": "right",
+        "seed": 350611
+      },
+      "effect": "confetti",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 10,
+        "reply": 11
+      },
+      "contentHash": "5ee50557bf039732b67e7776278e819f2e72fd1e600b3dbb0469e484ff363c8d",
+      "verified": null
+    },
+    {
       "id": "20261129-034350-global-4acace1b",
       "createdAt": "2026-11-29T03:43:50Z",
       "category": "global",
