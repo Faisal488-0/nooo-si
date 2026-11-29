@@ -2,6 +2,43 @@
   "month": "2026-11",
   "items": [
     {
+      "id": "20261129-034350-global-4acace1b",
+      "createdAt": "2026-11-29T03:43:50Z",
+      "category": "global",
+      "locale": "en",
+      "eyebrow": null,
+      "headline": "Today's NO comes from Latvian",
+      "body": "One word, zero meetings.",
+      "kicker": "Signed, sealed, declined.",
+      "visualPreset": {
+        "background": "halftone",
+        "palette": "tangerine",
+        "character": "cat",
+        "expression": "sleepy",
+        "sticker": "NOPE",
+        "animation": "float",
+        "layout": "right",
+        "seed": 988287
+      },
+      "effect": "confetti",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "lang": 38,
+        "headline": 2,
+        "reply": 10
+      },
+      "contentHash": "4acace1b76465ddfe42afdb9ac9ae85c7bbcfe0197ce29140869b7b4178d6aa8",
+      "verified": true,
+      "lang": {
+        "id": "lv",
+        "name": "Latvian",
+        "no": "Nē",
+        "translit": "",
+        "dir": "ltr",
+        "sourceUrl": "https://omniglot.com/language/phrases/yesnomaybe.htm"
+      }
+    },
+    {
       "id": "20261128-224652-monday-b6ac56d8",
       "createdAt": "2026-11-28T22:46:52Z",
       "category": "monday",

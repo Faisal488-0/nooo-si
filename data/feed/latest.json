@@ -1,7 +1,44 @@
 {
-  "generatedAt": "2026-11-28T22:46:52Z",
-  "total": 219,
+  "generatedAt": "2026-11-29T03:43:50Z",
+  "total": 220,
   "items": [
+    {
+      "id": "20261129-034350-global-4acace1b",
+      "createdAt": "2026-11-29T03:43:50Z",
+      "category": "global",
+      "locale": "en",
+      "eyebrow": null,
+      "headline": "Today's NO comes from Latvian",
+      "body": "One word, zero meetings.",
+      "kicker": "Signed, sealed, declined.",
+      "visualPreset": {
+        "background": "halftone",
+        "palette": "tangerine",
+        "character": "cat",
+        "expression": "sleepy",
+        "sticker": "NOPE",
+        "animation": "float",
+        "layout": "right",
+        "seed": 988287
+      },
+      "effect": "confetti",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "lang": 38,
+        "headline": 2,
+        "reply": 10
+      },
+      "contentHash": "4acace1b76465ddfe42afdb9ac9ae85c7bbcfe0197ce29140869b7b4178d6aa8",
+      "verified": true,
+      "lang": {
+        "id": "lv",
+        "name": "Latvian",
+        "no": "Nē",
+        "translit": "",
+        "dir": "ltr",
+        "sourceUrl": "https://omniglot.com/language/phrases/yesnomaybe.htm"
+      }
+    },
     {
       "id": "20261128-224652-monday-b6ac56d8",
       "createdAt": "2026-11-28T22:46:52Z",
@@ -892,43 +929,6 @@
       },
       "contentHash": "8ad90394f1c8bd812faddc8ebadfb605d13001f21a6e658a3741dd4d2d280646",
       "verified": null
-    },
-    {
-      "id": "20261119-032241-global-337c30e1",
-      "createdAt": "2026-11-19T03:22:41Z",
-      "category": "global",
-      "locale": "en",
-      "eyebrow": null,
-      "headline": "How to say NO in Japanese",
-      "body": "Perfect for declining a third dessert.",
-      "kicker": "Handle with boundaries.",
-      "visualPreset": {
-        "background": "dots",
-        "palette": "night",
-        "character": "cat",
-        "expression": "shocked",
-        "sticker": "LOL NO",
-        "animation": "shake",
-        "layout": "right",
-        "seed": 887823
-      },
-      "effect": "rain",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "lang": 34,
-        "headline": 0,
-        "reply": 0
-      },
-      "contentHash": "337c30e15d94d003e90a2aa07fca4a419d0e4e3dcaf055e0a1e2752f64ca9497",
-      "verified": true,
-      "lang": {
-        "id": "ja",
-        "name": "Japanese",
-        "no": "いいえ",
-        "translit": "Iie",
-        "dir": "ltr",
-        "sourceUrl": "https://berlitz.com/blog/yes-no-different-languages"
-      }
     }
   ]
 }
