@@ -1,0 +1,33 @@
+{
+  "month": "2026-12",
+  "items": [
+    {
+      "id": "20261201-065056-scifi-e0338b76",
+      "createdAt": "2026-12-01T06:50:56Z",
+      "category": "scifi",
+      "locale": "ar",
+      "eyebrow": "إرسال وارد",
+      "headline": "أرضي: انقلني للدوام آنيًا.",
+      "body": "طلبك دخل ثقب أسود. ما يرجع منه شي.",
+      "kicker": "أرسلها لشخص يحتاجها.",
+      "visualPreset": {
+        "background": "rays",
+        "palette": "night",
+        "character": "ufo",
+        "expression": "unbothered",
+        "sticker": "لااا!",
+        "animation": "wobble",
+        "layout": "right",
+        "seed": 646313
+      },
+      "effect": "rain",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 3,
+        "reply": 13
+      },
+      "contentHash": "e0338b76fe1aca26ec7e9fe5371d08cf328e443cbd34e9b93e9a3efb597f483d",
+      "verified": null
+    }
+  ]
+}

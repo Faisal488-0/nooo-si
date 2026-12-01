@@ -1,7 +1,35 @@
 {
-  "generatedAt": "2026-11-30T15:21:48Z",
-  "total": 224,
+  "generatedAt": "2026-12-01T06:50:56Z",
+  "total": 225,
   "items": [
+    {
+      "id": "20261201-065056-scifi-e0338b76",
+      "createdAt": "2026-12-01T06:50:56Z",
+      "category": "scifi",
+      "locale": "ar",
+      "eyebrow": "إرسال وارد",
+      "headline": "أرضي: انقلني للدوام آنيًا.",
+      "body": "طلبك دخل ثقب أسود. ما يرجع منه شي.",
+      "kicker": "أرسلها لشخص يحتاجها.",
+      "visualPreset": {
+        "background": "rays",
+        "palette": "night",
+        "character": "ufo",
+        "expression": "unbothered",
+        "sticker": "لااا!",
+        "animation": "wobble",
+        "layout": "right",
+        "seed": 646313
+      },
+      "effect": "rain",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 3,
+        "reply": 13
+      },
+      "contentHash": "e0338b76fe1aca26ec7e9fe5371d08cf328e443cbd34e9b93e9a3efb597f483d",
+      "verified": null
+    },
     {
       "id": "20261130-152148-cat-5bf61474",
       "createdAt": "2026-11-30T15:21:48Z",
@@ -901,34 +929,6 @@
         "input": "NAH",
         "output": "01001110 01000001 01001000"
       }
-    },
-    {
-      "id": "20261120-201008-scifi-0ce03196",
-      "createdAt": "2026-11-20T20:10:08Z",
-      "category": "scifi",
-      "locale": "en",
-      "eyebrow": "Incoming transmission",
-      "headline": "Robot: upgrade to Human 2.0?",
-      "body": "Gravity says down. I say no.",
-      "kicker": "Approved by cats everywhere.",
-      "visualPreset": {
-        "background": "zigzag",
-        "palette": "bubblegum",
-        "character": "robot",
-        "expression": "unbothered",
-        "sticker": "NOPE",
-        "animation": "shake",
-        "layout": "center",
-        "seed": 191720
-      },
-      "effect": "none",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "ask": 7,
-        "reply": 14
-      },
-      "contentHash": "0ce03196bdb979ef5b6e8bc617bc33cd63031e04e60589374f316e55b438aaf8",
-      "verified": null
     }
   ]
 }
