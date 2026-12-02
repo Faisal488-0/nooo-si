@@ -1,7 +1,41 @@
 {
-  "generatedAt": "2026-12-01T06:50:56Z",
-  "total": 225,
+  "generatedAt": "2026-12-02T04:25:03Z",
+  "total": 226,
   "items": [
+    {
+      "id": "20261202-042503-binary-e3c9ecae",
+      "createdAt": "2026-12-02T04:25:03Z",
+      "category": "binary",
+      "locale": "en",
+      "eyebrow": null,
+      "headline": "“I SAID NO” for your printer",
+      "body": "Paste it in the group chat and watch the confusion.",
+      "kicker": "Status: NOOO delivered.",
+      "visualPreset": {
+        "background": "zigzag",
+        "palette": "tangerine",
+        "character": "printer",
+        "expression": "smug",
+        "sticker": "DENIED",
+        "animation": "shake",
+        "layout": "center",
+        "seed": 751983
+      },
+      "effect": "none",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "phrase": 8,
+        "headline": 0,
+        "reply": 4
+      },
+      "contentHash": "e3c9ecaefbb07661dec51926b1e337a2ed650ac66b044b9aad0da653f4b4ddc6",
+      "verified": null,
+      "code": {
+        "type": "binary",
+        "input": "I SAID NO",
+        "output": "01001001 00100000 01010011 01000001 01001001 01000100 00100000 01001110 01001111"
+      }
+    },
     {
       "id": "20261201-065056-scifi-e0338b76",
       "createdAt": "2026-12-01T06:50:56Z",
@@ -894,40 +928,6 @@
         "type": "morse",
         "input": "NOT TODAY",
         "output": "-. --- - / - --- -.. .- -.--"
-      }
-    },
-    {
-      "id": "20261121-012910-binary-b89385b5",
-      "createdAt": "2026-11-21T01:29:10Z",
-      "category": "binary",
-      "locale": "en",
-      "eyebrow": null,
-      "headline": "How a computer says “NAH”",
-      "body": "Tape it to your smart fridge.",
-      "kicker": "Fresh NO, baked this hour.",
-      "visualPreset": {
-        "background": "burst",
-        "palette": "tomato",
-        "character": "toaster",
-        "expression": "shocked",
-        "sticker": "NOT TODAY",
-        "animation": "tilt",
-        "layout": "left",
-        "seed": 490733
-      },
-      "effect": "none",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "phrase": 5,
-        "headline": 1,
-        "reply": 1
-      },
-      "contentHash": "b89385b5bd4b48093c97caf62daadd21efa18a24465cca3b0994dfda30da5fd3",
-      "verified": null,
-      "code": {
-        "type": "binary",
-        "input": "NAH",
-        "output": "01001110 01000001 01001000"
       }
     }
   ]

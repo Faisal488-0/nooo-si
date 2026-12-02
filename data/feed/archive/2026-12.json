@@ -2,6 +2,40 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261202-042503-binary-e3c9ecae",
+      "createdAt": "2026-12-02T04:25:03Z",
+      "category": "binary",
+      "locale": "en",
+      "eyebrow": null,
+      "headline": "“I SAID NO” for your printer",
+      "body": "Paste it in the group chat and watch the confusion.",
+      "kicker": "Status: NOOO delivered.",
+      "visualPreset": {
+        "background": "zigzag",
+        "palette": "tangerine",
+        "character": "printer",
+        "expression": "smug",
+        "sticker": "DENIED",
+        "animation": "shake",
+        "layout": "center",
+        "seed": 751983
+      },
+      "effect": "none",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "phrase": 8,
+        "headline": 0,
+        "reply": 4
+      },
+      "contentHash": "e3c9ecaefbb07661dec51926b1e337a2ed650ac66b044b9aad0da653f4b4ddc6",
+      "verified": null,
+      "code": {
+        "type": "binary",
+        "input": "I SAID NO",
+        "output": "01001001 00100000 01010011 01000001 01001001 01000100 00100000 01001110 01001111"
+      }
+    },
+    {
       "id": "20261201-065056-scifi-e0338b76",
       "createdAt": "2026-12-01T06:50:56Z",
       "category": "scifi",
