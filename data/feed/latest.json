@@ -1,7 +1,41 @@
 {
-  "generatedAt": "2026-12-02T04:25:03Z",
-  "total": 226,
+  "generatedAt": "2026-12-03T04:57:39Z",
+  "total": 227,
   "items": [
+    {
+      "id": "20261203-045739-morse-74026495",
+      "createdAt": "2026-12-03T04:57:39Z",
+      "category": "morse",
+      "locale": "ar",
+      "eyebrow": null,
+      "headline": "«NOT TODAY» بشفرة مورس",
+      "body": "كانوا يرسلونها من السفن. الحين دورك.",
+      "kicker": "أرسلها لشخص يحتاجها.",
+      "visualPreset": {
+        "background": "checker",
+        "palette": "grape",
+        "character": "ufo",
+        "expression": "sleepy",
+        "sticker": "مو اليوم",
+        "animation": "wobble",
+        "layout": "center",
+        "seed": 536267
+      },
+      "effect": "zoom",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "phrase": 2,
+        "headline": 0,
+        "reply": 4
+      },
+      "contentHash": "7402649533158c451b09620638b1a6faa03f85d7740164309812e0b7de8561e1",
+      "verified": null,
+      "code": {
+        "type": "morse",
+        "input": "NOT TODAY",
+        "output": "-. --- - / - --- -.. .- -.--"
+      }
+    },
     {
       "id": "20261202-042503-binary-e3c9ecae",
       "createdAt": "2026-12-02T04:25:03Z",
@@ -894,40 +928,6 @@
         "license": "cc0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
         "landingUrl": "https://www.metmuseum.org/art/collection/search/318999"
-      }
-    },
-    {
-      "id": "20261121-094451-morse-026b7532",
-      "createdAt": "2026-11-21T09:44:51Z",
-      "category": "morse",
-      "locale": "en",
-      "eyebrow": null,
-      "headline": "Blink “NOT TODAY” with a flashlight",
-      "body": "Perfect for refusing in total silence.",
-      "kicker": "Approved by cats everywhere.",
-      "visualPreset": {
-        "background": "checker",
-        "palette": "tangerine",
-        "character": "phone",
-        "expression": "shocked",
-        "sticker": "LOL NO",
-        "animation": "pop",
-        "layout": "right",
-        "seed": 816859
-      },
-      "effect": "glitch",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "phrase": 2,
-        "headline": 2,
-        "reply": 5
-      },
-      "contentHash": "026b75321f904f0835cfb794adf5c19dbfbf8647dbec912f34dddf54541ea996",
-      "verified": null,
-      "code": {
-        "type": "morse",
-        "input": "NOT TODAY",
-        "output": "-. --- - / - --- -.. .- -.--"
       }
     }
   ]

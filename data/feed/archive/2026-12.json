@@ -2,6 +2,40 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261203-045739-morse-74026495",
+      "createdAt": "2026-12-03T04:57:39Z",
+      "category": "morse",
+      "locale": "ar",
+      "eyebrow": null,
+      "headline": "«NOT TODAY» بشفرة مورس",
+      "body": "كانوا يرسلونها من السفن. الحين دورك.",
+      "kicker": "أرسلها لشخص يحتاجها.",
+      "visualPreset": {
+        "background": "checker",
+        "palette": "grape",
+        "character": "ufo",
+        "expression": "sleepy",
+        "sticker": "مو اليوم",
+        "animation": "wobble",
+        "layout": "center",
+        "seed": 536267
+      },
+      "effect": "zoom",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "phrase": 2,
+        "headline": 0,
+        "reply": 4
+      },
+      "contentHash": "7402649533158c451b09620638b1a6faa03f85d7740164309812e0b7de8561e1",
+      "verified": null,
+      "code": {
+        "type": "morse",
+        "input": "NOT TODAY",
+        "output": "-. --- - / - --- -.. .- -.--"
+      }
+    },
+    {
       "id": "20261202-042503-binary-e3c9ecae",
       "createdAt": "2026-12-02T04:25:03Z",
       "category": "binary",
