@@ -2,6 +2,34 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261211-145836-monday-5213ad5f",
+      "createdAt": "2026-12-11T14:58:36Z",
+      "category": "monday",
+      "locale": "ar",
+      "eyebrow": "صباح أول يوم دوام",
+      "headline": "تطبيق النادي: سلسلتك الأسبوعية تبدأ الحين!",
+      "body": "صحّوني يوم الثلاثاء.",
+      "kicker": "معتمدة من وزارة «لا».",
+      "visualPreset": {
+        "background": "dots",
+        "palette": "cyan",
+        "character": "mug",
+        "expression": "smug",
+        "sticker": "لا.",
+        "animation": "bounce",
+        "layout": "center",
+        "seed": 767938
+      },
+      "effect": "glitch",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 10,
+        "reply": 13
+      },
+      "contentHash": "5213ad5f3b7f5c738f00f88668116b158b04dedaf204262c9571d16d590e69d2",
+      "verified": null
+    },
+    {
       "id": "20261211-000442-photo-f4fea62a",
       "createdAt": "2026-12-11T00:04:42Z",
       "category": "photo",

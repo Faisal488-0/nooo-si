@@ -1,7 +1,35 @@
 {
-  "generatedAt": "2026-12-11T00:04:42Z",
-  "total": 228,
+  "generatedAt": "2026-12-11T14:58:36Z",
+  "total": 229,
   "items": [
+    {
+      "id": "20261211-145836-monday-5213ad5f",
+      "createdAt": "2026-12-11T14:58:36Z",
+      "category": "monday",
+      "locale": "ar",
+      "eyebrow": "صباح أول يوم دوام",
+      "headline": "تطبيق النادي: سلسلتك الأسبوعية تبدأ الحين!",
+      "body": "صحّوني يوم الثلاثاء.",
+      "kicker": "معتمدة من وزارة «لا».",
+      "visualPreset": {
+        "background": "dots",
+        "palette": "cyan",
+        "character": "mug",
+        "expression": "smug",
+        "sticker": "لا.",
+        "animation": "bounce",
+        "layout": "center",
+        "seed": 767938
+      },
+      "effect": "glitch",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 10,
+        "reply": 13
+      },
+      "contentHash": "5213ad5f3b7f5c738f00f88668116b158b04dedaf204262c9571d16d590e69d2",
+      "verified": null
+    },
     {
       "id": "20261211-000442-photo-f4fea62a",
       "createdAt": "2026-12-11T00:04:42Z",
@@ -901,34 +929,6 @@
         "dir": "ltr",
         "sourceUrl": "https://omniglot.com/language/phrases/yesnomaybe.htm"
       }
-    },
-    {
-      "id": "20261121-231118-monday-2bd0164d",
-      "createdAt": "2026-11-21T23:11:18Z",
-      "category": "monday",
-      "locale": "en",
-      "eyebrow": "Monday morning",
-      "headline": "Alarm: it's 6:00 AM. Monday.",
-      "body": "No — and I'm saying it in pajamas.",
-      "kicker": "Handle with boundaries.",
-      "visualPreset": {
-        "background": "halftone",
-        "palette": "grape",
-        "character": "ghost",
-        "expression": "dramatic",
-        "sticker": "NAH",
-        "animation": "pop",
-        "layout": "center",
-        "seed": 72060
-      },
-      "effect": "echo",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "ask": 0,
-        "reply": 11
-      },
-      "contentHash": "2bd0164d2e5f15fafe421983b6253869f3e76855094ca73c724ee99c10b55918",
-      "verified": null
     }
   ]
 }
