@@ -1,7 +1,45 @@
 {
-  "generatedAt": "2026-12-03T04:57:39Z",
-  "total": 227,
+  "generatedAt": "2026-12-11T00:04:42Z",
+  "total": 228,
   "items": [
+    {
+      "id": "20261211-000442-photo-f4fea62a",
+      "createdAt": "2026-12-11T00:04:42Z",
+      "category": "photo",
+      "locale": "en",
+      "eyebrow": null,
+      "headline": "Horse asked to wear the tiny hat:",
+      "body": "I have dignity. Small, but it exists. No.",
+      "kicker": "Refusal level: legendary.",
+      "visualPreset": {
+        "background": "halftone",
+        "palette": "tomato",
+        "character": "laptop",
+        "expression": "angry",
+        "sticker": "DENIED",
+        "animation": "bounce",
+        "layout": "left",
+        "seed": 793131
+      },
+      "effect": "stamp",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "theme": 3
+      },
+      "contentHash": "f4fea62a9952c72dd2a6c58f80b11920957f64a3032f5aa6e044e84b6b185f87",
+      "verified": null,
+      "photo": {
+        "file": "data/feed/img/20261211-000442-0e1fbbcc.jpg",
+        "sourceId": "0e1fbbcc-07ea-43e9-9c81-463a231e9b03",
+        "theme": "horse",
+        "title": "Head from a figure of a horse",
+        "creator": "",
+        "provider": "met",
+        "license": "cc0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "landingUrl": "https://www.metmuseum.org/art/collection/search/569683"
+      }
+    },
     {
       "id": "20261203-045739-morse-74026495",
       "createdAt": "2026-12-03T04:57:39Z",
@@ -891,44 +929,6 @@
       },
       "contentHash": "2bd0164d2e5f15fafe421983b6253869f3e76855094ca73c724ee99c10b55918",
       "verified": null
-    },
-    {
-      "id": "20261121-173007-photo-01be0745",
-      "createdAt": "2026-11-21T17:30:07Z",
-      "category": "photo",
-      "locale": "en",
-      "eyebrow": null,
-      "headline": "Dog when you say 'not now':",
-      "body": "'Not now' is a language I don't speak. No.",
-      "kicker": "The next NO arrives next hour.",
-      "visualPreset": {
-        "background": "rays",
-        "palette": "lemon",
-        "character": "mug",
-        "expression": "smug",
-        "sticker": "NOT TODAY",
-        "animation": "float",
-        "layout": "left",
-        "seed": 225554
-      },
-      "effect": "stamp",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "theme": 1
-      },
-      "contentHash": "01be07455aae1de7031257c8a70ca0b1a0633d9b720968fd6c4d11a0b12b69f8",
-      "verified": null,
-      "photo": {
-        "file": "data/feed/img/20261121-173007-a2731672.jpg",
-        "sourceId": "a2731672-e4a5-4e3c-b1c2-1df16592d1fc",
-        "theme": "dog",
-        "title": "Snarling dog",
-        "creator": "Colima artist(s)",
-        "provider": "met",
-        "license": "cc0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "landingUrl": "https://www.metmuseum.org/art/collection/search/318999"
-      }
     }
   ]
 }
