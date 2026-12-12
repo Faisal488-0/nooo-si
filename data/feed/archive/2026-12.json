@@ -2,6 +2,43 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261212-074110-global-4d7f0b0e",
+      "createdAt": "2026-12-12T07:41:10Z",
+      "category": "global",
+      "locale": "ar",
+      "eyebrow": null,
+      "headline": "لا اليوم جاية من المنغولية",
+      "body": "نصيحة سفر: تعلّمها قبل «نعم».",
+      "kicker": "مستوى الرفض: أسطوري.",
+      "visualPreset": {
+        "background": "grid",
+        "palette": "tangerine",
+        "character": "cat",
+        "expression": "dramatic",
+        "sticker": "مرفوض",
+        "animation": "pop",
+        "layout": "right",
+        "seed": 249412
+      },
+      "effect": "confetti",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "lang": 43,
+        "headline": 2,
+        "reply": 8
+      },
+      "contentHash": "4d7f0b0e51cfdb9d4a5b4382d49ad9f539f6175d274bdaaab9df0548d7310790",
+      "verified": true,
+      "lang": {
+        "id": "mn",
+        "name": "المنغولية",
+        "no": "Үгүй",
+        "translit": "Ügüi",
+        "dir": "ltr",
+        "sourceUrl": "https://berlitz.com/blog/yes-no-different-languages"
+      }
+    },
+    {
       "id": "20261211-145836-monday-5213ad5f",
       "createdAt": "2026-12-11T14:58:36Z",
       "category": "monday",

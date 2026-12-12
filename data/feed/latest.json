@@ -1,7 +1,44 @@
 {
-  "generatedAt": "2026-12-11T14:58:36Z",
-  "total": 229,
+  "generatedAt": "2026-12-12T07:41:10Z",
+  "total": 230,
   "items": [
+    {
+      "id": "20261212-074110-global-4d7f0b0e",
+      "createdAt": "2026-12-12T07:41:10Z",
+      "category": "global",
+      "locale": "ar",
+      "eyebrow": null,
+      "headline": "لا اليوم جاية من المنغولية",
+      "body": "نصيحة سفر: تعلّمها قبل «نعم».",
+      "kicker": "مستوى الرفض: أسطوري.",
+      "visualPreset": {
+        "background": "grid",
+        "palette": "tangerine",
+        "character": "cat",
+        "expression": "dramatic",
+        "sticker": "مرفوض",
+        "animation": "pop",
+        "layout": "right",
+        "seed": 249412
+      },
+      "effect": "confetti",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "lang": 43,
+        "headline": 2,
+        "reply": 8
+      },
+      "contentHash": "4d7f0b0e51cfdb9d4a5b4382d49ad9f539f6175d274bdaaab9df0548d7310790",
+      "verified": true,
+      "lang": {
+        "id": "mn",
+        "name": "المنغولية",
+        "no": "Үгүй",
+        "translit": "Ügüi",
+        "dir": "ltr",
+        "sourceUrl": "https://berlitz.com/blog/yes-no-different-languages"
+      }
+    },
     {
       "id": "20261211-145836-monday-5213ad5f",
       "createdAt": "2026-12-11T14:58:36Z",
@@ -892,43 +929,6 @@
       },
       "contentHash": "544cd71049281f59deadd8621050a59086b2407ba66735ebb0bfee14850a67b8",
       "verified": null
-    },
-    {
-      "id": "20261122-030746-global-6feab7db",
-      "createdAt": "2026-11-22T03:07:46Z",
-      "category": "global",
-      "locale": "ar",
-      "eyebrow": null,
-      "headline": "كيف تقول «لا» بـاليوروبا",
-      "body": "قلها بطء عشان دراما زيادة.",
-      "kicker": "مختومة ومرفوضة.",
-      "visualPreset": {
-        "background": "space",
-        "palette": "cyan",
-        "character": "heart",
-        "expression": "dramatic",
-        "sticker": "مو اليوم",
-        "animation": "tilt",
-        "layout": "right",
-        "seed": 332164
-      },
-      "effect": "confetti",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "lang": 69,
-        "headline": 0,
-        "reply": 3
-      },
-      "contentHash": "6feab7db40379ce77ccc06f3ee26b03926365c29b1a56b5475cb0b8a06580d44",
-      "verified": true,
-      "lang": {
-        "id": "yo",
-        "name": "اليوروبا",
-        "no": "Rárá",
-        "translit": "",
-        "dir": "ltr",
-        "sourceUrl": "https://omniglot.com/language/phrases/yesnomaybe.htm"
-      }
     }
   ]
 }
