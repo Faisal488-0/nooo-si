@@ -1,7 +1,35 @@
 {
-  "generatedAt": "2026-12-13T00:02:11Z",
-  "total": 231,
+  "generatedAt": "2026-12-13T13:21:57Z",
+  "total": 232,
   "items": [
+    {
+      "id": "20261213-132157-friends-784e8406",
+      "createdAt": "2026-12-13T13:21:57Z",
+      "category": "friends",
+      "locale": "en",
+      "eyebrow": "Your friend asks",
+      "headline": "Can I borrow some money? I'll pay you back… eventually.",
+      "body": "That's a group-chat no. Everyone agrees.",
+      "kicker": "Copy. Paste. Decline.",
+      "visualPreset": {
+        "background": "checker",
+        "palette": "cyan",
+        "character": "cactus",
+        "expression": "dramatic",
+        "sticker": "NEVER",
+        "animation": "float",
+        "layout": "left",
+        "seed": 166312
+      },
+      "effect": "confetti",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 0,
+        "reply": 8
+      },
+      "contentHash": "784e8406a1382fa4d0b102f9b26a49e8de0ae6a7fc6fedaaecea86ce5f562055",
+      "verified": null
+    },
     {
       "id": "20261213-000211-boss-23ea9af0",
       "createdAt": "2026-12-13T00:02:11Z",
@@ -900,34 +928,6 @@
         "reply": 0
       },
       "contentHash": "5ac7adf2d74154e3f0220dc315d4402ce48f9c37d9e56dd8b77e8c82fc9fd4fe",
-      "verified": null
-    },
-    {
-      "id": "20261122-183215-friends-36cb0aa3",
-      "createdAt": "2026-11-22T18:32:15Z",
-      "category": "friends",
-      "locale": "en",
-      "eyebrow": "Your friend asks",
-      "headline": "Let's start a business. You fund it.",
-      "body": "My battery is at 2%, and so is my willingness.",
-      "kicker": "Side effects: inner peace.",
-      "visualPreset": {
-        "background": "stripes",
-        "palette": "bubblegum",
-        "character": "mug",
-        "expression": "shocked",
-        "sticker": "LOL NO",
-        "animation": "tilt",
-        "layout": "left",
-        "seed": 387558
-      },
-      "effect": "glitch",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "ask": 5,
-        "reply": 13
-      },
-      "contentHash": "36cb0aa3ae9f0a99609535738c345914f4b0ae4087765093e92d570c00e8f099",
       "verified": null
     }
   ]

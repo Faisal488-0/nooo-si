@@ -2,6 +2,34 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261213-132157-friends-784e8406",
+      "createdAt": "2026-12-13T13:21:57Z",
+      "category": "friends",
+      "locale": "en",
+      "eyebrow": "Your friend asks",
+      "headline": "Can I borrow some money? I'll pay you back… eventually.",
+      "body": "That's a group-chat no. Everyone agrees.",
+      "kicker": "Copy. Paste. Decline.",
+      "visualPreset": {
+        "background": "checker",
+        "palette": "cyan",
+        "character": "cactus",
+        "expression": "dramatic",
+        "sticker": "NEVER",
+        "animation": "float",
+        "layout": "left",
+        "seed": 166312
+      },
+      "effect": "confetti",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 0,
+        "reply": 8
+      },
+      "contentHash": "784e8406a1382fa4d0b102f9b26a49e8de0ae6a7fc6fedaaecea86ce5f562055",
+      "verified": null
+    },
+    {
       "id": "20261213-000211-boss-23ea9af0",
       "createdAt": "2026-12-13T00:02:11Z",
       "category": "boss",
