@@ -2,6 +2,34 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261213-000211-boss-23ea9af0",
+      "createdAt": "2026-12-13T00:02:11Z",
+      "category": "boss",
+      "locale": "en",
+      "eyebrow": "The boss asks",
+      "headline": "Let's do a quick Saturday sync.",
+      "body": "My out-of-office was consulted. It also said no.",
+      "kicker": "Fresh NO, baked this hour.",
+      "visualPreset": {
+        "background": "rays",
+        "palette": "mint",
+        "character": "mug",
+        "expression": "smug",
+        "sticker": "NOOO!",
+        "animation": "tilt",
+        "layout": "left",
+        "seed": 989540
+      },
+      "effect": "echo",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 4,
+        "reply": 10
+      },
+      "contentHash": "23ea9af07afa57cc0e946172800125d311b25ef219d65712ec289a56002fdb2d",
+      "verified": null
+    },
+    {
       "id": "20261212-074110-global-4d7f0b0e",
       "createdAt": "2026-12-12T07:41:10Z",
       "category": "global",

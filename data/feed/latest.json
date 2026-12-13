@@ -1,7 +1,35 @@
 {
-  "generatedAt": "2026-12-12T07:41:10Z",
-  "total": 230,
+  "generatedAt": "2026-12-13T00:02:11Z",
+  "total": 231,
   "items": [
+    {
+      "id": "20261213-000211-boss-23ea9af0",
+      "createdAt": "2026-12-13T00:02:11Z",
+      "category": "boss",
+      "locale": "en",
+      "eyebrow": "The boss asks",
+      "headline": "Let's do a quick Saturday sync.",
+      "body": "My out-of-office was consulted. It also said no.",
+      "kicker": "Fresh NO, baked this hour.",
+      "visualPreset": {
+        "background": "rays",
+        "palette": "mint",
+        "character": "mug",
+        "expression": "smug",
+        "sticker": "NOOO!",
+        "animation": "tilt",
+        "layout": "left",
+        "seed": 989540
+      },
+      "effect": "echo",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 4,
+        "reply": 10
+      },
+      "contentHash": "23ea9af07afa57cc0e946172800125d311b25ef219d65712ec289a56002fdb2d",
+      "verified": null
+    },
     {
       "id": "20261212-074110-global-4d7f0b0e",
       "createdAt": "2026-12-12T07:41:10Z",
@@ -900,34 +928,6 @@
         "reply": 13
       },
       "contentHash": "36cb0aa3ae9f0a99609535738c345914f4b0ae4087765093e92d570c00e8f099",
-      "verified": null
-    },
-    {
-      "id": "20261122-111603-boss-544cd710",
-      "createdAt": "2026-11-22T11:16:03Z",
-      "category": "boss",
-      "locale": "ar",
-      "eyebrow": "المدير يسأل",
-      "headline": "ابدأ شغل الأسبوع الجاي من الويكند.",
-      "body": "ودّي، بس مسائي حاجزني قبلك.",
-      "kicker": "معتمدة من قطط العالم.",
-      "visualPreset": {
-        "background": "checker",
-        "palette": "lemon",
-        "character": "boss",
-        "expression": "angry",
-        "sticker": "لااا!",
-        "animation": "float",
-        "layout": "right",
-        "seed": 171205
-      },
-      "effect": "rain",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "ask": 12,
-        "reply": 1
-      },
-      "contentHash": "544cd71049281f59deadd8621050a59086b2407ba66735ebb0bfee14850a67b8",
       "verified": null
     }
   ]
