@@ -2,6 +2,44 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261214-223006-photo-38f0daf2",
+      "createdAt": "2026-12-14T22:30:06Z",
+      "category": "photo",
+      "locale": "ar",
+      "eyebrow": null,
+      "headline": "الأسد مدعوًّا ليوم بناء الفريق:",
+      "body": "فريقي نائم. نحن نبني القيلولة. لا.",
+      "kicker": "«لا» طازجة، مخبوزة هالساعة.",
+      "visualPreset": {
+        "background": "dots",
+        "palette": "cyan",
+        "character": "printer",
+        "expression": "sleepy",
+        "sticker": "انسى",
+        "animation": "shake",
+        "layout": "center",
+        "seed": 472796
+      },
+      "effect": "glitch",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "theme": 4
+      },
+      "contentHash": "38f0daf294985f9e89c26596b99faedba373dc0047da6dbae2158633bebae187",
+      "verified": null,
+      "photo": {
+        "file": "data/feed/img/20261214-223006-5892f440.jpg",
+        "sourceId": "5892f440-c218-4aac-b83f-a0d2c788fb6d",
+        "theme": "lion",
+        "title": "Pendant in the form of a lion's head",
+        "creator": "",
+        "provider": "met",
+        "license": "cc0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "landingUrl": "https://www.metmuseum.org/art/collection/search/248815"
+      }
+    },
+    {
       "id": "20261214-050125-relationship-7d18a71f",
       "createdAt": "2026-12-14T05:01:25Z",
       "category": "relationship",
