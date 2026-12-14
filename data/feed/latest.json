@@ -1,7 +1,35 @@
 {
-  "generatedAt": "2026-12-13T13:21:57Z",
-  "total": 232,
+  "generatedAt": "2026-12-14T05:01:25Z",
+  "total": 233,
   "items": [
+    {
+      "id": "20261214-050125-relationship-7d18a71f",
+      "createdAt": "2026-12-14T05:01:25Z",
+      "category": "relationship",
+      "locale": "en",
+      "eyebrow": "Your partner asks",
+      "headline": "Can I check your phone?",
+      "body": "Saying no to this is saying yes to us lasting.",
+      "kicker": "The next NO arrives next hour.",
+      "visualPreset": {
+        "background": "grid",
+        "palette": "bubblegum",
+        "character": "ghost",
+        "expression": "angry",
+        "sticker": "NOPE",
+        "animation": "tilt",
+        "layout": "left",
+        "seed": 739222
+      },
+      "effect": "glitch",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 0,
+        "reply": 10
+      },
+      "contentHash": "7d18a71f8e7994c8ef499d3a657ee987bdf4181951ff13ff8f980408c7e6a3fa",
+      "verified": null
+    },
     {
       "id": "20261213-132157-friends-784e8406",
       "createdAt": "2026-12-13T13:21:57Z",
@@ -900,34 +928,6 @@
         "reply": 6
       },
       "contentHash": "847263b3bb867fd01d70c5bdd3cc59ac74b0d89b5e4f05f173a73fabf9aaa1e8",
-      "verified": null
-    },
-    {
-      "id": "20261123-001713-relationship-5ac7adf2",
-      "createdAt": "2026-11-23T00:17:13Z",
-      "category": "relationship",
-      "locale": "ar",
-      "eyebrow": "الشريك يطلب",
-      "headline": "نسوي وشم متطابق في ثالث موعد؟",
-      "body": "أهتم فيك، وجوابي برضو لا.",
-      "kicker": "قيلت «لا» وعاد السلام.",
-      "visualPreset": {
-        "background": "burst",
-        "palette": "mint",
-        "character": "ghost",
-        "expression": "dramatic",
-        "sticker": "انسى",
-        "animation": "shake",
-        "layout": "right",
-        "seed": 107827
-      },
-      "effect": "glitch",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "ask": 10,
-        "reply": 0
-      },
-      "contentHash": "5ac7adf2d74154e3f0220dc315d4402ce48f9c37d9e56dd8b77e8c82fc9fd4fe",
       "verified": null
     }
   ]

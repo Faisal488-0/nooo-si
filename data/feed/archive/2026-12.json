@@ -2,6 +2,34 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261214-050125-relationship-7d18a71f",
+      "createdAt": "2026-12-14T05:01:25Z",
+      "category": "relationship",
+      "locale": "en",
+      "eyebrow": "Your partner asks",
+      "headline": "Can I check your phone?",
+      "body": "Saying no to this is saying yes to us lasting.",
+      "kicker": "The next NO arrives next hour.",
+      "visualPreset": {
+        "background": "grid",
+        "palette": "bubblegum",
+        "character": "ghost",
+        "expression": "angry",
+        "sticker": "NOPE",
+        "animation": "tilt",
+        "layout": "left",
+        "seed": 739222
+      },
+      "effect": "glitch",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 0,
+        "reply": 10
+      },
+      "contentHash": "7d18a71f8e7994c8ef499d3a657ee987bdf4181951ff13ff8f980408c7e6a3fa",
+      "verified": null
+    },
+    {
       "id": "20261213-132157-friends-784e8406",
       "createdAt": "2026-12-13T13:21:57Z",
       "category": "friends",
