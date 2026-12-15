@@ -2,6 +2,34 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261215-164512-scifi-1afa1818",
+      "createdAt": "2026-12-15T16:45:12Z",
+      "category": "scifi",
+      "locale": "en",
+      "eyebrow": "Incoming transmission",
+      "headline": "Moon: can you cover my night shift?",
+      "body": "The stars aligned to spell N-O.",
+      "kicker": "Status: NOOO delivered.",
+      "visualPreset": {
+        "background": "zigzag",
+        "palette": "mint",
+        "character": "planet",
+        "expression": "dramatic",
+        "sticker": "NOOO!",
+        "animation": "pulse",
+        "layout": "left",
+        "seed": 124046
+      },
+      "effect": "zoom",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 10,
+        "reply": 12
+      },
+      "contentHash": "1afa1818cbed8aacb37d51a8b4ca182d0f164046ef51a65e9b3e5e318957bf2a",
+      "verified": null
+    },
+    {
       "id": "20261214-223006-photo-38f0daf2",
       "createdAt": "2026-12-14T22:30:06Z",
       "category": "photo",
