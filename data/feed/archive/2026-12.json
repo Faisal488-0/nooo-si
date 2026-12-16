@@ -2,6 +2,40 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261216-080140-binary-c91a180e",
+      "createdAt": "2026-12-16T08:01:40Z",
+      "category": "binary",
+      "locale": "ar",
+      "eyebrow": null,
+      "headline": "«مو اليوم» بلغة الكمبيوتر",
+      "body": "كل حرف عربي = بايتين، وصفر إحساس بالذنب.",
+      "kicker": "بدون ندم. بس لا.",
+      "visualPreset": {
+        "background": "burst",
+        "palette": "tomato",
+        "character": "laptop",
+        "expression": "sleepy",
+        "sticker": "لااا!",
+        "animation": "float",
+        "layout": "left",
+        "seed": 621095
+      },
+      "effect": "echo",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "phrase": 2,
+        "headline": 0,
+        "reply": 6
+      },
+      "contentHash": "c91a180e7000ea08da7f01a723afffb92f4471ad8e5f3b668b146541e0f58824",
+      "verified": null,
+      "code": {
+        "type": "binary",
+        "input": "مو اليوم",
+        "output": "11011001 10000101 11011001 10001000 00100000 11011000 10100111 11011001 10000100 11011001 10001010 11011001 10001000 11011001 10000101"
+      }
+    },
+    {
       "id": "20261215-164512-scifi-1afa1818",
       "createdAt": "2026-12-15T16:45:12Z",
       "category": "scifi",
