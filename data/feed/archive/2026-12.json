@@ -2,6 +2,40 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261216-185449-morse-ac4d8835",
+      "createdAt": "2026-12-16T18:54:49Z",
+      "category": "morse",
+      "locale": "en",
+      "eyebrow": null,
+      "headline": "“NO” in Morse code",
+      "body": "Quiet, polite and impossible to argue with.",
+      "kicker": "Boundaries 1 — Chaos 0.",
+      "visualPreset": {
+        "background": "grid",
+        "palette": "cyan",
+        "character": "ufo",
+        "expression": "smug",
+        "sticker": "HARD NO",
+        "animation": "float",
+        "layout": "left",
+        "seed": 130665
+      },
+      "effect": "none",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "phrase": 0,
+        "headline": 0,
+        "reply": 7
+      },
+      "contentHash": "ac4d88354aee33380c023642cd2479aac2f600a238578f4dd8532fccd115fba7",
+      "verified": null,
+      "code": {
+        "type": "morse",
+        "input": "NO",
+        "output": "-. ---"
+      }
+    },
+    {
       "id": "20261216-080140-binary-c91a180e",
       "createdAt": "2026-12-16T08:01:40Z",
       "category": "binary",
