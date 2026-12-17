@@ -1,7 +1,35 @@
 {
-  "generatedAt": "2026-12-16T18:54:49Z",
-  "total": 237,
+  "generatedAt": "2026-12-17T00:55:17Z",
+  "total": 238,
   "items": [
+    {
+      "id": "20261217-005517-office-86c94fb9",
+      "createdAt": "2026-12-17T00:55:17Z",
+      "category": "office",
+      "locale": "ar",
+      "eyebrow": "حياة المكتب",
+      "headline": "منو يبي ينظم حفلة المكتب؟",
+      "body": "الخطوة الجاية: للورا.",
+      "kicker": "مختومة ومرفوضة.",
+      "visualPreset": {
+        "background": "grid",
+        "palette": "grape",
+        "character": "phone",
+        "expression": "shocked",
+        "sticker": "لا.",
+        "animation": "wobble",
+        "layout": "left",
+        "seed": 941480
+      },
+      "effect": "rain",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 5,
+        "reply": 9
+      },
+      "contentHash": "86c94fb9a5ad043d36fcff7dfed0bb3ab9819168c1802343b203e055d4f8dc27",
+      "verified": null
+    },
     {
       "id": "20261216-185449-morse-ac4d8835",
       "createdAt": "2026-12-16T18:54:49Z",
@@ -910,34 +938,6 @@
         "reply": 7
       },
       "contentHash": "b89197d91a870eb33268b613081b89a8fa89f8edb255638f9be46e4eec73f7dd",
-      "verified": null
-    },
-    {
-      "id": "20261125-004049-office-71a4e8f8",
-      "createdAt": "2026-11-25T00:40:49Z",
-      "category": "office",
-      "locale": "ar",
-      "eyebrow": "حياة المكتب",
-      "headline": "مكالمة سريعة، ٩٠ دقيقة بس.",
-      "body": "خارج المكتب، خارج الصبر، خارج المبنى.",
-      "kicker": "مختومة ومرفوضة.",
-      "visualPreset": {
-        "background": "zigzag",
-        "palette": "grape",
-        "character": "laptop",
-        "expression": "unbothered",
-        "sticker": "لااا!",
-        "animation": "pulse",
-        "layout": "left",
-        "seed": 461972
-      },
-      "effect": "rain",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "ask": 3,
-        "reply": 5
-      },
-      "contentHash": "71a4e8f81bb98158991246ee86d3b9e378f88aa92f836d2128686bd8c8c5cf98",
       "verified": null
     }
   ]
