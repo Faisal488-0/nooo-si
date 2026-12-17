@@ -2,6 +2,34 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261217-233625-friends-10caf87c",
+      "createdAt": "2026-12-17T23:36:25Z",
+      "category": "friends",
+      "locale": "ar",
+      "eyebrow": "صديقك يطلب",
+      "headline": "خلنا نفتح مشروع، وأنت تموّل.",
+      "body": "عرض مضاد: لا، مع حضن.",
+      "kicker": "«لا» طازجة، مخبوزة هالساعة.",
+      "visualPreset": {
+        "background": "stripes",
+        "palette": "lemon",
+        "character": "cactus",
+        "expression": "angry",
+        "sticker": "لا قاطعة",
+        "animation": "bounce",
+        "layout": "left",
+        "seed": 618655
+      },
+      "effect": "confetti",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 5,
+        "reply": 14
+      },
+      "contentHash": "10caf87c01b6d66ad2291199f6aac56db4c46e0d1a45770aacbdf406e202419a",
+      "verified": null
+    },
+    {
       "id": "20261217-194310-boss-b3213a3b",
       "createdAt": "2026-12-17T19:43:10Z",
       "category": "boss",
