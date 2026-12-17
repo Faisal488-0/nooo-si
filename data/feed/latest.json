@@ -1,7 +1,35 @@
 {
-  "generatedAt": "2026-12-17T14:21:44Z",
-  "total": 240,
+  "generatedAt": "2026-12-17T19:43:10Z",
+  "total": 241,
   "items": [
+    {
+      "id": "20261217-194310-boss-b3213a3b",
+      "createdAt": "2026-12-17T19:43:10Z",
+      "category": "boss",
+      "locale": "ar",
+      "eyebrow": "المدير يسأل",
+      "headline": "نبيها آخر الدوام. أي دوام؟ اليوم.",
+      "body": "حسب إيميلي الأخير: لا.",
+      "kicker": "صدى: لا… لا… لا…",
+      "visualPreset": {
+        "background": "space",
+        "palette": "night",
+        "character": "boss",
+        "expression": "shocked",
+        "sticker": "مرفوض",
+        "animation": "pulse",
+        "layout": "center",
+        "seed": 761196
+      },
+      "effect": "rain",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 6,
+        "reply": 3
+      },
+      "contentHash": "b3213a3b7de9d6549ba2c355ca3b736a4d2ef47c8cfd2e729e41129227459a3e",
+      "verified": null
+    },
     {
       "id": "20261217-142144-photo-5a80bc47",
       "createdAt": "2026-12-17T14:21:44Z",
@@ -910,34 +938,6 @@
         "reply": 2
       },
       "contentHash": "862433251beec7e6ea77628d2fb73f383c7163009dd07cb62adfcdb503bfded8",
-      "verified": null
-    },
-    {
-      "id": "20261126-024941-boss-b8722ad5",
-      "createdAt": "2026-11-26T02:49:41Z",
-      "category": "boss",
-      "locale": "en",
-      "eyebrow": "The boss asks",
-      "headline": "Quick call at 5:58?",
-      "body": "I'll add it to my list, right under 'never'.",
-      "kicker": "Handle with boundaries.",
-      "visualPreset": {
-        "background": "zigzag",
-        "palette": "tomato",
-        "character": "phone",
-        "expression": "angry",
-        "sticker": "HARD NO",
-        "animation": "tilt",
-        "layout": "center",
-        "seed": 649282
-      },
-      "effect": "confetti",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "ask": 1,
-        "reply": 8
-      },
-      "contentHash": "b8722ad55f5a142c960dec1b2d60017d809beab36a3c78ff746520be286dc5ed",
       "verified": null
     }
   ]

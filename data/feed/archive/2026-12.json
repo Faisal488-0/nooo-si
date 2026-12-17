@@ -2,6 +2,34 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261217-194310-boss-b3213a3b",
+      "createdAt": "2026-12-17T19:43:10Z",
+      "category": "boss",
+      "locale": "ar",
+      "eyebrow": "المدير يسأل",
+      "headline": "نبيها آخر الدوام. أي دوام؟ اليوم.",
+      "body": "حسب إيميلي الأخير: لا.",
+      "kicker": "صدى: لا… لا… لا…",
+      "visualPreset": {
+        "background": "space",
+        "palette": "night",
+        "character": "boss",
+        "expression": "shocked",
+        "sticker": "مرفوض",
+        "animation": "pulse",
+        "layout": "center",
+        "seed": 761196
+      },
+      "effect": "rain",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 6,
+        "reply": 3
+      },
+      "contentHash": "b3213a3b7de9d6549ba2c355ca3b736a4d2ef47c8cfd2e729e41129227459a3e",
+      "verified": null
+    },
+    {
       "id": "20261217-142144-photo-5a80bc47",
       "createdAt": "2026-12-17T14:21:44Z",
       "category": "photo",
