@@ -2,6 +2,44 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261217-142144-photo-5a80bc47",
+      "createdAt": "2026-12-17T14:21:44Z",
+      "category": "photo",
+      "locale": "en",
+      "eyebrow": null,
+      "headline": "The rooster at 4:59 a.m.:",
+      "body": "The sun asked for permission. I said no. Then I said it louder.",
+      "kicker": "Status: NOOO delivered.",
+      "visualPreset": {
+        "background": "space",
+        "palette": "night",
+        "character": "laptop",
+        "expression": "smug",
+        "sticker": "NO.",
+        "animation": "pop",
+        "layout": "left",
+        "seed": 836661
+      },
+      "effect": "glitch",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "theme": 5
+      },
+      "contentHash": "5a80bc47861dd0b8e7bb4b36c7705d26a1ef555ba93c416be1ec85f48c2e2368",
+      "verified": null,
+      "photo": {
+        "file": "data/feed/img/20261217-142144-6c467589.jpg",
+        "sourceId": "6c467589-08e4-4ee5-beb0-c3290f0820ff",
+        "theme": "rooster",
+        "title": "Vessel in the Form of a Heavenly Rooster",
+        "creator": "",
+        "provider": "met",
+        "license": "cc0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "landingUrl": "https://www.metmuseum.org/art/collection/search/61071"
+      }
+    },
+    {
       "id": "20261217-071423-monday-06a314cf",
       "createdAt": "2026-12-17T07:14:23Z",
       "category": "monday",

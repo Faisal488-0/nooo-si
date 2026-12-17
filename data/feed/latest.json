@@ -1,7 +1,45 @@
 {
-  "generatedAt": "2026-12-17T07:14:23Z",
-  "total": 239,
+  "generatedAt": "2026-12-17T14:21:44Z",
+  "total": 240,
   "items": [
+    {
+      "id": "20261217-142144-photo-5a80bc47",
+      "createdAt": "2026-12-17T14:21:44Z",
+      "category": "photo",
+      "locale": "en",
+      "eyebrow": null,
+      "headline": "The rooster at 4:59 a.m.:",
+      "body": "The sun asked for permission. I said no. Then I said it louder.",
+      "kicker": "Status: NOOO delivered.",
+      "visualPreset": {
+        "background": "space",
+        "palette": "night",
+        "character": "laptop",
+        "expression": "smug",
+        "sticker": "NO.",
+        "animation": "pop",
+        "layout": "left",
+        "seed": 836661
+      },
+      "effect": "glitch",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "theme": 5
+      },
+      "contentHash": "5a80bc47861dd0b8e7bb4b36c7705d26a1ef555ba93c416be1ec85f48c2e2368",
+      "verified": null,
+      "photo": {
+        "file": "data/feed/img/20261217-142144-6c467589.jpg",
+        "sourceId": "6c467589-08e4-4ee5-beb0-c3290f0820ff",
+        "theme": "rooster",
+        "title": "Vessel in the Form of a Heavenly Rooster",
+        "creator": "",
+        "provider": "met",
+        "license": "cc0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "landingUrl": "https://www.metmuseum.org/art/collection/search/61071"
+      }
+    },
     {
       "id": "20261217-071423-monday-06a314cf",
       "createdAt": "2026-12-17T07:14:23Z",
@@ -901,44 +939,6 @@
       },
       "contentHash": "b8722ad55f5a142c960dec1b2d60017d809beab36a3c78ff746520be286dc5ed",
       "verified": null
-    },
-    {
-      "id": "20261125-195542-photo-006028f4",
-      "createdAt": "2026-11-25T19:55:42Z",
-      "category": "photo",
-      "locale": "ar",
-      "eyebrow": null,
-      "headline": "القطة حين طلبوا منها مشاركة الكنبة:",
-      "body": "المشاركة فكرة بشرية. لا.",
-      "kicker": "صدى: لا… لا… لا…",
-      "visualPreset": {
-        "background": "space",
-        "palette": "grape",
-        "character": "laptop",
-        "expression": "smug",
-        "sticker": "مو اليوم",
-        "animation": "float",
-        "layout": "left",
-        "seed": 85771
-      },
-      "effect": "zoom",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "theme": 0
-      },
-      "contentHash": "006028f4e3e8ac4d196c2d943417a638cd40d849014e521d29117dc77b69fce9",
-      "verified": null,
-      "photo": {
-        "file": "data/feed/img/20261125-195542-9b5bff0c.jpg",
-        "sourceId": "9b5bff0c-5b4e-4c48-a722-d9340d0aaebb",
-        "theme": "cat",
-        "title": "Cat amulet",
-        "creator": "",
-        "provider": "met",
-        "license": "cc0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "landingUrl": "https://www.metmuseum.org/art/collection/search/570234"
-      }
     }
   ]
 }
