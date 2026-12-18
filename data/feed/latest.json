@@ -1,7 +1,35 @@
 {
-  "generatedAt": "2026-12-17T23:36:25Z",
-  "total": 242,
+  "generatedAt": "2026-12-18T05:15:28Z",
+  "total": 243,
   "items": [
+    {
+      "id": "20261218-051528-relationship-9c6045a7",
+      "createdAt": "2026-12-18T05:15:28Z",
+      "category": "relationship",
+      "locale": "ar",
+      "eyebrow": "الشريك يطلب",
+      "headline": "تقدر تغيّر شخصيتك كلها… شوي؟",
+      "body": "العلاقة الصحية فيها زر «لا». وأنا ضغطته.",
+      "kicker": "«لا» طازجة، مخبوزة هالساعة.",
+      "visualPreset": {
+        "background": "rays",
+        "palette": "tomato",
+        "character": "phone",
+        "expression": "smug",
+        "sticker": "أبدًا",
+        "animation": "wobble",
+        "layout": "left",
+        "seed": 775596
+      },
+      "effect": "glitch",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 3,
+        "reply": 12
+      },
+      "contentHash": "9c6045a7eca178803962add38ec140311ad57b97654f36542030316e417f611b",
+      "verified": null
+    },
     {
       "id": "20261217-233625-friends-10caf87c",
       "createdAt": "2026-12-17T23:36:25Z",
@@ -910,34 +938,6 @@
         "reply": 10
       },
       "contentHash": "0188227a9122d4fbc3e3ed0e0eca5b216e0d73699a14b45ffcd02bb0da9e7668",
-      "verified": null
-    },
-    {
-      "id": "20261126-221923-relationship-e17775a7",
-      "createdAt": "2026-11-26T22:19:23Z",
-      "category": "relationship",
-      "locale": "en",
-      "eyebrow": "Your partner asks",
-      "headline": "Let's move in together. Tomorrow.",
-      "body": "No thanks — I like the speed we're at.",
-      "kicker": "Certified by the Department of No.",
-      "visualPreset": {
-        "background": "zigzag",
-        "palette": "bubblegum",
-        "character": "phone",
-        "expression": "dramatic",
-        "sticker": "HARD NO",
-        "animation": "pop",
-        "layout": "center",
-        "seed": 991459
-      },
-      "effect": "confetti",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "ask": 1,
-        "reply": 9
-      },
-      "contentHash": "e17775a758ce2245504343e969ab69525eafc954e65b7572a529d788caa7c44c",
       "verified": null
     }
   ]

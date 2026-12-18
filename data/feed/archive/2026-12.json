@@ -2,6 +2,34 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261218-051528-relationship-9c6045a7",
+      "createdAt": "2026-12-18T05:15:28Z",
+      "category": "relationship",
+      "locale": "ar",
+      "eyebrow": "الشريك يطلب",
+      "headline": "تقدر تغيّر شخصيتك كلها… شوي؟",
+      "body": "العلاقة الصحية فيها زر «لا». وأنا ضغطته.",
+      "kicker": "«لا» طازجة، مخبوزة هالساعة.",
+      "visualPreset": {
+        "background": "rays",
+        "palette": "tomato",
+        "character": "phone",
+        "expression": "smug",
+        "sticker": "أبدًا",
+        "animation": "wobble",
+        "layout": "left",
+        "seed": 775596
+      },
+      "effect": "glitch",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 3,
+        "reply": 12
+      },
+      "contentHash": "9c6045a7eca178803962add38ec140311ad57b97654f36542030316e417f611b",
+      "verified": null
+    },
+    {
       "id": "20261217-233625-friends-10caf87c",
       "createdAt": "2026-12-17T23:36:25Z",
       "category": "friends",
