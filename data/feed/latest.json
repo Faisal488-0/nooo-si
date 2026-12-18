@@ -1,7 +1,35 @@
 {
-  "generatedAt": "2026-12-18T05:15:28Z",
-  "total": 243,
+  "generatedAt": "2026-12-18T11:20:55Z",
+  "total": 244,
   "items": [
+    {
+      "id": "20261218-112055-cat-3fb247f7",
+      "createdAt": "2026-12-18T11:20:55Z",
+      "category": "cat",
+      "locale": "ar",
+      "eyebrow": "الإنسان للقطوة",
+      "headline": "أقدر أقعد على كرسيي؟",
+      "body": "الخرخرة يعني نعم. وهذي مو خرخرة.",
+      "kicker": "مختومة ومرفوضة.",
+      "visualPreset": {
+        "background": "dots",
+        "palette": "tomato",
+        "character": "cat",
+        "expression": "angry",
+        "sticker": "مو اليوم",
+        "animation": "pulse",
+        "layout": "right",
+        "seed": 815640
+      },
+      "effect": "zoom",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 9,
+        "reply": 9
+      },
+      "contentHash": "3fb247f7ab94911aa96d45e9069baca3a75a0576f53ea45bce365886bbf255fe",
+      "verified": null
+    },
     {
       "id": "20261218-051528-relationship-9c6045a7",
       "createdAt": "2026-12-18T05:15:28Z",
@@ -910,34 +938,6 @@
         "reply": 0
       },
       "contentHash": "7ec024b49c0986c776aa9fe40c9dee7469bd1c24b8dd912c4fe2a5c15ae6d704",
-      "verified": null
-    },
-    {
-      "id": "20261127-050125-cat-0188227a",
-      "createdAt": "2026-11-27T05:01:25Z",
-      "category": "cat",
-      "locale": "ar",
-      "eyebrow": "الإنسان للقطوة",
-      "headline": "انزل عن الكيبورد لو سمحت.",
-      "body": "بفكر فيها بعد قيلولتي رقم ١٧.",
-      "kicker": "الحالة: تم تسليم «اللا».",
-      "visualPreset": {
-        "background": "space",
-        "palette": "tomato",
-        "character": "cat",
-        "expression": "shocked",
-        "sticker": "مستحيل",
-        "animation": "pulse",
-        "layout": "right",
-        "seed": 686155
-      },
-      "effect": "echo",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "ask": 0,
-        "reply": 10
-      },
-      "contentHash": "0188227a9122d4fbc3e3ed0e0eca5b216e0d73699a14b45ffcd02bb0da9e7668",
       "verified": null
     }
   ]
