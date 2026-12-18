@@ -2,6 +2,44 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261218-215529-photo-cd84425a",
+      "createdAt": "2026-12-18T21:55:29Z",
+      "category": "photo",
+      "locale": "ar",
+      "eyebrow": null,
+      "headline": "القرد حين طلبوا منه شرح ملف الإكسل:",
+      "body": "أعرف الموز فقط. لا.",
+      "kicker": "معتمدة من قطط العالم.",
+      "visualPreset": {
+        "background": "dots",
+        "palette": "tomato",
+        "character": "printer",
+        "expression": "dramatic",
+        "sticker": "مو اليوم",
+        "animation": "float",
+        "layout": "center",
+        "seed": 380744
+      },
+      "effect": "rain",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "theme": 6
+      },
+      "contentHash": "cd84425aabdb247998caab765211c4e2e784b4362c8f39c1b26c4e949e4fb1f9",
+      "verified": null,
+      "photo": {
+        "file": "data/feed/img/20261218-215529-ce3cdfa8.jpg",
+        "sourceId": "ce3cdfa8-2468-463d-8def-57bccd6026fe",
+        "theme": "monkey",
+        "title": "Design Amulet with a Hippopotamus (? ) Head on the Back Pierced for Stringing, and a Left-facing Monkey as the Device",
+        "creator": "",
+        "provider": "met",
+        "license": "cc0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "landingUrl": "https://www.metmuseum.org/art/collection/search/544413"
+      }
+    },
+    {
       "id": "20261218-174132-scifi-e53ba0bb",
       "createdAt": "2026-12-18T17:41:32Z",
       "category": "scifi",

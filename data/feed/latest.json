@@ -1,7 +1,45 @@
 {
-  "generatedAt": "2026-12-18T17:41:32Z",
-  "total": 245,
+  "generatedAt": "2026-12-18T21:55:29Z",
+  "total": 246,
   "items": [
+    {
+      "id": "20261218-215529-photo-cd84425a",
+      "createdAt": "2026-12-18T21:55:29Z",
+      "category": "photo",
+      "locale": "ar",
+      "eyebrow": null,
+      "headline": "القرد حين طلبوا منه شرح ملف الإكسل:",
+      "body": "أعرف الموز فقط. لا.",
+      "kicker": "معتمدة من قطط العالم.",
+      "visualPreset": {
+        "background": "dots",
+        "palette": "tomato",
+        "character": "printer",
+        "expression": "dramatic",
+        "sticker": "مو اليوم",
+        "animation": "float",
+        "layout": "center",
+        "seed": 380744
+      },
+      "effect": "rain",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "theme": 6
+      },
+      "contentHash": "cd84425aabdb247998caab765211c4e2e784b4362c8f39c1b26c4e949e4fb1f9",
+      "verified": null,
+      "photo": {
+        "file": "data/feed/img/20261218-215529-ce3cdfa8.jpg",
+        "sourceId": "ce3cdfa8-2468-463d-8def-57bccd6026fe",
+        "theme": "monkey",
+        "title": "Design Amulet with a Hippopotamus (? ) Head on the Back Pierced for Stringing, and a Left-facing Monkey as the Device",
+        "creator": "",
+        "provider": "met",
+        "license": "cc0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "landingUrl": "https://www.metmuseum.org/art/collection/search/544413"
+      }
+    },
     {
       "id": "20261218-174132-scifi-e53ba0bb",
       "createdAt": "2026-12-18T17:41:32Z",
@@ -900,44 +938,6 @@
         "type": "morse",
         "input": "NAH",
         "output": "-. .- ...."
-      }
-    },
-    {
-      "id": "20261127-232611-photo-8e3fa986",
-      "createdAt": "2026-11-27T23:26:11Z",
-      "category": "photo",
-      "locale": "en",
-      "eyebrow": null,
-      "headline": "Dog at the vet door:",
-      "body": "I changed my mind about every walk. NO.",
-      "kicker": "Signed, sealed, declined.",
-      "visualPreset": {
-        "background": "grid",
-        "palette": "lime",
-        "character": "phone",
-        "expression": "dramatic",
-        "sticker": "NOPE",
-        "animation": "wobble",
-        "layout": "right",
-        "seed": 342937
-      },
-      "effect": "glitch",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "theme": 1
-      },
-      "contentHash": "8e3fa9866158c263a98ac794315724ea84cc921a1f3cd5e9f895d8462b22993e",
-      "verified": null,
-      "photo": {
-        "file": "data/feed/img/20261127-232611-4682460b.jpg",
-        "sourceId": "4682460b-62ad-4bc1-97eb-be581afd1880",
-        "theme": "dog",
-        "title": "Reclining dog",
-        "creator": "",
-        "provider": "met",
-        "license": "cc0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "landingUrl": "https://www.metmuseum.org/art/collection/search/551827"
       }
     }
   ]
