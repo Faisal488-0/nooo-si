@@ -2,6 +2,40 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261219-011514-morse-a4257e11",
+      "createdAt": "2026-12-19T01:15:14Z",
+      "category": "morse",
+      "locale": "ar",
+      "eyebrow": null,
+      "headline": "«STILL NO» بشفرة مورس",
+      "body": "هادية ومهذبة ومستحيل تتناقش فيها.",
+      "kicker": "معتمدة من وزارة «لا».",
+      "visualPreset": {
+        "background": "burst",
+        "palette": "tomato",
+        "character": "alarm",
+        "expression": "sleepy",
+        "sticker": "انسى",
+        "animation": "pulse",
+        "layout": "center",
+        "seed": 382482
+      },
+      "effect": "stamp",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "phrase": 7,
+        "headline": 0,
+        "reply": 7
+      },
+      "contentHash": "a4257e1134099cf4b9710ebb9fda35f909b177b517271c47d62c550acdc9be1a",
+      "verified": null,
+      "code": {
+        "type": "morse",
+        "input": "STILL NO",
+        "output": "... - .. .-.. .-.. / -. ---"
+      }
+    },
+    {
       "id": "20261218-215529-photo-cd84425a",
       "createdAt": "2026-12-18T21:55:29Z",
       "category": "photo",

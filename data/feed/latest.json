@@ -1,7 +1,41 @@
 {
-  "generatedAt": "2026-12-18T21:55:29Z",
-  "total": 246,
+  "generatedAt": "2026-12-19T01:15:14Z",
+  "total": 247,
   "items": [
+    {
+      "id": "20261219-011514-morse-a4257e11",
+      "createdAt": "2026-12-19T01:15:14Z",
+      "category": "morse",
+      "locale": "ar",
+      "eyebrow": null,
+      "headline": "«STILL NO» بشفرة مورس",
+      "body": "هادية ومهذبة ومستحيل تتناقش فيها.",
+      "kicker": "معتمدة من وزارة «لا».",
+      "visualPreset": {
+        "background": "burst",
+        "palette": "tomato",
+        "character": "alarm",
+        "expression": "sleepy",
+        "sticker": "انسى",
+        "animation": "pulse",
+        "layout": "center",
+        "seed": 382482
+      },
+      "effect": "stamp",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "phrase": 7,
+        "headline": 0,
+        "reply": 7
+      },
+      "contentHash": "a4257e1134099cf4b9710ebb9fda35f909b177b517271c47d62c550acdc9be1a",
+      "verified": null,
+      "code": {
+        "type": "morse",
+        "input": "STILL NO",
+        "output": "... - .. .-.. .-.. / -. ---"
+      }
+    },
     {
       "id": "20261218-215529-photo-cd84425a",
       "createdAt": "2026-12-18T21:55:29Z",
@@ -905,40 +939,6 @@
       },
       "contentHash": "9f41896716222720ea9220d48940b627632aaae2193e0f7fb12edd725dccae0a",
       "verified": null
-    },
-    {
-      "id": "20261128-074244-morse-6b567d7e",
-      "createdAt": "2026-11-28T07:42:44Z",
-      "category": "morse",
-      "locale": "en",
-      "eyebrow": null,
-      "headline": "Tap this on the table: “NAH”",
-      "body": "Dot dot dash means business.",
-      "kicker": "No was said. Peace was restored.",
-      "visualPreset": {
-        "background": "burst",
-        "palette": "tomato",
-        "character": "phone",
-        "expression": "sleepy",
-        "sticker": "NO.",
-        "animation": "tilt",
-        "layout": "left",
-        "seed": 288082
-      },
-      "effect": "zoom",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "phrase": 5,
-        "headline": 1,
-        "reply": 0
-      },
-      "contentHash": "6b567d7e2e76d3c42313966c63a6779c50c7796d419a2e24751e127bbfc48e65",
-      "verified": null,
-      "code": {
-        "type": "morse",
-        "input": "NAH",
-        "output": "-. .- ...."
-      }
     }
   ]
 }
