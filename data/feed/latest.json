@@ -1,7 +1,35 @@
 {
-  "generatedAt": "2026-12-19T01:15:14Z",
-  "total": 247,
+  "generatedAt": "2026-12-19T06:13:49Z",
+  "total": 248,
   "items": [
+    {
+      "id": "20261219-061349-office-e2d49291",
+      "createdAt": "2026-12-19T06:13:49Z",
+      "category": "office",
+      "locale": "en",
+      "eyebrow": "Office life",
+      "headline": "Let's hop on a quick 90-minute call.",
+      "body": "I'll circle back. The circle is closed.",
+      "kicker": "Signed, sealed, declined.",
+      "visualPreset": {
+        "background": "halftone",
+        "palette": "grape",
+        "character": "printer",
+        "expression": "sleepy",
+        "sticker": "NOT TODAY",
+        "animation": "bounce",
+        "layout": "left",
+        "seed": 86075
+      },
+      "effect": "glitch",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 3,
+        "reply": 4
+      },
+      "contentHash": "e2d4929170de3be69021377643d00c343edbebdd8df0d4c39e4c214e4ed6e31b",
+      "verified": null
+    },
     {
       "id": "20261219-011514-morse-a4257e11",
       "createdAt": "2026-12-19T01:15:14Z",
@@ -910,34 +938,6 @@
         "reply": 3
       },
       "contentHash": "b6ac56d82bb14665bf2174bf812053ee216895b0da7647bc6d907785385f550b",
-      "verified": null
-    },
-    {
-      "id": "20261128-165114-office-9f418967",
-      "createdAt": "2026-11-28T16:51:14Z",
-      "category": "office",
-      "locale": "en",
-      "eyebrow": "Office life",
-      "headline": "Let's make this meeting a recurring meeting.",
-      "body": "Muting myself now. Permanently.",
-      "kicker": "Certified by the Department of No.",
-      "visualPreset": {
-        "background": "zigzag",
-        "palette": "bubblegum",
-        "character": "laptop",
-        "expression": "shocked",
-        "sticker": "NAH",
-        "animation": "wobble",
-        "layout": "left",
-        "seed": 73373
-      },
-      "effect": "zoom",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "ask": 8,
-        "reply": 0
-      },
-      "contentHash": "9f41896716222720ea9220d48940b627632aaae2193e0f7fb12edd725dccae0a",
       "verified": null
     }
   ]
