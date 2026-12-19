@@ -2,6 +2,34 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261219-120312-monday-f1ad9601",
+      "createdAt": "2026-12-19T12:03:12Z",
+      "category": "monday",
+      "locale": "ar",
+      "eyebrow": "صباح أول يوم دوام",
+      "headline": "التقويم: ٨ اجتماعات اليوم ورا بعض.",
+      "body": "جسمي حاضر، وروحي اعتذرت.",
+      "kicker": "صدى: لا… لا… لا…",
+      "visualPreset": {
+        "background": "burst",
+        "palette": "mint",
+        "character": "alarm",
+        "expression": "unbothered",
+        "sticker": "لا.",
+        "animation": "pop",
+        "layout": "center",
+        "seed": 594806
+      },
+      "effect": "stamp",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 4,
+        "reply": 3
+      },
+      "contentHash": "f1ad9601b968d44b56a0eaab06e18714995c740ae67bb5ccee2310b80d62acc6",
+      "verified": null
+    },
+    {
       "id": "20261219-061349-office-e2d49291",
       "createdAt": "2026-12-19T06:13:49Z",
       "category": "office",

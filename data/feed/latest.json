@@ -1,7 +1,35 @@
 {
-  "generatedAt": "2026-12-19T06:13:49Z",
-  "total": 248,
+  "generatedAt": "2026-12-19T12:03:12Z",
+  "total": 249,
   "items": [
+    {
+      "id": "20261219-120312-monday-f1ad9601",
+      "createdAt": "2026-12-19T12:03:12Z",
+      "category": "monday",
+      "locale": "ar",
+      "eyebrow": "صباح أول يوم دوام",
+      "headline": "التقويم: ٨ اجتماعات اليوم ورا بعض.",
+      "body": "جسمي حاضر، وروحي اعتذرت.",
+      "kicker": "صدى: لا… لا… لا…",
+      "visualPreset": {
+        "background": "burst",
+        "palette": "mint",
+        "character": "alarm",
+        "expression": "unbothered",
+        "sticker": "لا.",
+        "animation": "pop",
+        "layout": "center",
+        "seed": 594806
+      },
+      "effect": "stamp",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 4,
+        "reply": 3
+      },
+      "contentHash": "f1ad9601b968d44b56a0eaab06e18714995c740ae67bb5ccee2310b80d62acc6",
+      "verified": null
+    },
     {
       "id": "20261219-061349-office-e2d49291",
       "createdAt": "2026-12-19T06:13:49Z",
@@ -911,34 +939,6 @@
         "dir": "ltr",
         "sourceUrl": "https://omniglot.com/language/phrases/yesnomaybe.htm"
       }
-    },
-    {
-      "id": "20261128-224652-monday-b6ac56d8",
-      "createdAt": "2026-11-28T22:46:52Z",
-      "category": "monday",
-      "locale": "en",
-      "eyebrow": "Monday morning",
-      "headline": "Monday: new week, new goals!",
-      "body": "My body is here. My soul RSVP'd no.",
-      "kicker": "Approved by cats everywhere.",
-      "visualPreset": {
-        "background": "burst",
-        "palette": "grape",
-        "character": "bed",
-        "expression": "smug",
-        "sticker": "HARD NO",
-        "animation": "shake",
-        "layout": "right",
-        "seed": 672990
-      },
-      "effect": "echo",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "ask": 6,
-        "reply": 3
-      },
-      "contentHash": "b6ac56d82bb14665bf2174bf812053ee216895b0da7647bc6d907785385f550b",
-      "verified": null
     }
   ]
 }
