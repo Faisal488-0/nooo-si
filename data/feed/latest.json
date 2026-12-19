@@ -1,7 +1,35 @@
 {
-  "generatedAt": "2026-12-19T16:59:10Z",
-  "total": 250,
+  "generatedAt": "2026-12-19T20:14:40Z",
+  "total": 251,
   "items": [
+    {
+      "id": "20261219-201440-boss-0f8e1ec8",
+      "createdAt": "2026-12-19T20:14:40Z",
+      "category": "boss",
+      "locale": "en",
+      "eyebrow": "The boss asks",
+      "headline": "Can you take this one small urgent thing?",
+      "body": "Per my last email: no.",
+      "kicker": "Handle with boundaries.",
+      "visualPreset": {
+        "background": "checker",
+        "palette": "grape",
+        "character": "boss",
+        "expression": "dramatic",
+        "sticker": "NAH",
+        "animation": "pop",
+        "layout": "center",
+        "seed": 750316
+      },
+      "effect": "glitch",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 3,
+        "reply": 3
+      },
+      "contentHash": "0f8e1ec83f9f61da9e70f74fb8b19bd565f777c4437723b513d301b15dd9fcbe",
+      "verified": null
+    },
     {
       "id": "20261219-165910-global-180fc3f0",
       "createdAt": "2026-12-19T16:59:10Z",
@@ -911,34 +939,6 @@
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
         "landingUrl": "https://www.metmuseum.org/art/collection/search/238030"
       }
-    },
-    {
-      "id": "20261129-132002-boss-5ee50557",
-      "createdAt": "2026-11-29T13:20:02Z",
-      "category": "boss",
-      "locale": "ar",
-      "eyebrow": "المدير يسأل",
-      "headline": "عدّلها، بس تكون نفسها، بس مختلفة.",
-      "body": "أقدر أسويها، أو أسويها صح، أو أروح البيت. اخترت البيت.",
-      "kicker": "بدون ندم. بس لا.",
-      "visualPreset": {
-        "background": "checker",
-        "palette": "lime",
-        "character": "mug",
-        "expression": "dramatic",
-        "sticker": "لااا!",
-        "animation": "wobble",
-        "layout": "right",
-        "seed": 350611
-      },
-      "effect": "confetti",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "ask": 10,
-        "reply": 11
-      },
-      "contentHash": "5ee50557bf039732b67e7776278e819f2e72fd1e600b3dbb0469e484ff363c8d",
-      "verified": null
     }
   ]
 }
