@@ -2,6 +2,43 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261219-165910-global-180fc3f0",
+      "createdAt": "2026-12-19T16:59:10Z",
+      "category": "global",
+      "locale": "en",
+      "eyebrow": null,
+      "headline": "NO, Kazakh edition",
+      "body": "Ideal for refusing an extra slice of cake.",
+      "kicker": "No regrets. Just no.",
+      "visualPreset": {
+        "background": "rays",
+        "palette": "grape",
+        "character": "ufo",
+        "expression": "angry",
+        "sticker": "LOL NO",
+        "animation": "shake",
+        "layout": "left",
+        "seed": 274281
+      },
+      "effect": "rain",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "lang": 35,
+        "headline": 1,
+        "reply": 11
+      },
+      "contentHash": "180fc3f006709917e04407e1234febd6122e50bee4a455832c51fb00a90918a6",
+      "verified": true,
+      "lang": {
+        "id": "kk",
+        "name": "Kazakh",
+        "no": "Жоқ",
+        "translit": "Joq",
+        "dir": "ltr",
+        "sourceUrl": "https://berlitz.com/blog/yes-no-different-languages"
+      }
+    },
+    {
       "id": "20261219-120312-monday-f1ad9601",
       "createdAt": "2026-12-19T12:03:12Z",
       "category": "monday",
