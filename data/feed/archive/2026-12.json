@@ -2,6 +2,44 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261219-230126-photo-cee972f3",
+      "createdAt": "2026-12-19T23:01:26Z",
+      "category": "photo",
+      "locale": "en",
+      "eyebrow": null,
+      "headline": "Donkey told 'don't be stubborn':",
+      "body": "I prefer 'consistent'. No.",
+      "kicker": "Boundaries 1 — Chaos 0.",
+      "visualPreset": {
+        "background": "space",
+        "palette": "mint",
+        "character": "printer",
+        "expression": "smug",
+        "sticker": "NO.",
+        "animation": "bounce",
+        "layout": "right",
+        "seed": 368924
+      },
+      "effect": "echo",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "theme": 7
+      },
+      "contentHash": "cee972f3ac5d80e42ca7adb450a3b0f953f2f3d9b34dd28037f3a0b321bdf882",
+      "verified": null,
+      "photo": {
+        "file": "data/feed/img/20261219-230126-46414492.jpg",
+        "sourceId": "46414492-42c2-4eba-b7c8-17beb514c468",
+        "theme": "donkey",
+        "title": "Donkey rig",
+        "creator": "",
+        "provider": "met",
+        "license": "cc0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "landingUrl": "https://www.metmuseum.org/art/collection/search/568548"
+      }
+    },
+    {
       "id": "20261219-201440-boss-0f8e1ec8",
       "createdAt": "2026-12-19T20:14:40Z",
       "category": "boss",
