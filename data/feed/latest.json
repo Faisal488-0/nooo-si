@@ -1,7 +1,35 @@
 {
-  "generatedAt": "2026-12-20T01:53:41Z",
-  "total": 253,
+  "generatedAt": "2026-12-20T08:03:22Z",
+  "total": 254,
   "items": [
+    {
+      "id": "20261220-080322-cat-d9b5716c",
+      "createdAt": "2026-12-20T08:03:22Z",
+      "category": "cat",
+      "locale": "en",
+      "eyebrow": "Human to cat",
+      "headline": "Could you be a little less dramatic?",
+      "body": "I accept your offer and immediately reject it.",
+      "kicker": "Signed, sealed, declined.",
+      "visualPreset": {
+        "background": "stripes",
+        "palette": "lime",
+        "character": "cat",
+        "expression": "unbothered",
+        "sticker": "NOOO!",
+        "animation": "float",
+        "layout": "center",
+        "seed": 257350
+      },
+      "effect": "glitch",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 11,
+        "reply": 5
+      },
+      "contentHash": "d9b5716cebcfb06cb73778cb75f6ead6f99bb76fec79f0ccd297ca506a46cc8d",
+      "verified": null
+    },
     {
       "id": "20261220-015341-relationship-0aa7f4b3",
       "createdAt": "2026-12-20T01:53:41Z",
@@ -910,34 +938,6 @@
         "reply": 13
       },
       "contentHash": "e0338b76fe1aca26ec7e9fe5371d08cf328e443cbd34e9b93e9a3efb597f483d",
-      "verified": null
-    },
-    {
-      "id": "20261130-152148-cat-5bf61474",
-      "createdAt": "2026-11-30T15:21:48Z",
-      "category": "cat",
-      "locale": "en",
-      "eyebrow": "Human to cat",
-      "headline": "Get in the carrier — it's just the vet.",
-      "body": "I'll consider it after my 17th nap.",
-      "kicker": "Boundaries 1 — Chaos 0.",
-      "visualPreset": {
-        "background": "burst",
-        "palette": "lime",
-        "character": "cat",
-        "expression": "unbothered",
-        "sticker": "NOT TODAY",
-        "animation": "wobble",
-        "layout": "center",
-        "seed": 616688
-      },
-      "effect": "none",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "ask": 8,
-        "reply": 10
-      },
-      "contentHash": "5bf6147448a3cc8f4c78e9b7c036fc601ea69b5f0f15c02ae54ec4a788496f5c",
       "verified": null
     }
   ]

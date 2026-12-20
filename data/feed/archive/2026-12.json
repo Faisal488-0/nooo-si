@@ -2,6 +2,34 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261220-080322-cat-d9b5716c",
+      "createdAt": "2026-12-20T08:03:22Z",
+      "category": "cat",
+      "locale": "en",
+      "eyebrow": "Human to cat",
+      "headline": "Could you be a little less dramatic?",
+      "body": "I accept your offer and immediately reject it.",
+      "kicker": "Signed, sealed, declined.",
+      "visualPreset": {
+        "background": "stripes",
+        "palette": "lime",
+        "character": "cat",
+        "expression": "unbothered",
+        "sticker": "NOOO!",
+        "animation": "float",
+        "layout": "center",
+        "seed": 257350
+      },
+      "effect": "glitch",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 11,
+        "reply": 5
+      },
+      "contentHash": "d9b5716cebcfb06cb73778cb75f6ead6f99bb76fec79f0ccd297ca506a46cc8d",
+      "verified": null
+    },
+    {
       "id": "20261220-015341-relationship-0aa7f4b3",
       "createdAt": "2026-12-20T01:53:41Z",
       "category": "relationship",
