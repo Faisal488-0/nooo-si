@@ -1,7 +1,41 @@
 {
-  "generatedAt": "2026-12-20T14:29:41Z",
-  "total": 255,
+  "generatedAt": "2026-12-20T19:18:26Z",
+  "total": 256,
   "items": [
+    {
+      "id": "20261220-191826-binary-4b863d0e",
+      "createdAt": "2026-12-20T19:18:26Z",
+      "category": "binary",
+      "locale": "en",
+      "eyebrow": null,
+      "headline": "“NOOO”, in pure ones and zeros",
+      "body": "Compiled with zero warnings.",
+      "kicker": "Fresh NO, baked this hour.",
+      "visualPreset": {
+        "background": "rays",
+        "palette": "lime",
+        "character": "printer",
+        "expression": "unbothered",
+        "sticker": "NOT TODAY",
+        "animation": "tilt",
+        "layout": "right",
+        "seed": 790750
+      },
+      "effect": "stamp",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "phrase": 15,
+        "headline": 2,
+        "reply": 7
+      },
+      "contentHash": "4b863d0e4559ac7bdbe481424b573f3ccc6cebf4699badaa764ae39414c17ed6",
+      "verified": null,
+      "code": {
+        "type": "binary",
+        "input": "NOOO",
+        "output": "01001110 01001111 01001111 01001111"
+      }
+    },
     {
       "id": "20261220-142941-scifi-a28a1ce3",
       "createdAt": "2026-12-20T14:29:41Z",
@@ -904,40 +938,6 @@
         "type": "morse",
         "input": "NOT TODAY",
         "output": "-. --- - / - --- -.. .- -.--"
-      }
-    },
-    {
-      "id": "20261202-042503-binary-e3c9ecae",
-      "createdAt": "2026-12-02T04:25:03Z",
-      "category": "binary",
-      "locale": "en",
-      "eyebrow": null,
-      "headline": "“I SAID NO” for your printer",
-      "body": "Paste it in the group chat and watch the confusion.",
-      "kicker": "Status: NOOO delivered.",
-      "visualPreset": {
-        "background": "zigzag",
-        "palette": "tangerine",
-        "character": "printer",
-        "expression": "smug",
-        "sticker": "DENIED",
-        "animation": "shake",
-        "layout": "center",
-        "seed": 751983
-      },
-      "effect": "none",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "phrase": 8,
-        "headline": 0,
-        "reply": 4
-      },
-      "contentHash": "e3c9ecaefbb07661dec51926b1e337a2ed650ac66b044b9aad0da653f4b4ddc6",
-      "verified": null,
-      "code": {
-        "type": "binary",
-        "input": "I SAID NO",
-        "output": "01001001 00100000 01010011 01000001 01001001 01000100 00100000 01001110 01001111"
       }
     }
   ]
