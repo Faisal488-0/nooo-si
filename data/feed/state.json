@@ -1,9 +1,9 @@
 {
   "engineVersion": "template-engine-v1",
-  "lastRunAt": "2026-12-19T23:01:26Z",
+  "lastRunAt": "2026-12-20T01:53:41Z",
   "lastResult": "item-added",
-  "lastItemId": "20261219-230126-photo-cee972f3",
-  "lastCategory": "photo",
-  "totalItems": 252,
+  "lastItemId": "20261220-015341-relationship-0aa7f4b3",
+  "lastCategory": "relationship",
+  "totalItems": 253,
   "note": "lastRunAt is when the item was generated. It is live once this file is served by nooo.si; the workflow verifies that after deploying."
 }

@@ -2,6 +2,34 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261220-015341-relationship-0aa7f4b3",
+      "createdAt": "2026-12-20T01:53:41Z",
+      "category": "relationship",
+      "locale": "en",
+      "eyebrow": "Your partner asks",
+      "headline": "Let's share one email account.",
+      "body": "Let's talk about it — at a human hour. Answer: no.",
+      "kicker": "The next NO arrives next hour.",
+      "visualPreset": {
+        "background": "rays",
+        "palette": "cyan",
+        "character": "heart",
+        "expression": "sleepy",
+        "sticker": "NOT TODAY",
+        "animation": "wobble",
+        "layout": "left",
+        "seed": 231047
+      },
+      "effect": "none",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 8,
+        "reply": 3
+      },
+      "contentHash": "0aa7f4b3d3f2c97e14bee9dd0ad26ad1c24e0f02fcf9a50e3b6983c4c0a88966",
+      "verified": null
+    },
+    {
       "id": "20261219-230126-photo-cee972f3",
       "createdAt": "2026-12-19T23:01:26Z",
       "category": "photo",
