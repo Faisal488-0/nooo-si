@@ -2,6 +2,40 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261220-232953-morse-58136430",
+      "createdAt": "2026-12-20T23:29:53Z",
+      "category": "morse",
+      "locale": "en",
+      "eyebrow": null,
+      "headline": "Blink “NO CALLS” with a flashlight",
+      "body": "Ship captains used to send this. Now you can.",
+      "kicker": "Handle with boundaries.",
+      "visualPreset": {
+        "background": "stripes",
+        "palette": "night",
+        "character": "ufo",
+        "expression": "unbothered",
+        "sticker": "HARD NO",
+        "animation": "wobble",
+        "layout": "center",
+        "seed": 870813
+      },
+      "effect": "rain",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "phrase": 12,
+        "headline": 2,
+        "reply": 4
+      },
+      "contentHash": "581364308565da70efe6643eefec7e5362821857003e7a5af2e1a401b90be487",
+      "verified": null,
+      "code": {
+        "type": "morse",
+        "input": "NO CALLS",
+        "output": "-. --- / -.-. .- .-.. .-.. ..."
+      }
+    },
+    {
       "id": "20261220-191826-binary-4b863d0e",
       "createdAt": "2026-12-20T19:18:26Z",
       "category": "binary",

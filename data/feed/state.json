@@ -1,9 +1,9 @@
 {
   "engineVersion": "template-engine-v1",
-  "lastRunAt": "2026-12-20T19:18:26Z",
+  "lastRunAt": "2026-12-20T23:29:53Z",
   "lastResult": "item-added",
-  "lastItemId": "20261220-191826-binary-4b863d0e",
-  "lastCategory": "binary",
-  "totalItems": 256,
+  "lastItemId": "20261220-232953-morse-58136430",
+  "lastCategory": "morse",
+  "totalItems": 257,
   "note": "lastRunAt is when the item was generated. It is live once this file is served by nooo.si; the workflow verifies that after deploying."
 }

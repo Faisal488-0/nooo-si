@@ -1,7 +1,41 @@
 {
-  "generatedAt": "2026-12-20T19:18:26Z",
-  "total": 256,
+  "generatedAt": "2026-12-20T23:29:53Z",
+  "total": 257,
   "items": [
+    {
+      "id": "20261220-232953-morse-58136430",
+      "createdAt": "2026-12-20T23:29:53Z",
+      "category": "morse",
+      "locale": "en",
+      "eyebrow": null,
+      "headline": "Blink “NO CALLS” with a flashlight",
+      "body": "Ship captains used to send this. Now you can.",
+      "kicker": "Handle with boundaries.",
+      "visualPreset": {
+        "background": "stripes",
+        "palette": "night",
+        "character": "ufo",
+        "expression": "unbothered",
+        "sticker": "HARD NO",
+        "animation": "wobble",
+        "layout": "center",
+        "seed": 870813
+      },
+      "effect": "rain",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "phrase": 12,
+        "headline": 2,
+        "reply": 4
+      },
+      "contentHash": "581364308565da70efe6643eefec7e5362821857003e7a5af2e1a401b90be487",
+      "verified": null,
+      "code": {
+        "type": "morse",
+        "input": "NO CALLS",
+        "output": "-. --- / -.-. .- .-.. .-.. ..."
+      }
+    },
     {
       "id": "20261220-191826-binary-4b863d0e",
       "createdAt": "2026-12-20T19:18:26Z",
@@ -904,40 +938,6 @@
         "license": "cc0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
         "landingUrl": "https://www.metmuseum.org/art/collection/search/569683"
-      }
-    },
-    {
-      "id": "20261203-045739-morse-74026495",
-      "createdAt": "2026-12-03T04:57:39Z",
-      "category": "morse",
-      "locale": "ar",
-      "eyebrow": null,
-      "headline": "«NOT TODAY» بشفرة مورس",
-      "body": "كانوا يرسلونها من السفن. الحين دورك.",
-      "kicker": "أرسلها لشخص يحتاجها.",
-      "visualPreset": {
-        "background": "checker",
-        "palette": "grape",
-        "character": "ufo",
-        "expression": "sleepy",
-        "sticker": "مو اليوم",
-        "animation": "wobble",
-        "layout": "center",
-        "seed": 536267
-      },
-      "effect": "zoom",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "phrase": 2,
-        "headline": 0,
-        "reply": 4
-      },
-      "contentHash": "7402649533158c451b09620638b1a6faa03f85d7740164309812e0b7de8561e1",
-      "verified": null,
-      "code": {
-        "type": "morse",
-        "input": "NOT TODAY",
-        "output": "-. --- - / - --- -.. .- -.--"
       }
     }
   ]
