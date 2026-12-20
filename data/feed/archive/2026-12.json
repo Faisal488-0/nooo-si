@@ -2,6 +2,34 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261220-142941-scifi-a28a1ce3",
+      "createdAt": "2026-12-20T14:29:41Z",
+      "category": "scifi",
+      "locale": "en",
+      "eyebrow": "Incoming transmission",
+      "headline": "Time traveler: can I borrow your weekend?",
+      "body": "NO has been sent to twelve galaxies. They agree.",
+      "kicker": "Refusal level: legendary.",
+      "visualPreset": {
+        "background": "rays",
+        "palette": "grape",
+        "character": "robot",
+        "expression": "angry",
+        "sticker": "NOT TODAY",
+        "animation": "wobble",
+        "layout": "right",
+        "seed": 278260
+      },
+      "effect": "glitch",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 4,
+        "reply": 4
+      },
+      "contentHash": "a28a1ce3b2bc77d77849fb66f4f48f24ab7a550104b9f37152af841ea8186dcd",
+      "verified": null
+    },
+    {
       "id": "20261220-080322-cat-d9b5716c",
       "createdAt": "2026-12-20T08:03:22Z",
       "category": "cat",

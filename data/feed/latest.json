@@ -1,7 +1,35 @@
 {
-  "generatedAt": "2026-12-20T08:03:22Z",
-  "total": 254,
+  "generatedAt": "2026-12-20T14:29:41Z",
+  "total": 255,
   "items": [
+    {
+      "id": "20261220-142941-scifi-a28a1ce3",
+      "createdAt": "2026-12-20T14:29:41Z",
+      "category": "scifi",
+      "locale": "en",
+      "eyebrow": "Incoming transmission",
+      "headline": "Time traveler: can I borrow your weekend?",
+      "body": "NO has been sent to twelve galaxies. They agree.",
+      "kicker": "Refusal level: legendary.",
+      "visualPreset": {
+        "background": "rays",
+        "palette": "grape",
+        "character": "robot",
+        "expression": "angry",
+        "sticker": "NOT TODAY",
+        "animation": "wobble",
+        "layout": "right",
+        "seed": 278260
+      },
+      "effect": "glitch",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 4,
+        "reply": 4
+      },
+      "contentHash": "a28a1ce3b2bc77d77849fb66f4f48f24ab7a550104b9f37152af841ea8186dcd",
+      "verified": null
+    },
     {
       "id": "20261220-080322-cat-d9b5716c",
       "createdAt": "2026-12-20T08:03:22Z",
@@ -911,34 +939,6 @@
         "input": "I SAID NO",
         "output": "01001001 00100000 01010011 01000001 01001001 01000100 00100000 01001110 01001111"
       }
-    },
-    {
-      "id": "20261201-065056-scifi-e0338b76",
-      "createdAt": "2026-12-01T06:50:56Z",
-      "category": "scifi",
-      "locale": "ar",
-      "eyebrow": "إرسال وارد",
-      "headline": "أرضي: انقلني للدوام آنيًا.",
-      "body": "طلبك دخل ثقب أسود. ما يرجع منه شي.",
-      "kicker": "أرسلها لشخص يحتاجها.",
-      "visualPreset": {
-        "background": "rays",
-        "palette": "night",
-        "character": "ufo",
-        "expression": "unbothered",
-        "sticker": "لااا!",
-        "animation": "wobble",
-        "layout": "right",
-        "seed": 646313
-      },
-      "effect": "rain",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "ask": 3,
-        "reply": 13
-      },
-      "contentHash": "e0338b76fe1aca26ec7e9fe5371d08cf328e443cbd34e9b93e9a3efb597f483d",
-      "verified": null
     }
   ]
 }
