@@ -2,6 +2,44 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261221-053138-photo-353ca680",
+      "createdAt": "2026-12-21T05:31:38Z",
+      "category": "photo",
+      "locale": "ar",
+      "eyebrow": null,
+      "headline": "الدبّ حين طلبوا منه الاستيقاظ للربيع:",
+      "body": "الربيع يستطيع الانتظار. أنا في اجتماع مع وسادتي.",
+      "kicker": "مختومة ومرفوضة.",
+      "visualPreset": {
+        "background": "rays",
+        "palette": "grape",
+        "character": "printer",
+        "expression": "dramatic",
+        "sticker": "مستحيل",
+        "animation": "bounce",
+        "layout": "center",
+        "seed": 495659
+      },
+      "effect": "confetti",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "theme": 8
+      },
+      "contentHash": "353ca680b976471c7652910ace57171f0b0c4c0042166ecc0772cbca9c29e871",
+      "verified": null,
+      "photo": {
+        "file": "data/feed/img/20261221-053138-6e69d106.jpg",
+        "sourceId": "6e69d106-91ff-4a94-9877-407009a37ba1",
+        "theme": "bear",
+        "title": "Bear figure and spill holder",
+        "creator": "Parker Pottery",
+        "provider": "met",
+        "license": "cc0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "landingUrl": "https://www.metmuseum.org/art/collection/search/435"
+      }
+    },
+    {
       "id": "20261220-232953-morse-58136430",
       "createdAt": "2026-12-20T23:29:53Z",
       "category": "morse",
