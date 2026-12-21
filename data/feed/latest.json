@@ -1,7 +1,44 @@
 {
-  "generatedAt": "2026-12-21T15:06:00Z",
-  "total": 259,
+  "generatedAt": "2026-12-21T22:36:22Z",
+  "total": 260,
   "items": [
+    {
+      "id": "20261221-223622-global-35611e24",
+      "createdAt": "2026-12-21T22:36:22Z",
+      "category": "global",
+      "locale": "ar",
+      "eyebrow": null,
+      "headline": "لا اليوم جاية من الهوسا",
+      "body": "قلها همس عشان رفض غامض.",
+      "kicker": "الحدود ١ — الفوضى ٠.",
+      "visualPreset": {
+        "background": "zigzag",
+        "palette": "mint",
+        "character": "planet",
+        "expression": "unbothered",
+        "sticker": "لا.",
+        "animation": "shake",
+        "layout": "center",
+        "seed": 458928
+      },
+      "effect": "rain",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "lang": 25,
+        "headline": 2,
+        "reply": 5
+      },
+      "contentHash": "35611e24dd57f8c68cb49a739fa4f4bdf5834fcd2d5959538b625c68a1645eb5",
+      "verified": true,
+      "lang": {
+        "id": "ha",
+        "name": "الهوسا",
+        "no": "A'a",
+        "translit": "",
+        "dir": "ltr",
+        "sourceUrl": "https://omniglot.com/language/phrases/yesnomaybe.htm"
+      }
+    },
     {
       "id": "20261221-150600-monday-144c4e81",
       "createdAt": "2026-12-21T15:06:00Z",
@@ -902,43 +939,6 @@
       },
       "contentHash": "23ea9af07afa57cc0e946172800125d311b25ef219d65712ec289a56002fdb2d",
       "verified": null
-    },
-    {
-      "id": "20261212-074110-global-4d7f0b0e",
-      "createdAt": "2026-12-12T07:41:10Z",
-      "category": "global",
-      "locale": "ar",
-      "eyebrow": null,
-      "headline": "لا اليوم جاية من المنغولية",
-      "body": "نصيحة سفر: تعلّمها قبل «نعم».",
-      "kicker": "مستوى الرفض: أسطوري.",
-      "visualPreset": {
-        "background": "grid",
-        "palette": "tangerine",
-        "character": "cat",
-        "expression": "dramatic",
-        "sticker": "مرفوض",
-        "animation": "pop",
-        "layout": "right",
-        "seed": 249412
-      },
-      "effect": "confetti",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "lang": 43,
-        "headline": 2,
-        "reply": 8
-      },
-      "contentHash": "4d7f0b0e51cfdb9d4a5b4382d49ad9f539f6175d274bdaaab9df0548d7310790",
-      "verified": true,
-      "lang": {
-        "id": "mn",
-        "name": "المنغولية",
-        "no": "Үгүй",
-        "translit": "Ügüi",
-        "dir": "ltr",
-        "sourceUrl": "https://berlitz.com/blog/yes-no-different-languages"
-      }
     }
   ]
 }

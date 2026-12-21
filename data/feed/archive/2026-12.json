@@ -2,6 +2,43 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261221-223622-global-35611e24",
+      "createdAt": "2026-12-21T22:36:22Z",
+      "category": "global",
+      "locale": "ar",
+      "eyebrow": null,
+      "headline": "لا اليوم جاية من الهوسا",
+      "body": "قلها همس عشان رفض غامض.",
+      "kicker": "الحدود ١ — الفوضى ٠.",
+      "visualPreset": {
+        "background": "zigzag",
+        "palette": "mint",
+        "character": "planet",
+        "expression": "unbothered",
+        "sticker": "لا.",
+        "animation": "shake",
+        "layout": "center",
+        "seed": 458928
+      },
+      "effect": "rain",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "lang": 25,
+        "headline": 2,
+        "reply": 5
+      },
+      "contentHash": "35611e24dd57f8c68cb49a739fa4f4bdf5834fcd2d5959538b625c68a1645eb5",
+      "verified": true,
+      "lang": {
+        "id": "ha",
+        "name": "الهوسا",
+        "no": "A'a",
+        "translit": "",
+        "dir": "ltr",
+        "sourceUrl": "https://omniglot.com/language/phrases/yesnomaybe.htm"
+      }
+    },
+    {
       "id": "20261221-150600-monday-144c4e81",
       "createdAt": "2026-12-21T15:06:00Z",
       "category": "monday",
