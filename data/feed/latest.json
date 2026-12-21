@@ -1,7 +1,35 @@
 {
-  "generatedAt": "2026-12-21T05:31:38Z",
-  "total": 258,
+  "generatedAt": "2026-12-21T15:06:00Z",
+  "total": 259,
   "items": [
+    {
+      "id": "20261221-150600-monday-144c4e81",
+      "createdAt": "2026-12-21T15:06:00Z",
+      "category": "monday",
+      "locale": "en",
+      "eyebrow": "Monday morning",
+      "headline": "Traffic: expect 45 extra minutes.",
+      "body": "I'm not lazy, I'm in energy-saving mode.",
+      "kicker": "No regrets. Just no.",
+      "visualPreset": {
+        "background": "dots",
+        "palette": "mint",
+        "character": "mug",
+        "expression": "smug",
+        "sticker": "DENIED",
+        "animation": "bounce",
+        "layout": "left",
+        "seed": 393794
+      },
+      "effect": "echo",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 5,
+        "reply": 5
+      },
+      "contentHash": "144c4e81595f24000b891c69b440a4039bde3edb258be6cf523f0b05fb869891",
+      "verified": null
+    },
     {
       "id": "20261221-053138-photo-353ca680",
       "createdAt": "2026-12-21T05:31:38Z",
@@ -911,34 +939,6 @@
         "dir": "ltr",
         "sourceUrl": "https://berlitz.com/blog/yes-no-different-languages"
       }
-    },
-    {
-      "id": "20261211-145836-monday-5213ad5f",
-      "createdAt": "2026-12-11T14:58:36Z",
-      "category": "monday",
-      "locale": "ar",
-      "eyebrow": "صباح أول يوم دوام",
-      "headline": "تطبيق النادي: سلسلتك الأسبوعية تبدأ الحين!",
-      "body": "صحّوني يوم الثلاثاء.",
-      "kicker": "معتمدة من وزارة «لا».",
-      "visualPreset": {
-        "background": "dots",
-        "palette": "cyan",
-        "character": "mug",
-        "expression": "smug",
-        "sticker": "لا.",
-        "animation": "bounce",
-        "layout": "center",
-        "seed": 767938
-      },
-      "effect": "glitch",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "ask": 10,
-        "reply": 13
-      },
-      "contentHash": "5213ad5f3b7f5c738f00f88668116b158b04dedaf204262c9571d16d590e69d2",
-      "verified": null
     }
   ]
 }
