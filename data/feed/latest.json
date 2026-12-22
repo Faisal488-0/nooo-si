@@ -1,7 +1,35 @@
 {
-  "generatedAt": "2026-12-22T11:30:20Z",
-  "total": 262,
+  "generatedAt": "2026-12-22T19:16:00Z",
+  "total": 263,
   "items": [
+    {
+      "id": "20261222-191600-relationship-1e3d1dff",
+      "createdAt": "2026-12-22T19:16:00Z",
+      "category": "relationship",
+      "locale": "ar",
+      "eyebrow": "الشريك يطلب",
+      "headline": "أختار لك لبسك كله؟",
+      "body": "خلنا نحافظ على الحلاوة ونترك التحكم.",
+      "kicker": "أرسلها لشخص يحتاجها.",
+      "visualPreset": {
+        "background": "rays",
+        "palette": "lime",
+        "character": "phone",
+        "expression": "smug",
+        "sticker": "انسى",
+        "animation": "float",
+        "layout": "right",
+        "seed": 587378
+      },
+      "effect": "rain",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 5,
+        "reply": 14
+      },
+      "contentHash": "1e3d1dff969e566ee04640655bb5e4ff6236309e9ebe63d6660e0ef389ebabb0",
+      "verified": null
+    },
     {
       "id": "20261222-113020-friends-7b874d13",
       "createdAt": "2026-12-22T11:30:20Z",
@@ -911,34 +939,6 @@
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
         "landingUrl": "https://www.metmuseum.org/art/collection/search/248815"
       }
-    },
-    {
-      "id": "20261214-050125-relationship-7d18a71f",
-      "createdAt": "2026-12-14T05:01:25Z",
-      "category": "relationship",
-      "locale": "en",
-      "eyebrow": "Your partner asks",
-      "headline": "Can I check your phone?",
-      "body": "Saying no to this is saying yes to us lasting.",
-      "kicker": "The next NO arrives next hour.",
-      "visualPreset": {
-        "background": "grid",
-        "palette": "bubblegum",
-        "character": "ghost",
-        "expression": "angry",
-        "sticker": "NOPE",
-        "animation": "tilt",
-        "layout": "left",
-        "seed": 739222
-      },
-      "effect": "glitch",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "ask": 0,
-        "reply": 10
-      },
-      "contentHash": "7d18a71f8e7994c8ef499d3a657ee987bdf4181951ff13ff8f980408c7e6a3fa",
-      "verified": null
     }
   ]
 }
