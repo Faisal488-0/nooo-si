@@ -2,6 +2,34 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261222-113020-friends-7b874d13",
+      "createdAt": "2026-12-22T11:30:20Z",
+      "category": "friends",
+      "locale": "en",
+      "eyebrow": "Your friend asks",
+      "headline": "Watch my three cats, two parrots and a lizard this week?",
+      "body": "Love the energy. Declining the itinerary.",
+      "kicker": "Copy. Paste. Decline.",
+      "visualPreset": {
+        "background": "halftone",
+        "palette": "lemon",
+        "character": "mug",
+        "expression": "shocked",
+        "sticker": "LOL NO",
+        "animation": "float",
+        "layout": "center",
+        "seed": 277919
+      },
+      "effect": "glitch",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 6,
+        "reply": 15
+      },
+      "contentHash": "7b874d13bfec0e652536662aa87eb2b4ab07ed64c6b67f6975667dd05cdef6b9",
+      "verified": null
+    },
+    {
       "id": "20261222-035400-boss-83b205f0",
       "createdAt": "2026-12-22T03:54:00Z",
       "category": "boss",
