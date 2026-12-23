@@ -2,6 +2,34 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261223-055613-scifi-6c19338a",
+      "createdAt": "2026-12-23T05:56:13Z",
+      "category": "scifi",
+      "locale": "ar",
+      "eyebrow": "إرسال وارد",
+      "headline": "المحطة الأرضية: ألغِ استراحة القهوة.",
+      "body": "جاري نقل ردي إليك الآن: لااااا.",
+      "kicker": "معتمدة من قطط العالم.",
+      "visualPreset": {
+        "background": "dots",
+        "palette": "cyan",
+        "character": "ufo",
+        "expression": "unbothered",
+        "sticker": "أبدًا",
+        "animation": "pop",
+        "layout": "center",
+        "seed": 164376
+      },
+      "effect": "confetti",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 0,
+        "reply": 15
+      },
+      "contentHash": "6c19338a0353621edba2590965e5ba6d772990340a87357ae423b9cfc91a5ddd",
+      "verified": null
+    },
+    {
       "id": "20261222-235109-photo-b3882341",
       "createdAt": "2026-12-22T23:51:09Z",
       "category": "photo",
