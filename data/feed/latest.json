@@ -1,7 +1,41 @@
 {
-  "generatedAt": "2026-12-23T13:41:25Z",
-  "total": 266,
+  "generatedAt": "2026-12-23T19:56:37Z",
+  "total": 267,
   "items": [
+    {
+      "id": "20261223-195637-morse-a2f899ce",
+      "createdAt": "2026-12-23T19:56:37Z",
+      "category": "morse",
+      "locale": "ar",
+      "eyebrow": null,
+      "headline": "انقرها على الطاولة: «NO MORE»",
+      "body": "نقطة نقطة شرطة يعني الموضوع جد.",
+      "kicker": "الحدود ١ — الفوضى ٠.",
+      "visualPreset": {
+        "background": "zigzag",
+        "palette": "mint",
+        "character": "robot",
+        "expression": "shocked",
+        "sticker": "لااا!",
+        "animation": "shake",
+        "layout": "right",
+        "seed": 514532
+      },
+      "effect": "rain",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "phrase": 14,
+        "headline": 1,
+        "reply": 0
+      },
+      "contentHash": "a2f899ce9d185be3bbe1263db6827b3638a120cdd5d9359ed648184a89ebf1e9",
+      "verified": null,
+      "code": {
+        "type": "morse",
+        "input": "NO MORE",
+        "output": "-. --- / -- --- .-. ."
+      }
+    },
     {
       "id": "20261223-134125-binary-8d974fcd",
       "createdAt": "2026-12-23T13:41:25Z",
@@ -905,40 +939,6 @@
       },
       "contentHash": "86c94fb9a5ad043d36fcff7dfed0bb3ab9819168c1802343b203e055d4f8dc27",
       "verified": null
-    },
-    {
-      "id": "20261216-185449-morse-ac4d8835",
-      "createdAt": "2026-12-16T18:54:49Z",
-      "category": "morse",
-      "locale": "en",
-      "eyebrow": null,
-      "headline": "“NO” in Morse code",
-      "body": "Quiet, polite and impossible to argue with.",
-      "kicker": "Boundaries 1 — Chaos 0.",
-      "visualPreset": {
-        "background": "grid",
-        "palette": "cyan",
-        "character": "ufo",
-        "expression": "smug",
-        "sticker": "HARD NO",
-        "animation": "float",
-        "layout": "left",
-        "seed": 130665
-      },
-      "effect": "none",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "phrase": 0,
-        "headline": 0,
-        "reply": 7
-      },
-      "contentHash": "ac4d88354aee33380c023642cd2479aac2f600a238578f4dd8532fccd115fba7",
-      "verified": null,
-      "code": {
-        "type": "morse",
-        "input": "NO",
-        "output": "-. ---"
-      }
     }
   ]
 }

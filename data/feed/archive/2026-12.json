@@ -2,6 +2,40 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261223-195637-morse-a2f899ce",
+      "createdAt": "2026-12-23T19:56:37Z",
+      "category": "morse",
+      "locale": "ar",
+      "eyebrow": null,
+      "headline": "انقرها على الطاولة: «NO MORE»",
+      "body": "نقطة نقطة شرطة يعني الموضوع جد.",
+      "kicker": "الحدود ١ — الفوضى ٠.",
+      "visualPreset": {
+        "background": "zigzag",
+        "palette": "mint",
+        "character": "robot",
+        "expression": "shocked",
+        "sticker": "لااا!",
+        "animation": "shake",
+        "layout": "right",
+        "seed": 514532
+      },
+      "effect": "rain",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "phrase": 14,
+        "headline": 1,
+        "reply": 0
+      },
+      "contentHash": "a2f899ce9d185be3bbe1263db6827b3638a120cdd5d9359ed648184a89ebf1e9",
+      "verified": null,
+      "code": {
+        "type": "morse",
+        "input": "NO MORE",
+        "output": "-. --- / -- --- .-. ."
+      }
+    },
+    {
       "id": "20261223-134125-binary-8d974fcd",
       "createdAt": "2026-12-23T13:41:25Z",
       "category": "binary",
