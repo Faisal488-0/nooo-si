@@ -2,6 +2,34 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261224-061431-monday-efb07cde",
+      "createdAt": "2026-12-24T06:14:31Z",
+      "category": "monday",
+      "locale": "ar",
+      "eyebrow": "صباح أول يوم دوام",
+      "headline": "مكينة القهوة: خارج الخدمة.",
+      "body": "انسحبت من أول يوم. نشوفكم ثاني يوم.",
+      "kicker": "«لا» طازجة، مخبوزة هالساعة.",
+      "visualPreset": {
+        "background": "checker",
+        "palette": "tangerine",
+        "character": "mug",
+        "expression": "smug",
+        "sticker": "لا.",
+        "animation": "tilt",
+        "layout": "center",
+        "seed": 98562
+      },
+      "effect": "stamp",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 3,
+        "reply": 2
+      },
+      "contentHash": "efb07cde55fb5e26c9d26354ce610315ada699eb80a7ef44f2c113b47ff50fac",
+      "verified": null
+    },
+    {
       "id": "20261224-001716-office-255a1953",
       "createdAt": "2026-12-24T00:17:16Z",
       "category": "office",

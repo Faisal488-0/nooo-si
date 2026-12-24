@@ -1,9 +1,9 @@
 {
   "engineVersion": "template-engine-v1",
-  "lastRunAt": "2026-12-24T00:17:16Z",
+  "lastRunAt": "2026-12-24T06:14:31Z",
   "lastResult": "item-added",
-  "lastItemId": "20261224-001716-office-255a1953",
-  "lastCategory": "office",
-  "totalItems": 268,
+  "lastItemId": "20261224-061431-monday-efb07cde",
+  "lastCategory": "monday",
+  "totalItems": 269,
   "note": "lastRunAt is when the item was generated. It is live once this file is served by nooo.si; the workflow verifies that after deploying."
 }

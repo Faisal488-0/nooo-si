@@ -1,7 +1,35 @@
 {
-  "generatedAt": "2026-12-24T00:17:16Z",
-  "total": 268,
+  "generatedAt": "2026-12-24T06:14:31Z",
+  "total": 269,
   "items": [
+    {
+      "id": "20261224-061431-monday-efb07cde",
+      "createdAt": "2026-12-24T06:14:31Z",
+      "category": "monday",
+      "locale": "ar",
+      "eyebrow": "صباح أول يوم دوام",
+      "headline": "مكينة القهوة: خارج الخدمة.",
+      "body": "انسحبت من أول يوم. نشوفكم ثاني يوم.",
+      "kicker": "«لا» طازجة، مخبوزة هالساعة.",
+      "visualPreset": {
+        "background": "checker",
+        "palette": "tangerine",
+        "character": "mug",
+        "expression": "smug",
+        "sticker": "لا.",
+        "animation": "tilt",
+        "layout": "center",
+        "seed": 98562
+      },
+      "effect": "stamp",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 3,
+        "reply": 2
+      },
+      "contentHash": "efb07cde55fb5e26c9d26354ce610315ada699eb80a7ef44f2c113b47ff50fac",
+      "verified": null
+    },
     {
       "id": "20261224-001716-office-255a1953",
       "createdAt": "2026-12-24T00:17:16Z",
@@ -911,34 +939,6 @@
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
         "landingUrl": "https://www.metmuseum.org/art/collection/search/61071"
       }
-    },
-    {
-      "id": "20261217-071423-monday-06a314cf",
-      "createdAt": "2026-12-17T07:14:23Z",
-      "category": "monday",
-      "locale": "en",
-      "eyebrow": "Monday morning",
-      "headline": "Monday: ready for a productive week?",
-      "body": "Monday filed a request. Request denied.",
-      "kicker": "Boundaries 1 — Chaos 0.",
-      "visualPreset": {
-        "background": "halftone",
-        "palette": "mint",
-        "character": "alarm",
-        "expression": "angry",
-        "sticker": "NOPE",
-        "animation": "pulse",
-        "layout": "right",
-        "seed": 723273
-      },
-      "effect": "echo",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "ask": 1,
-        "reply": 8
-      },
-      "contentHash": "06a314cfcdbf4df619ad4597a60e080fe24a1ac24031d0a7bbf64b6b36ee5d4c",
-      "verified": null
     }
   ]
 }
