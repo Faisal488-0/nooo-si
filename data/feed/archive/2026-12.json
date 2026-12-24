@@ -2,6 +2,34 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261224-001716-office-255a1953",
+      "createdAt": "2026-12-24T00:17:16Z",
+      "category": "office",
+      "locale": "ar",
+      "eyebrow": "حياة المكتب",
+      "headline": "شغّل الكاميرا لو سمحت. وابتسم أكثر.",
+      "body": "حجزت اجتماع عشان أقول لا. والاجتماع الحين.",
+      "kicker": "مختومة ومرفوضة.",
+      "visualPreset": {
+        "background": "dots",
+        "palette": "grape",
+        "character": "laptop",
+        "expression": "shocked",
+        "sticker": "مرفوض",
+        "animation": "tilt",
+        "layout": "right",
+        "seed": 723495
+      },
+      "effect": "stamp",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 10,
+        "reply": 1
+      },
+      "contentHash": "255a19532d1f1594be33c1f12b2a83eaa11e73bd686b64068070e5ae434b2b6e",
+      "verified": null
+    },
+    {
       "id": "20261223-195637-morse-a2f899ce",
       "createdAt": "2026-12-23T19:56:37Z",
       "category": "morse",
