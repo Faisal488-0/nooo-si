@@ -1,7 +1,45 @@
 {
-  "generatedAt": "2026-12-24T06:14:31Z",
-  "total": 269,
+  "generatedAt": "2026-12-24T13:52:51Z",
+  "total": 270,
   "items": [
+    {
+      "id": "20261224-135251-photo-1ffa095c",
+      "createdAt": "2026-12-24T13:52:51Z",
+      "category": "photo",
+      "locale": "ar",
+      "eyebrow": null,
+      "headline": "الكلب حين طُلب منه ألا ينبح على ساعي البريد:",
+      "body": "هذه وظيفتي. لا.",
+      "kicker": "«اللا» الجاية بعد ساعة.",
+      "visualPreset": {
+        "background": "burst",
+        "palette": "cyan",
+        "character": "phone",
+        "expression": "dramatic",
+        "sticker": "أبدًا",
+        "animation": "pop",
+        "layout": "center",
+        "seed": 362860
+      },
+      "effect": "rain",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "theme": 1
+      },
+      "contentHash": "1ffa095c0a847eda1309ca692d71b8b3e20c95edee78b51654eeba5e46559ef1",
+      "verified": null,
+      "photo": {
+        "file": "data/feed/img/20261224-135251-50cdbc14.jpg",
+        "sourceId": "50cdbc14-ad0f-4093-938a-7364dc4076a8",
+        "theme": "dog",
+        "title": "Mechanical Dog",
+        "creator": "",
+        "provider": "met",
+        "license": "cc0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "landingUrl": "https://www.metmuseum.org/art/collection/search/544519"
+      }
+    },
     {
       "id": "20261224-061431-monday-efb07cde",
       "createdAt": "2026-12-24T06:14:31Z",
@@ -901,44 +939,6 @@
       },
       "contentHash": "b3213a3b7de9d6549ba2c355ca3b736a4d2ef47c8cfd2e729e41129227459a3e",
       "verified": null
-    },
-    {
-      "id": "20261217-142144-photo-5a80bc47",
-      "createdAt": "2026-12-17T14:21:44Z",
-      "category": "photo",
-      "locale": "en",
-      "eyebrow": null,
-      "headline": "The rooster at 4:59 a.m.:",
-      "body": "The sun asked for permission. I said no. Then I said it louder.",
-      "kicker": "Status: NOOO delivered.",
-      "visualPreset": {
-        "background": "space",
-        "palette": "night",
-        "character": "laptop",
-        "expression": "smug",
-        "sticker": "NO.",
-        "animation": "pop",
-        "layout": "left",
-        "seed": 836661
-      },
-      "effect": "glitch",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "theme": 5
-      },
-      "contentHash": "5a80bc47861dd0b8e7bb4b36c7705d26a1ef555ba93c416be1ec85f48c2e2368",
-      "verified": null,
-      "photo": {
-        "file": "data/feed/img/20261217-142144-6c467589.jpg",
-        "sourceId": "6c467589-08e4-4ee5-beb0-c3290f0820ff",
-        "theme": "rooster",
-        "title": "Vessel in the Form of a Heavenly Rooster",
-        "creator": "",
-        "provider": "met",
-        "license": "cc0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "landingUrl": "https://www.metmuseum.org/art/collection/search/61071"
-      }
     }
   ]
 }

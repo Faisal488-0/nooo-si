@@ -2,6 +2,44 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261224-135251-photo-1ffa095c",
+      "createdAt": "2026-12-24T13:52:51Z",
+      "category": "photo",
+      "locale": "ar",
+      "eyebrow": null,
+      "headline": "الكلب حين طُلب منه ألا ينبح على ساعي البريد:",
+      "body": "هذه وظيفتي. لا.",
+      "kicker": "«اللا» الجاية بعد ساعة.",
+      "visualPreset": {
+        "background": "burst",
+        "palette": "cyan",
+        "character": "phone",
+        "expression": "dramatic",
+        "sticker": "أبدًا",
+        "animation": "pop",
+        "layout": "center",
+        "seed": 362860
+      },
+      "effect": "rain",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "theme": 1
+      },
+      "contentHash": "1ffa095c0a847eda1309ca692d71b8b3e20c95edee78b51654eeba5e46559ef1",
+      "verified": null,
+      "photo": {
+        "file": "data/feed/img/20261224-135251-50cdbc14.jpg",
+        "sourceId": "50cdbc14-ad0f-4093-938a-7364dc4076a8",
+        "theme": "dog",
+        "title": "Mechanical Dog",
+        "creator": "",
+        "provider": "met",
+        "license": "cc0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "landingUrl": "https://www.metmuseum.org/art/collection/search/544519"
+      }
+    },
+    {
       "id": "20261224-061431-monday-efb07cde",
       "createdAt": "2026-12-24T06:14:31Z",
       "category": "monday",
