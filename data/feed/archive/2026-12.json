@@ -2,6 +2,34 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261224-195805-boss-f6cea3b4",
+      "createdAt": "2026-12-24T19:58:05Z",
+      "category": "boss",
+      "locale": "en",
+      "eyebrow": "The boss asks",
+      "headline": "Can you start next week's work this weekend?",
+      "body": "That's a hard no, delivered with a soft smile.",
+      "kicker": "Echo: no… no… no…",
+      "visualPreset": {
+        "background": "zigzag",
+        "palette": "night",
+        "character": "laptop",
+        "expression": "sleepy",
+        "sticker": "LOL NO",
+        "animation": "pop",
+        "layout": "left",
+        "seed": 113168
+      },
+      "effect": "glitch",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 12,
+        "reply": 13
+      },
+      "contentHash": "f6cea3b44555bcfa2f06591ee327789d64eb79043e1886aba2be95ef6e80cae0",
+      "verified": null
+    },
+    {
       "id": "20261224-135251-photo-1ffa095c",
       "createdAt": "2026-12-24T13:52:51Z",
       "category": "photo",
