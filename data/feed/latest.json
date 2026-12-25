@@ -1,7 +1,45 @@
 {
-  "generatedAt": "2026-12-25T19:48:52Z",
-  "total": 275,
+  "generatedAt": "2026-12-25T23:57:31Z",
+  "total": 276,
   "items": [
+    {
+      "id": "20261225-235731-photo-6e987670",
+      "createdAt": "2026-12-25T23:57:31Z",
+      "category": "photo",
+      "locale": "en",
+      "eyebrow": null,
+      "headline": "Owl hearing 'let's circle back':",
+      "body": "I circle at night. This is not a circle. No.",
+      "kicker": "Handle with boundaries.",
+      "visualPreset": {
+        "background": "zigzag",
+        "palette": "bubblegum",
+        "character": "mug",
+        "expression": "sleepy",
+        "sticker": "NOOO!",
+        "animation": "tilt",
+        "layout": "right",
+        "seed": 324808
+      },
+      "effect": "echo",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "theme": 2
+      },
+      "contentHash": "6e987670c03851ea6e39e913a6dc7844eb5fb8f339be41dc3a921f8f59f5c29d",
+      "verified": null,
+      "photo": {
+        "file": "data/feed/img/20261225-235731-88ceefac.jpg",
+        "sourceId": "88ceefac-29a2-4d7b-ac49-1b025258f766",
+        "theme": "owl",
+        "title": "Owl",
+        "creator": "",
+        "provider": "met",
+        "license": "cc0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "landingUrl": "https://www.metmuseum.org/art/collection/search/199317"
+      }
+    },
     {
       "id": "20261225-194852-scifi-48a6a7f0",
       "createdAt": "2026-12-25T19:48:52Z",
@@ -900,44 +938,6 @@
         "type": "morse",
         "input": "STILL NO",
         "output": "... - .. .-.. .-.. / -. ---"
-      }
-    },
-    {
-      "id": "20261218-215529-photo-cd84425a",
-      "createdAt": "2026-12-18T21:55:29Z",
-      "category": "photo",
-      "locale": "ar",
-      "eyebrow": null,
-      "headline": "القرد حين طلبوا منه شرح ملف الإكسل:",
-      "body": "أعرف الموز فقط. لا.",
-      "kicker": "معتمدة من قطط العالم.",
-      "visualPreset": {
-        "background": "dots",
-        "palette": "tomato",
-        "character": "printer",
-        "expression": "dramatic",
-        "sticker": "مو اليوم",
-        "animation": "float",
-        "layout": "center",
-        "seed": 380744
-      },
-      "effect": "rain",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "theme": 6
-      },
-      "contentHash": "cd84425aabdb247998caab765211c4e2e784b4362c8f39c1b26c4e949e4fb1f9",
-      "verified": null,
-      "photo": {
-        "file": "data/feed/img/20261218-215529-ce3cdfa8.jpg",
-        "sourceId": "ce3cdfa8-2468-463d-8def-57bccd6026fe",
-        "theme": "monkey",
-        "title": "Design Amulet with a Hippopotamus (? ) Head on the Back Pierced for Stringing, and a Left-facing Monkey as the Device",
-        "creator": "",
-        "provider": "met",
-        "license": "cc0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "landingUrl": "https://www.metmuseum.org/art/collection/search/544413"
       }
     }
   ]
