@@ -2,6 +2,34 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261225-055521-relationship-344c05e7",
+      "createdAt": "2026-12-25T05:55:21Z",
+      "category": "relationship",
+      "locale": "en",
+      "eyebrow": "Your partner asks",
+      "headline": "Could you change your whole personality… a little?",
+      "body": "I love us. I also love boundaries.",
+      "kicker": "Echo: no… no… no…",
+      "visualPreset": {
+        "background": "space",
+        "palette": "bubblegum",
+        "character": "heart",
+        "expression": "dramatic",
+        "sticker": "NOPE",
+        "animation": "pulse",
+        "layout": "left",
+        "seed": 721656
+      },
+      "effect": "glitch",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 3,
+        "reply": 1
+      },
+      "contentHash": "344c05e75ffa7e54bc800a99ed2303f79fafc9a9ee33d78509355b8c497f7583",
+      "verified": null
+    },
+    {
       "id": "20261225-001221-friends-8d8fef6f",
       "createdAt": "2026-12-25T00:12:21Z",
       "category": "friends",

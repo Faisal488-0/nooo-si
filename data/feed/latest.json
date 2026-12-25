@@ -1,7 +1,35 @@
 {
-  "generatedAt": "2026-12-25T00:12:21Z",
-  "total": 272,
+  "generatedAt": "2026-12-25T05:55:21Z",
+  "total": 273,
   "items": [
+    {
+      "id": "20261225-055521-relationship-344c05e7",
+      "createdAt": "2026-12-25T05:55:21Z",
+      "category": "relationship",
+      "locale": "en",
+      "eyebrow": "Your partner asks",
+      "headline": "Could you change your whole personality… a little?",
+      "body": "I love us. I also love boundaries.",
+      "kicker": "Echo: no… no… no…",
+      "visualPreset": {
+        "background": "space",
+        "palette": "bubblegum",
+        "character": "heart",
+        "expression": "dramatic",
+        "sticker": "NOPE",
+        "animation": "pulse",
+        "layout": "left",
+        "seed": 721656
+      },
+      "effect": "glitch",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 3,
+        "reply": 1
+      },
+      "contentHash": "344c05e75ffa7e54bc800a99ed2303f79fafc9a9ee33d78509355b8c497f7583",
+      "verified": null
+    },
     {
       "id": "20261225-001221-friends-8d8fef6f",
       "createdAt": "2026-12-25T00:12:21Z",
@@ -910,34 +938,6 @@
         "reply": 9
       },
       "contentHash": "3fb247f7ab94911aa96d45e9069baca3a75a0576f53ea45bce365886bbf255fe",
-      "verified": null
-    },
-    {
-      "id": "20261218-051528-relationship-9c6045a7",
-      "createdAt": "2026-12-18T05:15:28Z",
-      "category": "relationship",
-      "locale": "ar",
-      "eyebrow": "الشريك يطلب",
-      "headline": "تقدر تغيّر شخصيتك كلها… شوي؟",
-      "body": "العلاقة الصحية فيها زر «لا». وأنا ضغطته.",
-      "kicker": "«لا» طازجة، مخبوزة هالساعة.",
-      "visualPreset": {
-        "background": "rays",
-        "palette": "tomato",
-        "character": "phone",
-        "expression": "smug",
-        "sticker": "أبدًا",
-        "animation": "wobble",
-        "layout": "left",
-        "seed": 775596
-      },
-      "effect": "glitch",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "ask": 3,
-        "reply": 12
-      },
-      "contentHash": "9c6045a7eca178803962add38ec140311ad57b97654f36542030316e417f611b",
       "verified": null
     }
   ]
