@@ -2,6 +2,34 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261225-194852-scifi-48a6a7f0",
+      "createdAt": "2026-12-25T19:48:52Z",
+      "category": "scifi",
+      "locale": "en",
+      "eyebrow": "Incoming transmission",
+      "headline": "Visitor: take me to your leader.",
+      "body": "In my galaxy we have 300 words for no. I'm using all of them.",
+      "kicker": "Echo: no… no… no…",
+      "visualPreset": {
+        "background": "rays",
+        "palette": "tomato",
+        "character": "robot",
+        "expression": "dramatic",
+        "sticker": "NOT TODAY",
+        "animation": "pop",
+        "layout": "right",
+        "seed": 535887
+      },
+      "effect": "confetti",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 1,
+        "reply": 7
+      },
+      "contentHash": "48a6a7f081e5aed6c0fc645ac3ccd8c9c030d4c4eac21d1c102b0768c570c27e",
+      "verified": null
+    },
+    {
       "id": "20261225-134011-cat-bb51cdcf",
       "createdAt": "2026-12-25T13:40:11Z",
       "category": "cat",

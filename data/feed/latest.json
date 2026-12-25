@@ -1,7 +1,35 @@
 {
-  "generatedAt": "2026-12-25T13:40:11Z",
-  "total": 274,
+  "generatedAt": "2026-12-25T19:48:52Z",
+  "total": 275,
   "items": [
+    {
+      "id": "20261225-194852-scifi-48a6a7f0",
+      "createdAt": "2026-12-25T19:48:52Z",
+      "category": "scifi",
+      "locale": "en",
+      "eyebrow": "Incoming transmission",
+      "headline": "Visitor: take me to your leader.",
+      "body": "In my galaxy we have 300 words for no. I'm using all of them.",
+      "kicker": "Echo: no… no… no…",
+      "visualPreset": {
+        "background": "rays",
+        "palette": "tomato",
+        "character": "robot",
+        "expression": "dramatic",
+        "sticker": "NOT TODAY",
+        "animation": "pop",
+        "layout": "right",
+        "seed": 535887
+      },
+      "effect": "confetti",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 1,
+        "reply": 7
+      },
+      "contentHash": "48a6a7f081e5aed6c0fc645ac3ccd8c9c030d4c4eac21d1c102b0768c570c27e",
+      "verified": null
+    },
     {
       "id": "20261225-134011-cat-bb51cdcf",
       "createdAt": "2026-12-25T13:40:11Z",
@@ -911,34 +939,6 @@
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
         "landingUrl": "https://www.metmuseum.org/art/collection/search/544413"
       }
-    },
-    {
-      "id": "20261218-174132-scifi-e53ba0bb",
-      "createdAt": "2026-12-18T17:41:32Z",
-      "category": "scifi",
-      "locale": "ar",
-      "eyebrow": "إرسال وارد",
-      "headline": "مسافر عبر الزمن: سلّفني الويكند مالك؟",
-      "body": "في مجرتنا ٣٠٠ كلمة لـ«لا». وبستخدمها كلها.",
-      "kicker": "تُستخدم مع الحدود.",
-      "visualPreset": {
-        "background": "grid",
-        "palette": "tomato",
-        "character": "planet",
-        "expression": "shocked",
-        "sticker": "مرفوض",
-        "animation": "wobble",
-        "layout": "right",
-        "seed": 691876
-      },
-      "effect": "glitch",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "ask": 4,
-        "reply": 7
-      },
-      "contentHash": "e53ba0bb7e73976379beb325d170d68f6668637c4463b9a22f984134c51d5b54",
-      "verified": null
     }
   ]
 }
