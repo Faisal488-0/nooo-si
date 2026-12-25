@@ -1,7 +1,35 @@
 {
-  "generatedAt": "2026-12-25T05:55:21Z",
-  "total": 273,
+  "generatedAt": "2026-12-25T13:40:11Z",
+  "total": 274,
   "items": [
+    {
+      "id": "20261225-134011-cat-bb51cdcf",
+      "createdAt": "2026-12-25T13:40:11Z",
+      "category": "cat",
+      "locale": "ar",
+      "eyebrow": "الإنسان للقطوة",
+      "headline": "بس صورة وحدة كيوت.",
+      "body": "أقبل عرضك، وأرفضه فورًا.",
+      "kicker": "«اللا» الجاية بعد ساعة.",
+      "visualPreset": {
+        "background": "rays",
+        "palette": "mint",
+        "character": "cat",
+        "expression": "smug",
+        "sticker": "لا قاطعة",
+        "animation": "pop",
+        "layout": "center",
+        "seed": 837964
+      },
+      "effect": "zoom",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 6,
+        "reply": 5
+      },
+      "contentHash": "bb51cdcf05bc664c7e2e8ff1a9d516b68aaa6cf632e2421e6f0ce404ede38805",
+      "verified": null
+    },
     {
       "id": "20261225-055521-relationship-344c05e7",
       "createdAt": "2026-12-25T05:55:21Z",
@@ -910,34 +938,6 @@
         "reply": 7
       },
       "contentHash": "e53ba0bb7e73976379beb325d170d68f6668637c4463b9a22f984134c51d5b54",
-      "verified": null
-    },
-    {
-      "id": "20261218-112055-cat-3fb247f7",
-      "createdAt": "2026-12-18T11:20:55Z",
-      "category": "cat",
-      "locale": "ar",
-      "eyebrow": "الإنسان للقطوة",
-      "headline": "أقدر أقعد على كرسيي؟",
-      "body": "الخرخرة يعني نعم. وهذي مو خرخرة.",
-      "kicker": "مختومة ومرفوضة.",
-      "visualPreset": {
-        "background": "dots",
-        "palette": "tomato",
-        "character": "cat",
-        "expression": "angry",
-        "sticker": "مو اليوم",
-        "animation": "pulse",
-        "layout": "right",
-        "seed": 815640
-      },
-      "effect": "zoom",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "ask": 9,
-        "reply": 9
-      },
-      "contentHash": "3fb247f7ab94911aa96d45e9069baca3a75a0576f53ea45bce365886bbf255fe",
       "verified": null
     }
   ]

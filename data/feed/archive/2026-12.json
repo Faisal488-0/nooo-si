@@ -2,6 +2,34 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261225-134011-cat-bb51cdcf",
+      "createdAt": "2026-12-25T13:40:11Z",
+      "category": "cat",
+      "locale": "ar",
+      "eyebrow": "الإنسان للقطوة",
+      "headline": "بس صورة وحدة كيوت.",
+      "body": "أقبل عرضك، وأرفضه فورًا.",
+      "kicker": "«اللا» الجاية بعد ساعة.",
+      "visualPreset": {
+        "background": "rays",
+        "palette": "mint",
+        "character": "cat",
+        "expression": "smug",
+        "sticker": "لا قاطعة",
+        "animation": "pop",
+        "layout": "center",
+        "seed": 837964
+      },
+      "effect": "zoom",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 6,
+        "reply": 5
+      },
+      "contentHash": "bb51cdcf05bc664c7e2e8ff1a9d516b68aaa6cf632e2421e6f0ce404ede38805",
+      "verified": null
+    },
+    {
       "id": "20261225-055521-relationship-344c05e7",
       "createdAt": "2026-12-25T05:55:21Z",
       "category": "relationship",
