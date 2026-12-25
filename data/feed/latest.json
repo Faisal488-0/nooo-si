@@ -1,7 +1,35 @@
 {
-  "generatedAt": "2026-12-24T19:58:05Z",
-  "total": 271,
+  "generatedAt": "2026-12-25T00:12:21Z",
+  "total": 272,
   "items": [
+    {
+      "id": "20261225-001221-friends-8d8fef6f",
+      "createdAt": "2026-12-25T00:12:21Z",
+      "category": "friends",
+      "locale": "ar",
+      "eyebrow": "صديقك يطلب",
+      "headline": "أقدر أستخدم حسابك في منصة الأفلام؟ وكنبتك؟ وثلاجتك؟",
+      "body": "لا اليوم ولا باچر، اسألني تقريبًا أبدًا.",
+      "kicker": "الأعراض الجانبية: راحة بال.",
+      "visualPreset": {
+        "background": "stripes",
+        "palette": "tomato",
+        "character": "ghost",
+        "expression": "dramatic",
+        "sticker": "أبدًا",
+        "animation": "bounce",
+        "layout": "right",
+        "seed": 931065
+      },
+      "effect": "confetti",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 10,
+        "reply": 9
+      },
+      "contentHash": "8d8fef6fb01add03dd152d0dc460bc0239af5363454138a6f30bc47821f5654e",
+      "verified": null
+    },
     {
       "id": "20261224-195805-boss-f6cea3b4",
       "createdAt": "2026-12-24T19:58:05Z",
@@ -910,34 +938,6 @@
         "reply": 12
       },
       "contentHash": "9c6045a7eca178803962add38ec140311ad57b97654f36542030316e417f611b",
-      "verified": null
-    },
-    {
-      "id": "20261217-233625-friends-10caf87c",
-      "createdAt": "2026-12-17T23:36:25Z",
-      "category": "friends",
-      "locale": "ar",
-      "eyebrow": "صديقك يطلب",
-      "headline": "خلنا نفتح مشروع، وأنت تموّل.",
-      "body": "عرض مضاد: لا، مع حضن.",
-      "kicker": "«لا» طازجة، مخبوزة هالساعة.",
-      "visualPreset": {
-        "background": "stripes",
-        "palette": "lemon",
-        "character": "cactus",
-        "expression": "angry",
-        "sticker": "لا قاطعة",
-        "animation": "bounce",
-        "layout": "left",
-        "seed": 618655
-      },
-      "effect": "confetti",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "ask": 5,
-        "reply": 14
-      },
-      "contentHash": "10caf87c01b6d66ad2291199f6aac56db4c46e0d1a45770aacbdf406e202419a",
       "verified": null
     }
   ]

@@ -2,6 +2,34 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261225-001221-friends-8d8fef6f",
+      "createdAt": "2026-12-25T00:12:21Z",
+      "category": "friends",
+      "locale": "ar",
+      "eyebrow": "صديقك يطلب",
+      "headline": "أقدر أستخدم حسابك في منصة الأفلام؟ وكنبتك؟ وثلاجتك؟",
+      "body": "لا اليوم ولا باچر، اسألني تقريبًا أبدًا.",
+      "kicker": "الأعراض الجانبية: راحة بال.",
+      "visualPreset": {
+        "background": "stripes",
+        "palette": "tomato",
+        "character": "ghost",
+        "expression": "dramatic",
+        "sticker": "أبدًا",
+        "animation": "bounce",
+        "layout": "right",
+        "seed": 931065
+      },
+      "effect": "confetti",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 10,
+        "reply": 9
+      },
+      "contentHash": "8d8fef6fb01add03dd152d0dc460bc0239af5363454138a6f30bc47821f5654e",
+      "verified": null
+    },
+    {
       "id": "20261224-195805-boss-f6cea3b4",
       "createdAt": "2026-12-24T19:58:05Z",
       "category": "boss",
