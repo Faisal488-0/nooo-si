@@ -1,7 +1,44 @@
 {
-  "generatedAt": "2026-12-26T18:03:25Z",
-  "total": 279,
+  "generatedAt": "2026-12-26T21:46:08Z",
+  "total": 280,
   "items": [
+    {
+      "id": "20261226-214608-global-d9f529fc",
+      "createdAt": "2026-12-26T21:46:08Z",
+      "category": "global",
+      "locale": "en",
+      "eyebrow": null,
+      "headline": "NO, Nepali edition",
+      "body": "Short, polite and very final.",
+      "kicker": "Handle with boundaries.",
+      "visualPreset": {
+        "background": "zigzag",
+        "palette": "mint",
+        "character": "planet",
+        "expression": "shocked",
+        "sticker": "NOPE",
+        "animation": "pulse",
+        "layout": "left",
+        "seed": 787452
+      },
+      "effect": "zoom",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "lang": 44,
+        "headline": 1,
+        "reply": 9
+      },
+      "contentHash": "d9f529fc7345e398e0775e4a49fddb1da99d02c7f59563a7078520e11f0fb85b",
+      "verified": true,
+      "lang": {
+        "id": "ne",
+        "name": "Nepali",
+        "no": "होइन",
+        "translit": "hoina",
+        "dir": "ltr",
+        "sourceUrl": "https://omniglot.com/language/phrases/yesnomaybe.htm"
+      }
+    },
     {
       "id": "20261226-180325-monday-8c71e19b",
       "createdAt": "2026-12-26T18:03:25Z",
@@ -902,43 +939,6 @@
       },
       "contentHash": "0f8e1ec83f9f61da9e70f74fb8b19bd565f777c4437723b513d301b15dd9fcbe",
       "verified": null
-    },
-    {
-      "id": "20261219-165910-global-180fc3f0",
-      "createdAt": "2026-12-19T16:59:10Z",
-      "category": "global",
-      "locale": "en",
-      "eyebrow": null,
-      "headline": "NO, Kazakh edition",
-      "body": "Ideal for refusing an extra slice of cake.",
-      "kicker": "No regrets. Just no.",
-      "visualPreset": {
-        "background": "rays",
-        "palette": "grape",
-        "character": "ufo",
-        "expression": "angry",
-        "sticker": "LOL NO",
-        "animation": "shake",
-        "layout": "left",
-        "seed": 274281
-      },
-      "effect": "rain",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "lang": 35,
-        "headline": 1,
-        "reply": 11
-      },
-      "contentHash": "180fc3f006709917e04407e1234febd6122e50bee4a455832c51fb00a90918a6",
-      "verified": true,
-      "lang": {
-        "id": "kk",
-        "name": "Kazakh",
-        "no": "Жоқ",
-        "translit": "Joq",
-        "dir": "ltr",
-        "sourceUrl": "https://berlitz.com/blog/yes-no-different-languages"
-      }
     }
   ]
 }
