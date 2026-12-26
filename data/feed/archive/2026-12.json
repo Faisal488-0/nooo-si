@@ -2,6 +2,40 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261226-054744-morse-a52ce291",
+      "createdAt": "2026-12-26T05:47:44Z",
+      "category": "morse",
+      "locale": "en",
+      "eyebrow": null,
+      "headline": "“DENIED” in Morse code",
+      "body": "Works through walls, doors and family group chats.",
+      "kicker": "No regrets. Just no.",
+      "visualPreset": {
+        "background": "space",
+        "palette": "lemon",
+        "character": "alarm",
+        "expression": "angry",
+        "sticker": "DENIED",
+        "animation": "tilt",
+        "layout": "left",
+        "seed": 564628
+      },
+      "effect": "zoom",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "phrase": 9,
+        "headline": 0,
+        "reply": 2
+      },
+      "contentHash": "a52ce291c52d191c12e168813b97acdf17cd61d5ad8f8c457abb2c44a2fe71a3",
+      "verified": null,
+      "code": {
+        "type": "morse",
+        "input": "DENIED",
+        "output": "-.. . -. .. . -.."
+      }
+    },
+    {
       "id": "20261225-235731-photo-6e987670",
       "createdAt": "2026-12-25T23:57:31Z",
       "category": "photo",

@@ -1,7 +1,41 @@
 {
-  "generatedAt": "2026-12-25T23:57:31Z",
-  "total": 276,
+  "generatedAt": "2026-12-26T05:47:44Z",
+  "total": 277,
   "items": [
+    {
+      "id": "20261226-054744-morse-a52ce291",
+      "createdAt": "2026-12-26T05:47:44Z",
+      "category": "morse",
+      "locale": "en",
+      "eyebrow": null,
+      "headline": "“DENIED” in Morse code",
+      "body": "Works through walls, doors and family group chats.",
+      "kicker": "No regrets. Just no.",
+      "visualPreset": {
+        "background": "space",
+        "palette": "lemon",
+        "character": "alarm",
+        "expression": "angry",
+        "sticker": "DENIED",
+        "animation": "tilt",
+        "layout": "left",
+        "seed": 564628
+      },
+      "effect": "zoom",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "phrase": 9,
+        "headline": 0,
+        "reply": 2
+      },
+      "contentHash": "a52ce291c52d191c12e168813b97acdf17cd61d5ad8f8c457abb2c44a2fe71a3",
+      "verified": null,
+      "code": {
+        "type": "morse",
+        "input": "DENIED",
+        "output": "-.. . -. .. . -.."
+      }
+    },
     {
       "id": "20261225-235731-photo-6e987670",
       "createdAt": "2026-12-25T23:57:31Z",
@@ -905,40 +939,6 @@
       },
       "contentHash": "e2d4929170de3be69021377643d00c343edbebdd8df0d4c39e4c214e4ed6e31b",
       "verified": null
-    },
-    {
-      "id": "20261219-011514-morse-a4257e11",
-      "createdAt": "2026-12-19T01:15:14Z",
-      "category": "morse",
-      "locale": "ar",
-      "eyebrow": null,
-      "headline": "«STILL NO» بشفرة مورس",
-      "body": "هادية ومهذبة ومستحيل تتناقش فيها.",
-      "kicker": "معتمدة من وزارة «لا».",
-      "visualPreset": {
-        "background": "burst",
-        "palette": "tomato",
-        "character": "alarm",
-        "expression": "sleepy",
-        "sticker": "انسى",
-        "animation": "pulse",
-        "layout": "center",
-        "seed": 382482
-      },
-      "effect": "stamp",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "phrase": 7,
-        "headline": 0,
-        "reply": 7
-      },
-      "contentHash": "a4257e1134099cf4b9710ebb9fda35f909b177b517271c47d62c550acdc9be1a",
-      "verified": null,
-      "code": {
-        "type": "morse",
-        "input": "STILL NO",
-        "output": "... - .. .-.. .-.. / -. ---"
-      }
     }
   ]
 }
