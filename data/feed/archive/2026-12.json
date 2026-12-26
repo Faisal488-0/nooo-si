@@ -2,6 +2,34 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261226-180325-monday-8c71e19b",
+      "createdAt": "2026-12-26T18:03:25Z",
+      "category": "monday",
+      "locale": "en",
+      "eyebrow": "Monday morning",
+      "headline": "To-do list: remember everything you left on Friday?",
+      "body": "Error: human not responding.",
+      "kicker": "Boundaries 1 — Chaos 0.",
+      "visualPreset": {
+        "background": "zigzag",
+        "palette": "bubblegum",
+        "character": "alarm",
+        "expression": "dramatic",
+        "sticker": "NOPE",
+        "animation": "tilt",
+        "layout": "right",
+        "seed": 98083
+      },
+      "effect": "stamp",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 7,
+        "reply": 7
+      },
+      "contentHash": "8c71e19b58cded62ebf3d45c7d0c277b91c4d007bc438918a43fa18caf212149",
+      "verified": null
+    },
+    {
       "id": "20261226-125641-office-3eb7acd4",
       "createdAt": "2026-12-26T12:56:41Z",
       "category": "office",
