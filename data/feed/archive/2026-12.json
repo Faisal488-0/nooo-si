@@ -2,6 +2,34 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261226-125641-office-3eb7acd4",
+      "createdAt": "2026-12-26T12:56:41Z",
+      "category": "office",
+      "locale": "en",
+      "eyebrow": "Office life",
+      "headline": "Brainstorm! There are no bad ideas.",
+      "body": "Per our policy, which I just wrote: no.",
+      "kicker": "The next NO arrives next hour.",
+      "visualPreset": {
+        "background": "rays",
+        "palette": "lime",
+        "character": "laptop",
+        "expression": "angry",
+        "sticker": "NOPE",
+        "animation": "float",
+        "layout": "center",
+        "seed": 491403
+      },
+      "effect": "rain",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 7,
+        "reply": 12
+      },
+      "contentHash": "3eb7acd44aea12c3aa3c24e6dd68aade2fce86f161f51d7234f8118af64f1e39",
+      "verified": null
+    },
+    {
       "id": "20261226-054744-morse-a52ce291",
       "createdAt": "2026-12-26T05:47:44Z",
       "category": "morse",
