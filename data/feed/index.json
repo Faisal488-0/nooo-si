@@ -1,10 +1,10 @@
 {
-  "total": 280,
+  "total": 281,
   "months": [
     {
       "month": "2026-12",
       "file": "data/feed/archive/2026-12.json",
-      "count": 56
+      "count": 57
     },
     {
       "month": "2026-11",

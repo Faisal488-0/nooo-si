@@ -2,6 +2,34 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261227-012838-boss-520bce22",
+      "createdAt": "2026-12-27T01:28:38Z",
+      "category": "boss",
+      "locale": "ar",
+      "eyebrow": "المدير يسأل",
+      "headline": "مكالمة سريعة الساعة ٥:٥٨؟",
+      "body": "فكرة حلوة، نحطها في المواقف. والمواقف مسكّرة.",
+      "kicker": "الحدود ١ — الفوضى ٠.",
+      "visualPreset": {
+        "background": "grid",
+        "palette": "cyan",
+        "character": "mug",
+        "expression": "smug",
+        "sticker": "لا.",
+        "animation": "wobble",
+        "layout": "left",
+        "seed": 804654
+      },
+      "effect": "confetti",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 1,
+        "reply": 9
+      },
+      "contentHash": "520bce2220c88a05841a8ad0b9ac22a93f4bae92cbe82b3931a15a1ef77270af",
+      "verified": null
+    },
+    {
       "id": "20261226-214608-global-d9f529fc",
       "createdAt": "2026-12-26T21:46:08Z",
       "category": "global",
