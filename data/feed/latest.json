@@ -1,7 +1,35 @@
 {
-  "generatedAt": "2026-12-27T08:46:38Z",
-  "total": 282,
+  "generatedAt": "2026-12-27T16:07:39Z",
+  "total": 283,
   "items": [
+    {
+      "id": "20261227-160739-relationship-00829e9a",
+      "createdAt": "2026-12-27T16:07:39Z",
+      "category": "relationship",
+      "locale": "ar",
+      "eyebrow": "الشريك يطلب",
+      "headline": "خلنا نشترك في إيميل واحد.",
+      "body": "جوابي لا، وحضني نعم.",
+      "kicker": "بدون ندم. بس لا.",
+      "visualPreset": {
+        "background": "burst",
+        "palette": "bubblegum",
+        "character": "cactus",
+        "expression": "dramatic",
+        "sticker": "أبدًا",
+        "animation": "pop",
+        "layout": "center",
+        "seed": 520337
+      },
+      "effect": "echo",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 8,
+        "reply": 15
+      },
+      "contentHash": "00829e9a3461a327ed7c2102bc44dbd726861137f8e0c5b10b9c2d2f8601665c",
+      "verified": null
+    },
     {
       "id": "20261227-084638-photo-d478dd7f",
       "createdAt": "2026-12-27T08:46:38Z",
@@ -910,34 +938,6 @@
         "reply": 5
       },
       "contentHash": "d9b5716cebcfb06cb73778cb75f6ead6f99bb76fec79f0ccd297ca506a46cc8d",
-      "verified": null
-    },
-    {
-      "id": "20261220-015341-relationship-0aa7f4b3",
-      "createdAt": "2026-12-20T01:53:41Z",
-      "category": "relationship",
-      "locale": "en",
-      "eyebrow": "Your partner asks",
-      "headline": "Let's share one email account.",
-      "body": "Let's talk about it — at a human hour. Answer: no.",
-      "kicker": "The next NO arrives next hour.",
-      "visualPreset": {
-        "background": "rays",
-        "palette": "cyan",
-        "character": "heart",
-        "expression": "sleepy",
-        "sticker": "NOT TODAY",
-        "animation": "wobble",
-        "layout": "left",
-        "seed": 231047
-      },
-      "effect": "none",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "ask": 8,
-        "reply": 3
-      },
-      "contentHash": "0aa7f4b3d3f2c97e14bee9dd0ad26ad1c24e0f02fcf9a50e3b6983c4c0a88966",
       "verified": null
     }
   ]
