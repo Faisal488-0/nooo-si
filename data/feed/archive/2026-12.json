@@ -2,6 +2,44 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261227-084638-photo-d478dd7f",
+      "createdAt": "2026-12-27T08:46:38Z",
+      "category": "photo",
+      "locale": "ar",
+      "eyebrow": null,
+      "headline": "الحصان حين طلبوا منه أن يسرع يوم الاثنين:",
+      "body": "القدرة الحصانية: واحد. الحماس: صفر. لا.",
+      "kicker": "«لا» طازجة، مخبوزة هالساعة.",
+      "visualPreset": {
+        "background": "space",
+        "palette": "mint",
+        "character": "printer",
+        "expression": "dramatic",
+        "sticker": "مرفوض",
+        "animation": "bounce",
+        "layout": "left",
+        "seed": 194755
+      },
+      "effect": "stamp",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "theme": 3
+      },
+      "contentHash": "d478dd7f99e8a5867673285936008b5868efeb245ece0caaa2abe1015d3008ad",
+      "verified": null,
+      "photo": {
+        "file": "data/feed/img/20261227-084638-04d0462c.jpg",
+        "sourceId": "04d0462c-48c7-414e-8ce6-c038b7aeaed7",
+        "theme": "horse",
+        "title": "Horse Armor Probably Made for Count Antonio IV Collalto (1548–1620)",
+        "creator": "",
+        "provider": "met",
+        "license": "cc0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "landingUrl": "https://www.metmuseum.org/art/collection/search/22757"
+      }
+    },
+    {
       "id": "20261227-012838-boss-520bce22",
       "createdAt": "2026-12-27T01:28:38Z",
       "category": "boss",
