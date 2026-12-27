@@ -1,7 +1,35 @@
 {
-  "generatedAt": "2026-12-27T16:07:39Z",
-  "total": 283,
+  "generatedAt": "2026-12-27T20:38:53Z",
+  "total": 284,
   "items": [
+    {
+      "id": "20261227-203853-cat-092b0ae7",
+      "createdAt": "2026-12-27T20:38:53Z",
+      "category": "cat",
+      "locale": "en",
+      "eyebrow": "Human to cat",
+      "headline": "Please don't push my phone off the table.",
+      "body": "I knocked your request off the table. Look, it's on the floor.",
+      "kicker": "No was said. Peace was restored.",
+      "visualPreset": {
+        "background": "checker",
+        "palette": "bubblegum",
+        "character": "cat",
+        "expression": "dramatic",
+        "sticker": "NOT TODAY",
+        "animation": "wobble",
+        "layout": "left",
+        "seed": 973985
+      },
+      "effect": "glitch",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 3,
+        "reply": 12
+      },
+      "contentHash": "092b0ae731293f422b793d0657b10016715a42805b8ebe80132d662b7df06a9f",
+      "verified": null
+    },
     {
       "id": "20261227-160739-relationship-00829e9a",
       "createdAt": "2026-12-27T16:07:39Z",
@@ -910,34 +938,6 @@
         "reply": 4
       },
       "contentHash": "a28a1ce3b2bc77d77849fb66f4f48f24ab7a550104b9f37152af841ea8186dcd",
-      "verified": null
-    },
-    {
-      "id": "20261220-080322-cat-d9b5716c",
-      "createdAt": "2026-12-20T08:03:22Z",
-      "category": "cat",
-      "locale": "en",
-      "eyebrow": "Human to cat",
-      "headline": "Could you be a little less dramatic?",
-      "body": "I accept your offer and immediately reject it.",
-      "kicker": "Signed, sealed, declined.",
-      "visualPreset": {
-        "background": "stripes",
-        "palette": "lime",
-        "character": "cat",
-        "expression": "unbothered",
-        "sticker": "NOOO!",
-        "animation": "float",
-        "layout": "center",
-        "seed": 257350
-      },
-      "effect": "glitch",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "ask": 11,
-        "reply": 5
-      },
-      "contentHash": "d9b5716cebcfb06cb73778cb75f6ead6f99bb76fec79f0ccd297ca506a46cc8d",
       "verified": null
     }
   ]

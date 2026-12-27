@@ -2,6 +2,34 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261227-203853-cat-092b0ae7",
+      "createdAt": "2026-12-27T20:38:53Z",
+      "category": "cat",
+      "locale": "en",
+      "eyebrow": "Human to cat",
+      "headline": "Please don't push my phone off the table.",
+      "body": "I knocked your request off the table. Look, it's on the floor.",
+      "kicker": "No was said. Peace was restored.",
+      "visualPreset": {
+        "background": "checker",
+        "palette": "bubblegum",
+        "character": "cat",
+        "expression": "dramatic",
+        "sticker": "NOT TODAY",
+        "animation": "wobble",
+        "layout": "left",
+        "seed": 973985
+      },
+      "effect": "glitch",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 3,
+        "reply": 12
+      },
+      "contentHash": "092b0ae731293f422b793d0657b10016715a42805b8ebe80132d662b7df06a9f",
+      "verified": null
+    },
+    {
       "id": "20261227-160739-relationship-00829e9a",
       "createdAt": "2026-12-27T16:07:39Z",
       "category": "relationship",
