@@ -1,7 +1,41 @@
 {
-  "generatedAt": "2026-12-28T01:01:44Z",
-  "total": 285,
+  "generatedAt": "2026-12-28T08:03:13Z",
+  "total": 286,
   "items": [
+    {
+      "id": "20261228-080313-binary-0a8a786d",
+      "createdAt": "2026-12-28T08:03:13Z",
+      "category": "binary",
+      "locale": "en",
+      "eyebrow": null,
+      "headline": "“NEGATIVE”, in pure ones and zeros",
+      "body": "Zero chance. One refusal.",
+      "kicker": "Copy. Paste. Decline.",
+      "visualPreset": {
+        "background": "dots",
+        "palette": "cyan",
+        "character": "printer",
+        "expression": "angry",
+        "sticker": "NOT TODAY",
+        "animation": "float",
+        "layout": "left",
+        "seed": 367525
+      },
+      "effect": "glitch",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "phrase": 11,
+        "headline": 2,
+        "reply": 2
+      },
+      "contentHash": "0a8a786d612eb60b5a703930bd51064fee10ae2c11f2868d6d03f1befbbbb17f",
+      "verified": null,
+      "code": {
+        "type": "binary",
+        "input": "NEGATIVE",
+        "output": "01001110 01000101 01000111 01000001 01010100 01001001 01010110 01000101"
+      }
+    },
     {
       "id": "20261228-010144-scifi-004d7f4e",
       "createdAt": "2026-12-28T01:01:44Z",
@@ -904,40 +938,6 @@
         "type": "morse",
         "input": "NO CALLS",
         "output": "-. --- / -.-. .- .-.. .-.. ..."
-      }
-    },
-    {
-      "id": "20261220-191826-binary-4b863d0e",
-      "createdAt": "2026-12-20T19:18:26Z",
-      "category": "binary",
-      "locale": "en",
-      "eyebrow": null,
-      "headline": "“NOOO”, in pure ones and zeros",
-      "body": "Compiled with zero warnings.",
-      "kicker": "Fresh NO, baked this hour.",
-      "visualPreset": {
-        "background": "rays",
-        "palette": "lime",
-        "character": "printer",
-        "expression": "unbothered",
-        "sticker": "NOT TODAY",
-        "animation": "tilt",
-        "layout": "right",
-        "seed": 790750
-      },
-      "effect": "stamp",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "phrase": 15,
-        "headline": 2,
-        "reply": 7
-      },
-      "contentHash": "4b863d0e4559ac7bdbe481424b573f3ccc6cebf4699badaa764ae39414c17ed6",
-      "verified": null,
-      "code": {
-        "type": "binary",
-        "input": "NOOO",
-        "output": "01001110 01001111 01001111 01001111"
       }
     }
   ]
