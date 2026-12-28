@@ -2,6 +2,34 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261228-010144-scifi-004d7f4e",
+      "createdAt": "2026-12-28T01:01:44Z",
+      "category": "scifi",
+      "locale": "ar",
+      "eyebrow": "إرسال وارد",
+      "headline": "بنك المجرة: قسطك يستحق بعد ٣ سنوات ضوئية.",
+      "body": "قطعت ٤ مليار كيلومتر عشان أقولها: لا.",
+      "kicker": "مستوى الرفض: أسطوري.",
+      "visualPreset": {
+        "background": "halftone",
+        "palette": "lime",
+        "character": "planet",
+        "expression": "shocked",
+        "sticker": "لا.",
+        "animation": "wobble",
+        "layout": "right",
+        "seed": 324158
+      },
+      "effect": "confetti",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 6,
+        "reply": 5
+      },
+      "contentHash": "004d7f4e24932486b2e5ca6a8f8f03dbc45863662db3368105ef7f03ca4034d5",
+      "verified": null
+    },
+    {
       "id": "20261227-203853-cat-092b0ae7",
       "createdAt": "2026-12-27T20:38:53Z",
       "category": "cat",

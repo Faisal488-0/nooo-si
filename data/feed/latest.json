@@ -1,7 +1,35 @@
 {
-  "generatedAt": "2026-12-27T20:38:53Z",
-  "total": 284,
+  "generatedAt": "2026-12-28T01:01:44Z",
+  "total": 285,
   "items": [
+    {
+      "id": "20261228-010144-scifi-004d7f4e",
+      "createdAt": "2026-12-28T01:01:44Z",
+      "category": "scifi",
+      "locale": "ar",
+      "eyebrow": "إرسال وارد",
+      "headline": "بنك المجرة: قسطك يستحق بعد ٣ سنوات ضوئية.",
+      "body": "قطعت ٤ مليار كيلومتر عشان أقولها: لا.",
+      "kicker": "مستوى الرفض: أسطوري.",
+      "visualPreset": {
+        "background": "halftone",
+        "palette": "lime",
+        "character": "planet",
+        "expression": "shocked",
+        "sticker": "لا.",
+        "animation": "wobble",
+        "layout": "right",
+        "seed": 324158
+      },
+      "effect": "confetti",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 6,
+        "reply": 5
+      },
+      "contentHash": "004d7f4e24932486b2e5ca6a8f8f03dbc45863662db3368105ef7f03ca4034d5",
+      "verified": null
+    },
     {
       "id": "20261227-203853-cat-092b0ae7",
       "createdAt": "2026-12-27T20:38:53Z",
@@ -911,34 +939,6 @@
         "input": "NOOO",
         "output": "01001110 01001111 01001111 01001111"
       }
-    },
-    {
-      "id": "20261220-142941-scifi-a28a1ce3",
-      "createdAt": "2026-12-20T14:29:41Z",
-      "category": "scifi",
-      "locale": "en",
-      "eyebrow": "Incoming transmission",
-      "headline": "Time traveler: can I borrow your weekend?",
-      "body": "NO has been sent to twelve galaxies. They agree.",
-      "kicker": "Refusal level: legendary.",
-      "visualPreset": {
-        "background": "rays",
-        "palette": "grape",
-        "character": "robot",
-        "expression": "angry",
-        "sticker": "NOT TODAY",
-        "animation": "wobble",
-        "layout": "right",
-        "seed": 278260
-      },
-      "effect": "glitch",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "ask": 4,
-        "reply": 4
-      },
-      "contentHash": "a28a1ce3b2bc77d77849fb66f4f48f24ab7a550104b9f37152af841ea8186dcd",
-      "verified": null
     }
   ]
 }
