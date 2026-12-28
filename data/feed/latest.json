@@ -1,7 +1,41 @@
 {
-  "generatedAt": "2026-12-28T08:03:13Z",
-  "total": 286,
+  "generatedAt": "2026-12-28T18:58:47Z",
+  "total": 287,
   "items": [
+    {
+      "id": "20261228-185847-morse-9036214d",
+      "createdAt": "2026-12-28T18:58:47Z",
+      "category": "morse",
+      "locale": "ar",
+      "eyebrow": null,
+      "headline": "ومّض «NO MEETINGS» بالكشاف",
+      "body": "مفاصل أصابعك تكلمت.",
+      "kicker": "معتمدة من وزارة «لا».",
+      "visualPreset": {
+        "background": "stripes",
+        "palette": "night",
+        "character": "phone",
+        "expression": "dramatic",
+        "sticker": "أبدًا",
+        "animation": "pop",
+        "layout": "left",
+        "seed": 586983
+      },
+      "effect": "stamp",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "phrase": 10,
+        "headline": 2,
+        "reply": 6
+      },
+      "contentHash": "9036214d42201371c0011693d1d25294d1518f7cac69e2a2a8c1a56727e9630f",
+      "verified": null,
+      "code": {
+        "type": "morse",
+        "input": "NO MEETINGS",
+        "output": "-. --- / -- . . - .. -. --. ..."
+      }
+    },
     {
       "id": "20261228-080313-binary-0a8a786d",
       "createdAt": "2026-12-28T08:03:13Z",
@@ -904,40 +938,6 @@
         "license": "cc0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
         "landingUrl": "https://www.metmuseum.org/art/collection/search/435"
-      }
-    },
-    {
-      "id": "20261220-232953-morse-58136430",
-      "createdAt": "2026-12-20T23:29:53Z",
-      "category": "morse",
-      "locale": "en",
-      "eyebrow": null,
-      "headline": "Blink “NO CALLS” with a flashlight",
-      "body": "Ship captains used to send this. Now you can.",
-      "kicker": "Handle with boundaries.",
-      "visualPreset": {
-        "background": "stripes",
-        "palette": "night",
-        "character": "ufo",
-        "expression": "unbothered",
-        "sticker": "HARD NO",
-        "animation": "wobble",
-        "layout": "center",
-        "seed": 870813
-      },
-      "effect": "rain",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "phrase": 12,
-        "headline": 2,
-        "reply": 4
-      },
-      "contentHash": "581364308565da70efe6643eefec7e5362821857003e7a5af2e1a401b90be487",
-      "verified": null,
-      "code": {
-        "type": "morse",
-        "input": "NO CALLS",
-        "output": "-. --- / -.-. .- .-.. .-.. ..."
       }
     }
   ]

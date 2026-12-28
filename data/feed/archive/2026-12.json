@@ -2,6 +2,40 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261228-185847-morse-9036214d",
+      "createdAt": "2026-12-28T18:58:47Z",
+      "category": "morse",
+      "locale": "ar",
+      "eyebrow": null,
+      "headline": "ومّض «NO MEETINGS» بالكشاف",
+      "body": "مفاصل أصابعك تكلمت.",
+      "kicker": "معتمدة من وزارة «لا».",
+      "visualPreset": {
+        "background": "stripes",
+        "palette": "night",
+        "character": "phone",
+        "expression": "dramatic",
+        "sticker": "أبدًا",
+        "animation": "pop",
+        "layout": "left",
+        "seed": 586983
+      },
+      "effect": "stamp",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "phrase": 10,
+        "headline": 2,
+        "reply": 6
+      },
+      "contentHash": "9036214d42201371c0011693d1d25294d1518f7cac69e2a2a8c1a56727e9630f",
+      "verified": null,
+      "code": {
+        "type": "morse",
+        "input": "NO MEETINGS",
+        "output": "-. --- / -- . . - .. -. --. ..."
+      }
+    },
+    {
       "id": "20261228-080313-binary-0a8a786d",
       "createdAt": "2026-12-28T08:03:13Z",
       "category": "binary",
