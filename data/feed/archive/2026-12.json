@@ -2,6 +2,44 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261229-022311-photo-4f36824b",
+      "createdAt": "2026-12-29T02:23:11Z",
+      "category": "photo",
+      "locale": "en",
+      "eyebrow": null,
+      "headline": "Lion asked to roar a bit quieter:",
+      "body": "NOOOO. (That was the quiet one.)",
+      "kicker": "Echo: no… no… no…",
+      "visualPreset": {
+        "background": "grid",
+        "palette": "cyan",
+        "character": "phone",
+        "expression": "sleepy",
+        "sticker": "NOOO!",
+        "animation": "wobble",
+        "layout": "center",
+        "seed": 144826
+      },
+      "effect": "confetti",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "theme": 4
+      },
+      "contentHash": "4f36824bb2c347e7c83bcfa0904e1f58d79641e2b2c64e476f40f2c9b1d69d7c",
+      "verified": null,
+      "photo": {
+        "file": "data/feed/img/20261229-022311-d4d2ec54.jpg",
+        "sourceId": "d4d2ec54-e076-4dd9-9493-2c96774ea0a8",
+        "theme": "lion",
+        "title": "Lion Amulet from a Bracelet",
+        "creator": "",
+        "provider": "met",
+        "license": "cc0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "landingUrl": "https://www.metmuseum.org/art/collection/search/555804"
+      }
+    },
+    {
       "id": "20261228-185847-morse-9036214d",
       "createdAt": "2026-12-28T18:58:47Z",
       "category": "morse",

@@ -1,7 +1,45 @@
 {
-  "generatedAt": "2026-12-28T18:58:47Z",
-  "total": 287,
+  "generatedAt": "2026-12-29T02:23:11Z",
+  "total": 288,
   "items": [
+    {
+      "id": "20261229-022311-photo-4f36824b",
+      "createdAt": "2026-12-29T02:23:11Z",
+      "category": "photo",
+      "locale": "en",
+      "eyebrow": null,
+      "headline": "Lion asked to roar a bit quieter:",
+      "body": "NOOOO. (That was the quiet one.)",
+      "kicker": "Echo: no… no… no…",
+      "visualPreset": {
+        "background": "grid",
+        "palette": "cyan",
+        "character": "phone",
+        "expression": "sleepy",
+        "sticker": "NOOO!",
+        "animation": "wobble",
+        "layout": "center",
+        "seed": 144826
+      },
+      "effect": "confetti",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "theme": 4
+      },
+      "contentHash": "4f36824bb2c347e7c83bcfa0904e1f58d79641e2b2c64e476f40f2c9b1d69d7c",
+      "verified": null,
+      "photo": {
+        "file": "data/feed/img/20261229-022311-d4d2ec54.jpg",
+        "sourceId": "d4d2ec54-e076-4dd9-9493-2c96774ea0a8",
+        "theme": "lion",
+        "title": "Lion Amulet from a Bracelet",
+        "creator": "",
+        "provider": "met",
+        "license": "cc0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "landingUrl": "https://www.metmuseum.org/art/collection/search/555804"
+      }
+    },
     {
       "id": "20261228-185847-morse-9036214d",
       "createdAt": "2026-12-28T18:58:47Z",
@@ -901,44 +939,6 @@
       },
       "contentHash": "144c4e81595f24000b891c69b440a4039bde3edb258be6cf523f0b05fb869891",
       "verified": null
-    },
-    {
-      "id": "20261221-053138-photo-353ca680",
-      "createdAt": "2026-12-21T05:31:38Z",
-      "category": "photo",
-      "locale": "ar",
-      "eyebrow": null,
-      "headline": "الدبّ حين طلبوا منه الاستيقاظ للربيع:",
-      "body": "الربيع يستطيع الانتظار. أنا في اجتماع مع وسادتي.",
-      "kicker": "مختومة ومرفوضة.",
-      "visualPreset": {
-        "background": "rays",
-        "palette": "grape",
-        "character": "printer",
-        "expression": "dramatic",
-        "sticker": "مستحيل",
-        "animation": "bounce",
-        "layout": "center",
-        "seed": 495659
-      },
-      "effect": "confetti",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "theme": 8
-      },
-      "contentHash": "353ca680b976471c7652910ace57171f0b0c4c0042166ecc0772cbca9c29e871",
-      "verified": null,
-      "photo": {
-        "file": "data/feed/img/20261221-053138-6e69d106.jpg",
-        "sourceId": "6e69d106-91ff-4a94-9877-407009a37ba1",
-        "theme": "bear",
-        "title": "Bear figure and spill holder",
-        "creator": "Parker Pottery",
-        "provider": "met",
-        "license": "cc0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "landingUrl": "https://www.metmuseum.org/art/collection/search/435"
-      }
     }
   ]
 }
