@@ -2,6 +2,34 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261229-105323-monday-4cdbb0d9",
+      "createdAt": "2026-12-29T10:53:23Z",
+      "category": "monday",
+      "locale": "ar",
+      "eyebrow": "صباح أول يوم دوام",
+      "headline": "المنبّه: الساعة ٦ الصبح. أول يوم دوام.",
+      "body": "أجّلت بداية الأسبوع لساعة «أبدًا».",
+      "kicker": "«لا» طازجة، مخبوزة هالساعة.",
+      "visualPreset": {
+        "background": "stripes",
+        "palette": "cyan",
+        "character": "mug",
+        "expression": "sleepy",
+        "sticker": "انسى",
+        "animation": "bounce",
+        "layout": "right",
+        "seed": 503429
+      },
+      "effect": "confetti",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 0,
+        "reply": 4
+      },
+      "contentHash": "4cdbb0d9090c2635f35fe32c189448980b1e786185159e9813a83d206f5d000f",
+      "verified": null
+    },
+    {
       "id": "20261229-022311-photo-4f36824b",
       "createdAt": "2026-12-29T02:23:11Z",
       "category": "photo",
