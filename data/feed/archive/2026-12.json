@@ -2,6 +2,43 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261229-184829-global-810ea700",
+      "createdAt": "2026-12-29T18:48:29Z",
+      "category": "global",
+      "locale": "ar",
+      "eyebrow": null,
+      "headline": "كيف تقول «لا» بـالرومانية",
+      "body": "قصيرة ومهذبة ونهائية جدًا.",
+      "kicker": "أرسلها لشخص يحتاجها.",
+      "visualPreset": {
+        "background": "halftone",
+        "palette": "cyan",
+        "character": "ufo",
+        "expression": "shocked",
+        "sticker": "لااا!",
+        "animation": "tilt",
+        "layout": "center",
+        "seed": 635067
+      },
+      "effect": "zoom",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "lang": 51,
+        "headline": 0,
+        "reply": 9
+      },
+      "contentHash": "810ea700a35585dcab2c225324eaa818447f07a6804b88dfdcde2bc9eadfcfc2",
+      "verified": true,
+      "lang": {
+        "id": "ro",
+        "name": "الرومانية",
+        "no": "Nu",
+        "translit": "",
+        "dir": "ltr",
+        "sourceUrl": "https://omniglot.com/language/phrases/yesnomaybe.htm"
+      }
+    },
+    {
       "id": "20261229-105323-monday-4cdbb0d9",
       "createdAt": "2026-12-29T10:53:23Z",
       "category": "monday",
