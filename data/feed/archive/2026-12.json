@@ -2,6 +2,34 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261230-160310-relationship-d0088fbe",
+      "createdAt": "2026-12-30T16:03:10Z",
+      "category": "relationship",
+      "locale": "en",
+      "eyebrow": "Your partner asks",
+      "headline": "Can you reply within four seconds?",
+      "body": "Let's keep the magic and skip the micromanaging.",
+      "kicker": "Boundaries 1 — Chaos 0.",
+      "visualPreset": {
+        "background": "space",
+        "palette": "lemon",
+        "character": "cactus",
+        "expression": "sleepy",
+        "sticker": "NOT TODAY",
+        "animation": "pop",
+        "layout": "center",
+        "seed": 364916
+      },
+      "effect": "confetti",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 7,
+        "reply": 14
+      },
+      "contentHash": "d0088fbe0b7de414d4edf4505148af0993809093e38fc4c8586f4dcbe12fc4bb",
+      "verified": null
+    },
+    {
       "id": "20261230-075257-friends-d58bba73",
       "createdAt": "2026-12-30T07:52:57Z",
       "category": "friends",
