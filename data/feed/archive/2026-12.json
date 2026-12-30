@@ -2,6 +2,34 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261230-075257-friends-d58bba73",
+      "createdAt": "2026-12-30T07:52:57Z",
+      "category": "friends",
+      "locale": "en",
+      "eyebrow": "Your friend asks",
+      "headline": "Drive me to the airport at 4 AM?",
+      "body": "No, but I'll send a very supportive emoji.",
+      "kicker": "Certified by the Department of No.",
+      "visualPreset": {
+        "background": "burst",
+        "palette": "lemon",
+        "character": "cactus",
+        "expression": "sleepy",
+        "sticker": "HARD NO",
+        "animation": "tilt",
+        "layout": "left",
+        "seed": 964172
+      },
+      "effect": "glitch",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 1,
+        "reply": 4
+      },
+      "contentHash": "d58bba73988095e7dfdc64be0f3240bcfc9a9fbaf5f38bec083311af680fd42f",
+      "verified": null
+    },
+    {
       "id": "20261230-003537-boss-e625f728",
       "createdAt": "2026-12-30T00:35:37Z",
       "category": "boss",

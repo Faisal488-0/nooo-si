@@ -1,7 +1,35 @@
 {
-  "generatedAt": "2026-12-30T00:35:37Z",
-  "total": 291,
+  "generatedAt": "2026-12-30T07:52:57Z",
+  "total": 292,
   "items": [
+    {
+      "id": "20261230-075257-friends-d58bba73",
+      "createdAt": "2026-12-30T07:52:57Z",
+      "category": "friends",
+      "locale": "en",
+      "eyebrow": "Your friend asks",
+      "headline": "Drive me to the airport at 4 AM?",
+      "body": "No, but I'll send a very supportive emoji.",
+      "kicker": "Certified by the Department of No.",
+      "visualPreset": {
+        "background": "burst",
+        "palette": "lemon",
+        "character": "cactus",
+        "expression": "sleepy",
+        "sticker": "HARD NO",
+        "animation": "tilt",
+        "layout": "left",
+        "seed": 964172
+      },
+      "effect": "glitch",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 1,
+        "reply": 4
+      },
+      "contentHash": "d58bba73988095e7dfdc64be0f3240bcfc9a9fbaf5f38bec083311af680fd42f",
+      "verified": null
+    },
     {
       "id": "20261230-003537-boss-e625f728",
       "createdAt": "2026-12-30T00:35:37Z",
@@ -910,34 +938,6 @@
         "reply": 14
       },
       "contentHash": "1e3d1dff969e566ee04640655bb5e4ff6236309e9ebe63d6660e0ef389ebabb0",
-      "verified": null
-    },
-    {
-      "id": "20261222-113020-friends-7b874d13",
-      "createdAt": "2026-12-22T11:30:20Z",
-      "category": "friends",
-      "locale": "en",
-      "eyebrow": "Your friend asks",
-      "headline": "Watch my three cats, two parrots and a lizard this week?",
-      "body": "Love the energy. Declining the itinerary.",
-      "kicker": "Copy. Paste. Decline.",
-      "visualPreset": {
-        "background": "halftone",
-        "palette": "lemon",
-        "character": "mug",
-        "expression": "shocked",
-        "sticker": "LOL NO",
-        "animation": "float",
-        "layout": "center",
-        "seed": 277919
-      },
-      "effect": "glitch",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "ask": 6,
-        "reply": 15
-      },
-      "contentHash": "7b874d13bfec0e652536662aa87eb2b4ab07ed64c6b67f6975667dd05cdef6b9",
       "verified": null
     }
   ]
