@@ -2,6 +2,34 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261230-003537-boss-e625f728",
+      "createdAt": "2026-12-30T00:35:37Z",
+      "category": "boss",
+      "locale": "en",
+      "eyebrow": "The boss asks",
+      "headline": "Can you cover your colleague's project too?",
+      "body": "My contract and I talked it over. We both said no.",
+      "kicker": "Status: NOOO delivered.",
+      "visualPreset": {
+        "background": "space",
+        "palette": "night",
+        "character": "phone",
+        "expression": "unbothered",
+        "sticker": "NOPE",
+        "animation": "float",
+        "layout": "left",
+        "seed": 903658
+      },
+      "effect": "rain",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 5,
+        "reply": 0
+      },
+      "contentHash": "e625f728bdcdb5de18dd1e10f0515e5091ab473083b6816e658c1ae57c337a7a",
+      "verified": null
+    },
+    {
       "id": "20261229-184829-global-810ea700",
       "createdAt": "2026-12-29T18:48:29Z",
       "category": "global",

@@ -1,7 +1,35 @@
 {
-  "generatedAt": "2026-12-29T18:48:29Z",
-  "total": 290,
+  "generatedAt": "2026-12-30T00:35:37Z",
+  "total": 291,
   "items": [
+    {
+      "id": "20261230-003537-boss-e625f728",
+      "createdAt": "2026-12-30T00:35:37Z",
+      "category": "boss",
+      "locale": "en",
+      "eyebrow": "The boss asks",
+      "headline": "Can you cover your colleague's project too?",
+      "body": "My contract and I talked it over. We both said no.",
+      "kicker": "Status: NOOO delivered.",
+      "visualPreset": {
+        "background": "space",
+        "palette": "night",
+        "character": "phone",
+        "expression": "unbothered",
+        "sticker": "NOPE",
+        "animation": "float",
+        "layout": "left",
+        "seed": 903658
+      },
+      "effect": "rain",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 5,
+        "reply": 0
+      },
+      "contentHash": "e625f728bdcdb5de18dd1e10f0515e5091ab473083b6816e658c1ae57c337a7a",
+      "verified": null
+    },
     {
       "id": "20261229-184829-global-810ea700",
       "createdAt": "2026-12-29T18:48:29Z",
@@ -910,34 +938,6 @@
         "reply": 15
       },
       "contentHash": "7b874d13bfec0e652536662aa87eb2b4ab07ed64c6b67f6975667dd05cdef6b9",
-      "verified": null
-    },
-    {
-      "id": "20261222-035400-boss-83b205f0",
-      "createdAt": "2026-12-22T03:54:00Z",
-      "category": "boss",
-      "locale": "ar",
-      "eyebrow": "المدير يسأل",
-      "headline": "بس شيّك على الإيميل وأنت في الإجازة.",
-      "body": "أعتذر، باحترام وبسرعة.",
-      "kicker": "مختومة ومرفوضة.",
-      "visualPreset": {
-        "background": "space",
-        "palette": "tomato",
-        "character": "boss",
-        "expression": "smug",
-        "sticker": "مو اليوم",
-        "animation": "bounce",
-        "layout": "center",
-        "seed": 153196
-      },
-      "effect": "glitch",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "ask": 2,
-        "reply": 5
-      },
-      "contentHash": "83b205f00475b84b04f07ef659eb77e176c2b8d58daf965df6d56714340c95e1",
       "verified": null
     }
   ]
