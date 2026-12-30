@@ -2,6 +2,44 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261230-220309-photo-523ffaf0",
+      "createdAt": "2026-12-30T22:03:09Z",
+      "category": "photo",
+      "locale": "ar",
+      "eyebrow": null,
+      "headline": "الديك حين طلبوا منه الهدوء يوم الأحد:",
+      "body": "الأحد غير موجود. كوكو-لا.",
+      "kicker": "قيلت «لا» وعاد السلام.",
+      "visualPreset": {
+        "background": "dots",
+        "palette": "tomato",
+        "character": "printer",
+        "expression": "angry",
+        "sticker": "انسى",
+        "animation": "float",
+        "layout": "center",
+        "seed": 129521
+      },
+      "effect": "zoom",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "theme": 5
+      },
+      "contentHash": "523ffaf037219e6d1c58bcb249430abc86dd1905d002deafa043baf03fc9ac28",
+      "verified": null,
+      "photo": {
+        "file": "data/feed/img/20261230-220309-727ab3ea.jpg",
+        "sourceId": "727ab3ea-9a3e-44f5-9042-12cb7685fda0",
+        "theme": "rooster",
+        "title": "Aquamanile in the Form of a Rooster",
+        "creator": "",
+        "provider": "met",
+        "license": "cc0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "landingUrl": "https://www.metmuseum.org/art/collection/search/469920"
+      }
+    },
+    {
       "id": "20261230-160310-relationship-d0088fbe",
       "createdAt": "2026-12-30T16:03:10Z",
       "category": "relationship",

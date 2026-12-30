@@ -1,7 +1,45 @@
 {
-  "generatedAt": "2026-12-30T16:03:10Z",
-  "total": 293,
+  "generatedAt": "2026-12-30T22:03:09Z",
+  "total": 294,
   "items": [
+    {
+      "id": "20261230-220309-photo-523ffaf0",
+      "createdAt": "2026-12-30T22:03:09Z",
+      "category": "photo",
+      "locale": "ar",
+      "eyebrow": null,
+      "headline": "الديك حين طلبوا منه الهدوء يوم الأحد:",
+      "body": "الأحد غير موجود. كوكو-لا.",
+      "kicker": "قيلت «لا» وعاد السلام.",
+      "visualPreset": {
+        "background": "dots",
+        "palette": "tomato",
+        "character": "printer",
+        "expression": "angry",
+        "sticker": "انسى",
+        "animation": "float",
+        "layout": "center",
+        "seed": 129521
+      },
+      "effect": "zoom",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "theme": 5
+      },
+      "contentHash": "523ffaf037219e6d1c58bcb249430abc86dd1905d002deafa043baf03fc9ac28",
+      "verified": null,
+      "photo": {
+        "file": "data/feed/img/20261230-220309-727ab3ea.jpg",
+        "sourceId": "727ab3ea-9a3e-44f5-9042-12cb7685fda0",
+        "theme": "rooster",
+        "title": "Aquamanile in the Form of a Rooster",
+        "creator": "",
+        "provider": "met",
+        "license": "cc0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "landingUrl": "https://www.metmuseum.org/art/collection/search/469920"
+      }
+    },
     {
       "id": "20261230-160310-relationship-d0088fbe",
       "createdAt": "2026-12-30T16:03:10Z",
@@ -901,44 +939,6 @@
       },
       "contentHash": "6c19338a0353621edba2590965e5ba6d772990340a87357ae423b9cfc91a5ddd",
       "verified": null
-    },
-    {
-      "id": "20261222-235109-photo-b3882341",
-      "createdAt": "2026-12-22T23:51:09Z",
-      "category": "photo",
-      "locale": "en",
-      "eyebrow": null,
-      "headline": "Cat reviewing your 'quick call' invite:",
-      "body": "Declined. I have a nap scheduled until 2031.",
-      "kicker": "Share this with someone who needs it.",
-      "visualPreset": {
-        "background": "zigzag",
-        "palette": "tangerine",
-        "character": "mug",
-        "expression": "unbothered",
-        "sticker": "HARD NO",
-        "animation": "pop",
-        "layout": "center",
-        "seed": 57514
-      },
-      "effect": "glitch",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "theme": 0
-      },
-      "contentHash": "b3882341ca01190526036ca1195eef46abdf5d296954afe1fdc40d05132957ee",
-      "verified": null,
-      "photo": {
-        "file": "data/feed/img/20261222-235109-b5d83da6.jpg",
-        "sourceId": "b5d83da6-b18b-49d5-95aa-95d4f9adc9d0",
-        "theme": "cat",
-        "title": "Cat amulet",
-        "creator": "",
-        "provider": "met",
-        "license": "cc0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "landingUrl": "https://www.metmuseum.org/art/collection/search/545390"
-      }
     }
   ]
 }
