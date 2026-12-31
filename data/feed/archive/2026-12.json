@@ -2,6 +2,40 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261231-104602-binary-7b26cb6a",
+      "createdAt": "2026-12-31T10:46:02Z",
+      "category": "binary",
+      "locale": "ar",
+      "eyebrow": null,
+      "headline": "«انسى» بالأصفار والآحاد",
+      "body": "صفر فرصة. واحد رفض.",
+      "kicker": "«اللا» الجاية بعد ساعة.",
+      "visualPreset": {
+        "background": "zigzag",
+        "palette": "lime",
+        "character": "toaster",
+        "expression": "angry",
+        "sticker": "مرفوض",
+        "animation": "pulse",
+        "layout": "center",
+        "seed": 639463
+      },
+      "effect": "echo",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "phrase": 8,
+        "headline": 2,
+        "reply": 2
+      },
+      "contentHash": "7b26cb6a846372ecf37a8358b2d747cd30040b13ce3994f6864c0ed6b11f4173",
+      "verified": null,
+      "code": {
+        "type": "binary",
+        "input": "انسى",
+        "output": "11011000 10100111 11011001 10000110 11011000 10110011 11011001 10001001"
+      }
+    },
+    {
       "id": "20261231-023750-scifi-06df38e8",
       "createdAt": "2026-12-31T02:37:50Z",
       "category": "scifi",

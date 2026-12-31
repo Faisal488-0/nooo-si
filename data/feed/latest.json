@@ -1,7 +1,41 @@
 {
-  "generatedAt": "2026-12-31T02:37:50Z",
-  "total": 295,
+  "generatedAt": "2026-12-31T10:46:02Z",
+  "total": 296,
   "items": [
+    {
+      "id": "20261231-104602-binary-7b26cb6a",
+      "createdAt": "2026-12-31T10:46:02Z",
+      "category": "binary",
+      "locale": "ar",
+      "eyebrow": null,
+      "headline": "«انسى» بالأصفار والآحاد",
+      "body": "صفر فرصة. واحد رفض.",
+      "kicker": "«اللا» الجاية بعد ساعة.",
+      "visualPreset": {
+        "background": "zigzag",
+        "palette": "lime",
+        "character": "toaster",
+        "expression": "angry",
+        "sticker": "مرفوض",
+        "animation": "pulse",
+        "layout": "center",
+        "seed": 639463
+      },
+      "effect": "echo",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "phrase": 8,
+        "headline": 2,
+        "reply": 2
+      },
+      "contentHash": "7b26cb6a846372ecf37a8358b2d747cd30040b13ce3994f6864c0ed6b11f4173",
+      "verified": null,
+      "code": {
+        "type": "binary",
+        "input": "انسى",
+        "output": "11011000 10100111 11011001 10000110 11011000 10110011 11011001 10001001"
+      }
+    },
     {
       "id": "20261231-023750-scifi-06df38e8",
       "createdAt": "2026-12-31T02:37:50Z",
@@ -904,40 +938,6 @@
         "type": "morse",
         "input": "NO MORE",
         "output": "-. --- / -- --- .-. ."
-      }
-    },
-    {
-      "id": "20261223-134125-binary-8d974fcd",
-      "createdAt": "2026-12-23T13:41:25Z",
-      "category": "binary",
-      "locale": "ar",
-      "eyebrow": null,
-      "headline": "كيف تقول الآلة «أبدًا»",
-      "body": "حتى الأجهزة تحترم الحدود.",
-      "kicker": "الأعراض الجانبية: راحة بال.",
-      "visualPreset": {
-        "background": "dots",
-        "palette": "lime",
-        "character": "laptop",
-        "expression": "unbothered",
-        "sticker": "أبدًا",
-        "animation": "bounce",
-        "layout": "center",
-        "seed": 36786
-      },
-      "effect": "none",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "phrase": 3,
-        "headline": 1,
-        "reply": 5
-      },
-      "contentHash": "8d974fcd36f0a8d9d701a3c492fda57065b4f1c560bd85e675845d374c7dcade",
-      "verified": null,
-      "code": {
-        "type": "binary",
-        "input": "أبدًا",
-        "output": "11011000 10100011 11011000 10101000 11011000 10101111 11011001 10001011 11011000 10100111"
       }
     }
   ]
