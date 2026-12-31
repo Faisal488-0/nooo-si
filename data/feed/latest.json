@@ -1,7 +1,41 @@
 {
-  "generatedAt": "2026-12-31T10:46:02Z",
-  "total": 296,
+  "generatedAt": "2026-12-31T18:41:26Z",
+  "total": 297,
   "items": [
+    {
+      "id": "20261231-184126-morse-c1e106bc",
+      "createdAt": "2026-12-31T18:41:26Z",
+      "category": "morse",
+      "locale": "en",
+      "eyebrow": null,
+      "headline": "Tap this on the table: “NOOO”",
+      "body": "Your knuckles have spoken.",
+      "kicker": "Boundaries 1 — Chaos 0.",
+      "visualPreset": {
+        "background": "stripes",
+        "palette": "night",
+        "character": "alarm",
+        "expression": "unbothered",
+        "sticker": "NEVER",
+        "animation": "bounce",
+        "layout": "right",
+        "seed": 946707
+      },
+      "effect": "echo",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "phrase": 11,
+        "headline": 1,
+        "reply": 6
+      },
+      "contentHash": "c1e106bc78d7be155a035e1f811baac0b1398fd9f2585f9162499a14d437a861",
+      "verified": null,
+      "code": {
+        "type": "morse",
+        "input": "NOOO",
+        "output": "-. --- --- ---"
+      }
+    },
     {
       "id": "20261231-104602-binary-7b26cb6a",
       "createdAt": "2026-12-31T10:46:02Z",
@@ -905,40 +939,6 @@
       },
       "contentHash": "255a19532d1f1594be33c1f12b2a83eaa11e73bd686b64068070e5ae434b2b6e",
       "verified": null
-    },
-    {
-      "id": "20261223-195637-morse-a2f899ce",
-      "createdAt": "2026-12-23T19:56:37Z",
-      "category": "morse",
-      "locale": "ar",
-      "eyebrow": null,
-      "headline": "انقرها على الطاولة: «NO MORE»",
-      "body": "نقطة نقطة شرطة يعني الموضوع جد.",
-      "kicker": "الحدود ١ — الفوضى ٠.",
-      "visualPreset": {
-        "background": "zigzag",
-        "palette": "mint",
-        "character": "robot",
-        "expression": "shocked",
-        "sticker": "لااا!",
-        "animation": "shake",
-        "layout": "right",
-        "seed": 514532
-      },
-      "effect": "rain",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "phrase": 14,
-        "headline": 1,
-        "reply": 0
-      },
-      "contentHash": "a2f899ce9d185be3bbe1263db6827b3638a120cdd5d9359ed648184a89ebf1e9",
-      "verified": null,
-      "code": {
-        "type": "morse",
-        "input": "NO MORE",
-        "output": "-. --- / -- --- .-. ."
-      }
     }
   ]
 }

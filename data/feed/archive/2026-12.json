@@ -2,6 +2,40 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261231-184126-morse-c1e106bc",
+      "createdAt": "2026-12-31T18:41:26Z",
+      "category": "morse",
+      "locale": "en",
+      "eyebrow": null,
+      "headline": "Tap this on the table: “NOOO”",
+      "body": "Your knuckles have spoken.",
+      "kicker": "Boundaries 1 — Chaos 0.",
+      "visualPreset": {
+        "background": "stripes",
+        "palette": "night",
+        "character": "alarm",
+        "expression": "unbothered",
+        "sticker": "NEVER",
+        "animation": "bounce",
+        "layout": "right",
+        "seed": 946707
+      },
+      "effect": "echo",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "phrase": 11,
+        "headline": 1,
+        "reply": 6
+      },
+      "contentHash": "c1e106bc78d7be155a035e1f811baac0b1398fd9f2585f9162499a14d437a861",
+      "verified": null,
+      "code": {
+        "type": "morse",
+        "input": "NOOO",
+        "output": "-. --- --- ---"
+      }
+    },
+    {
       "id": "20261231-104602-binary-7b26cb6a",
       "createdAt": "2026-12-31T10:46:02Z",
       "category": "binary",
