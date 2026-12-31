@@ -1,7 +1,35 @@
 {
-  "generatedAt": "2026-12-30T22:03:09Z",
-  "total": 294,
+  "generatedAt": "2026-12-31T02:37:50Z",
+  "total": 295,
   "items": [
+    {
+      "id": "20261231-023750-scifi-06df38e8",
+      "createdAt": "2026-12-31T02:37:50Z",
+      "category": "scifi",
+      "locale": "en",
+      "eyebrow": "Incoming transmission",
+      "headline": "Spaceship: update available. Restart now?",
+      "body": "I traveled four billion kilometers to say this: no.",
+      "kicker": "Echo: no… no… no…",
+      "visualPreset": {
+        "background": "space",
+        "palette": "night",
+        "character": "planet",
+        "expression": "shocked",
+        "sticker": "DENIED",
+        "animation": "shake",
+        "layout": "left",
+        "seed": 456855
+      },
+      "effect": "none",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 8,
+        "reply": 5
+      },
+      "contentHash": "06df38e883fd6b05be1c339c6d58eeea00a7adaf173edb1e17bfc58a90e414b7",
+      "verified": null
+    },
     {
       "id": "20261230-220309-photo-523ffaf0",
       "createdAt": "2026-12-30T22:03:09Z",
@@ -911,34 +939,6 @@
         "input": "أبدًا",
         "output": "11011000 10100011 11011000 10101000 11011000 10101111 11011001 10001011 11011000 10100111"
       }
-    },
-    {
-      "id": "20261223-055613-scifi-6c19338a",
-      "createdAt": "2026-12-23T05:56:13Z",
-      "category": "scifi",
-      "locale": "ar",
-      "eyebrow": "إرسال وارد",
-      "headline": "المحطة الأرضية: ألغِ استراحة القهوة.",
-      "body": "جاري نقل ردي إليك الآن: لااااا.",
-      "kicker": "معتمدة من قطط العالم.",
-      "visualPreset": {
-        "background": "dots",
-        "palette": "cyan",
-        "character": "ufo",
-        "expression": "unbothered",
-        "sticker": "أبدًا",
-        "animation": "pop",
-        "layout": "center",
-        "seed": 164376
-      },
-      "effect": "confetti",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "ask": 0,
-        "reply": 15
-      },
-      "contentHash": "6c19338a0353621edba2590965e5ba6d772990340a87357ae423b9cfc91a5ddd",
-      "verified": null
     }
   ]
 }

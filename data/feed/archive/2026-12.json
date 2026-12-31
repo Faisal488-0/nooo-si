@@ -2,6 +2,34 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "20261231-023750-scifi-06df38e8",
+      "createdAt": "2026-12-31T02:37:50Z",
+      "category": "scifi",
+      "locale": "en",
+      "eyebrow": "Incoming transmission",
+      "headline": "Spaceship: update available. Restart now?",
+      "body": "I traveled four billion kilometers to say this: no.",
+      "kicker": "Echo: no… no… no…",
+      "visualPreset": {
+        "background": "space",
+        "palette": "night",
+        "character": "planet",
+        "expression": "shocked",
+        "sticker": "DENIED",
+        "animation": "shake",
+        "layout": "left",
+        "seed": 456855
+      },
+      "effect": "none",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 8,
+        "reply": 5
+      },
+      "contentHash": "06df38e883fd6b05be1c339c6d58eeea00a7adaf173edb1e17bfc58a90e414b7",
+      "verified": null
+    },
+    {
       "id": "20261230-220309-photo-523ffaf0",
       "createdAt": "2026-12-30T22:03:09Z",
       "category": "photo",
