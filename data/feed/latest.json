@@ -1,7 +1,35 @@
 {
-  "generatedAt": "2026-12-31T18:41:26Z",
-  "total": 297,
+  "generatedAt": "2027-01-01T00:28:18Z",
+  "total": 298,
   "items": [
+    {
+      "id": "20270101-002818-office-7a8a9b65",
+      "createdAt": "2027-01-01T00:28:18Z",
+      "category": "office",
+      "locale": "ar",
+      "eyebrow": "حياة المكتب",
+      "headline": "اللي عنده سؤال يسوي «رد على الكل»!",
+      "body": "كتمت الصوت. وللأبد.",
+      "kicker": "معتمدة من وزارة «لا».",
+      "visualPreset": {
+        "background": "checker",
+        "palette": "lime",
+        "character": "mug",
+        "expression": "smug",
+        "sticker": "لا.",
+        "animation": "pulse",
+        "layout": "center",
+        "seed": 781309
+      },
+      "effect": "confetti",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 0,
+        "reply": 0
+      },
+      "contentHash": "7a8a9b65e0b377782c76d475c35dbc3050366233922dab78953ee3863cb350e8",
+      "verified": null
+    },
     {
       "id": "20261231-184126-morse-c1e106bc",
       "createdAt": "2026-12-31T18:41:26Z",
@@ -910,34 +938,6 @@
         "reply": 2
       },
       "contentHash": "efb07cde55fb5e26c9d26354ce610315ada699eb80a7ef44f2c113b47ff50fac",
-      "verified": null
-    },
-    {
-      "id": "20261224-001716-office-255a1953",
-      "createdAt": "2026-12-24T00:17:16Z",
-      "category": "office",
-      "locale": "ar",
-      "eyebrow": "حياة المكتب",
-      "headline": "شغّل الكاميرا لو سمحت. وابتسم أكثر.",
-      "body": "حجزت اجتماع عشان أقول لا. والاجتماع الحين.",
-      "kicker": "مختومة ومرفوضة.",
-      "visualPreset": {
-        "background": "dots",
-        "palette": "grape",
-        "character": "laptop",
-        "expression": "shocked",
-        "sticker": "مرفوض",
-        "animation": "tilt",
-        "layout": "right",
-        "seed": 723495
-      },
-      "effect": "stamp",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "ask": 10,
-        "reply": 1
-      },
-      "contentHash": "255a19532d1f1594be33c1f12b2a83eaa11e73bd686b64068070e5ae434b2b6e",
       "verified": null
     }
   ]

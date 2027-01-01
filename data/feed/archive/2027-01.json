@@ -1,0 +1,33 @@
+{
+  "month": "2027-01",
+  "items": [
+    {
+      "id": "20270101-002818-office-7a8a9b65",
+      "createdAt": "2027-01-01T00:28:18Z",
+      "category": "office",
+      "locale": "ar",
+      "eyebrow": "حياة المكتب",
+      "headline": "اللي عنده سؤال يسوي «رد على الكل»!",
+      "body": "كتمت الصوت. وللأبد.",
+      "kicker": "معتمدة من وزارة «لا».",
+      "visualPreset": {
+        "background": "checker",
+        "palette": "lime",
+        "character": "mug",
+        "expression": "smug",
+        "sticker": "لا.",
+        "animation": "pulse",
+        "layout": "center",
+        "seed": 781309
+      },
+      "effect": "confetti",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 0,
+        "reply": 0
+      },
+      "contentHash": "7a8a9b65e0b377782c76d475c35dbc3050366233922dab78953ee3863cb350e8",
+      "verified": null
+    }
+  ]
+}
