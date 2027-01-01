@@ -1,7 +1,45 @@
 {
-  "generatedAt": "2027-01-01T08:12:08Z",
-  "total": 299,
+  "generatedAt": "2027-01-01T16:39:05Z",
+  "total": 300,
   "items": [
+    {
+      "id": "20270101-163905-photo-3740abcf",
+      "createdAt": "2027-01-01T16:39:05Z",
+      "category": "photo",
+      "locale": "en",
+      "eyebrow": null,
+      "headline": "Monkey when the boss says 'do it by hand':",
+      "body": "I'm doing it by foot. Still no.",
+      "kicker": "No regrets. Just no.",
+      "visualPreset": {
+        "background": "stripes",
+        "palette": "grape",
+        "character": "phone",
+        "expression": "dramatic",
+        "sticker": "NOT TODAY",
+        "animation": "pulse",
+        "layout": "center",
+        "seed": 89817
+      },
+      "effect": "rain",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "theme": 6
+      },
+      "contentHash": "3740abcff2c1761fed5ed7572c74a6bb5cf89420e82fa0f9f0b719cffea51cd3",
+      "verified": null,
+      "photo": {
+        "file": "data/feed/img/20270101-163905-2bcabc9b.jpg",
+        "sourceId": "2bcabc9b-acc8-4f55-9e9d-16b6454a9571",
+        "theme": "monkey",
+        "title": "Fragment of a Monkey",
+        "creator": "",
+        "provider": "met",
+        "license": "cc0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "landingUrl": "https://www.metmuseum.org/art/collection/search/39949"
+      }
+    },
     {
       "id": "20270101-081208-monday-2730339e",
       "createdAt": "2027-01-01T08:12:08Z",
@@ -901,44 +939,6 @@
       },
       "contentHash": "f6cea3b44555bcfa2f06591ee327789d64eb79043e1886aba2be95ef6e80cae0",
       "verified": null
-    },
-    {
-      "id": "20261224-135251-photo-1ffa095c",
-      "createdAt": "2026-12-24T13:52:51Z",
-      "category": "photo",
-      "locale": "ar",
-      "eyebrow": null,
-      "headline": "الكلب حين طُلب منه ألا ينبح على ساعي البريد:",
-      "body": "هذه وظيفتي. لا.",
-      "kicker": "«اللا» الجاية بعد ساعة.",
-      "visualPreset": {
-        "background": "burst",
-        "palette": "cyan",
-        "character": "phone",
-        "expression": "dramatic",
-        "sticker": "أبدًا",
-        "animation": "pop",
-        "layout": "center",
-        "seed": 362860
-      },
-      "effect": "rain",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "theme": 1
-      },
-      "contentHash": "1ffa095c0a847eda1309ca692d71b8b3e20c95edee78b51654eeba5e46559ef1",
-      "verified": null,
-      "photo": {
-        "file": "data/feed/img/20261224-135251-50cdbc14.jpg",
-        "sourceId": "50cdbc14-ad0f-4093-938a-7364dc4076a8",
-        "theme": "dog",
-        "title": "Mechanical Dog",
-        "creator": "",
-        "provider": "met",
-        "license": "cc0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "landingUrl": "https://www.metmuseum.org/art/collection/search/544519"
-      }
     }
   ]
 }
