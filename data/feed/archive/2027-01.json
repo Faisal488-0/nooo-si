@@ -2,6 +2,34 @@
   "month": "2027-01",
   "items": [
     {
+      "id": "20270101-224236-boss-d5deccc6",
+      "createdAt": "2027-01-01T22:42:36Z",
+      "category": "boss",
+      "locale": "ar",
+      "eyebrow": "المدير يسأل",
+      "headline": "خلنا نسوي اجتماع سريع يوم السبت.",
+      "body": "خلني أشيك التقويم… مكتوب «لا» بخط عريض.",
+      "kicker": "أرسلها لشخص يحتاجها.",
+      "visualPreset": {
+        "background": "grid",
+        "palette": "cyan",
+        "character": "boss",
+        "expression": "shocked",
+        "sticker": "مرفوض",
+        "animation": "pop",
+        "layout": "left",
+        "seed": 268816
+      },
+      "effect": "zoom",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 4,
+        "reply": 4
+      },
+      "contentHash": "d5deccc6303615c456cdf6181732ed9479e424683d31c1ef763b6981dd72d281",
+      "verified": null
+    },
+    {
       "id": "20270101-163905-photo-3740abcf",
       "createdAt": "2027-01-01T16:39:05Z",
       "category": "photo",
