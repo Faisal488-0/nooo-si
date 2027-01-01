@@ -2,6 +2,34 @@
   "month": "2027-01",
   "items": [
     {
+      "id": "20270101-081208-monday-2730339e",
+      "createdAt": "2027-01-01T08:12:08Z",
+      "category": "monday",
+      "locale": "en",
+      "eyebrow": "Monday morning",
+      "headline": "Gym app: your weekly streak starts now!",
+      "body": "Rescheduling Monday to never o'clock.",
+      "kicker": "Approved by cats everywhere.",
+      "visualPreset": {
+        "background": "space",
+        "palette": "lime",
+        "character": "bed",
+        "expression": "shocked",
+        "sticker": "NO.",
+        "animation": "pulse",
+        "layout": "left",
+        "seed": 87965
+      },
+      "effect": "none",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 10,
+        "reply": 4
+      },
+      "contentHash": "2730339ef18f4a71be9a43c0878ab8046197641df147d251e9bf45a644ea70fc",
+      "verified": null
+    },
+    {
       "id": "20270101-002818-office-7a8a9b65",
       "createdAt": "2027-01-01T00:28:18Z",
       "category": "office",

@@ -1,7 +1,35 @@
 {
-  "generatedAt": "2027-01-01T00:28:18Z",
-  "total": 298,
+  "generatedAt": "2027-01-01T08:12:08Z",
+  "total": 299,
   "items": [
+    {
+      "id": "20270101-081208-monday-2730339e",
+      "createdAt": "2027-01-01T08:12:08Z",
+      "category": "monday",
+      "locale": "en",
+      "eyebrow": "Monday morning",
+      "headline": "Gym app: your weekly streak starts now!",
+      "body": "Rescheduling Monday to never o'clock.",
+      "kicker": "Approved by cats everywhere.",
+      "visualPreset": {
+        "background": "space",
+        "palette": "lime",
+        "character": "bed",
+        "expression": "shocked",
+        "sticker": "NO.",
+        "animation": "pulse",
+        "layout": "left",
+        "seed": 87965
+      },
+      "effect": "none",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 10,
+        "reply": 4
+      },
+      "contentHash": "2730339ef18f4a71be9a43c0878ab8046197641df147d251e9bf45a644ea70fc",
+      "verified": null
+    },
     {
       "id": "20270101-002818-office-7a8a9b65",
       "createdAt": "2027-01-01T00:28:18Z",
@@ -911,34 +939,6 @@
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
         "landingUrl": "https://www.metmuseum.org/art/collection/search/544519"
       }
-    },
-    {
-      "id": "20261224-061431-monday-efb07cde",
-      "createdAt": "2026-12-24T06:14:31Z",
-      "category": "monday",
-      "locale": "ar",
-      "eyebrow": "صباح أول يوم دوام",
-      "headline": "مكينة القهوة: خارج الخدمة.",
-      "body": "انسحبت من أول يوم. نشوفكم ثاني يوم.",
-      "kicker": "«لا» طازجة، مخبوزة هالساعة.",
-      "visualPreset": {
-        "background": "checker",
-        "palette": "tangerine",
-        "character": "mug",
-        "expression": "smug",
-        "sticker": "لا.",
-        "animation": "tilt",
-        "layout": "center",
-        "seed": 98562
-      },
-      "effect": "stamp",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "ask": 3,
-        "reply": 2
-      },
-      "contentHash": "efb07cde55fb5e26c9d26354ce610315ada699eb80a7ef44f2c113b47ff50fac",
-      "verified": null
     }
   ]
 }
