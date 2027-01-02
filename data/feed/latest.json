@@ -1,7 +1,35 @@
 {
-  "generatedAt": "2027-01-01T22:42:36Z",
-  "total": 301,
+  "generatedAt": "2027-01-02T03:26:08Z",
+  "total": 302,
   "items": [
+    {
+      "id": "20270102-032608-friends-6b51eeb7",
+      "createdAt": "2027-01-02T03:26:08Z",
+      "category": "friends",
+      "locale": "ar",
+      "eyebrow": "صديقك يطلب",
+      "headline": "قيّم قصتي الجديدة. بصراحة. لا، بصراحة أكثر.",
+      "body": "لا وألف لا يا غالي.",
+      "kicker": "أرسلها لشخص يحتاجها.",
+      "visualPreset": {
+        "background": "zigzag",
+        "palette": "lime",
+        "character": "cactus",
+        "expression": "shocked",
+        "sticker": "انسى",
+        "animation": "wobble",
+        "layout": "left",
+        "seed": 770794
+      },
+      "effect": "rain",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 7,
+        "reply": 6
+      },
+      "contentHash": "6b51eeb7c7448f619a58bea7c40b10f2b88d2d29e504fd083181fc47fb924cda",
+      "verified": null
+    },
     {
       "id": "20270101-224236-boss-d5deccc6",
       "createdAt": "2027-01-01T22:42:36Z",
@@ -910,34 +938,6 @@
         "reply": 1
       },
       "contentHash": "344c05e75ffa7e54bc800a99ed2303f79fafc9a9ee33d78509355b8c497f7583",
-      "verified": null
-    },
-    {
-      "id": "20261225-001221-friends-8d8fef6f",
-      "createdAt": "2026-12-25T00:12:21Z",
-      "category": "friends",
-      "locale": "ar",
-      "eyebrow": "صديقك يطلب",
-      "headline": "أقدر أستخدم حسابك في منصة الأفلام؟ وكنبتك؟ وثلاجتك؟",
-      "body": "لا اليوم ولا باچر، اسألني تقريبًا أبدًا.",
-      "kicker": "الأعراض الجانبية: راحة بال.",
-      "visualPreset": {
-        "background": "stripes",
-        "palette": "tomato",
-        "character": "ghost",
-        "expression": "dramatic",
-        "sticker": "أبدًا",
-        "animation": "bounce",
-        "layout": "right",
-        "seed": 931065
-      },
-      "effect": "confetti",
-      "sourceType": "template-engine-v1",
-      "templateRefs": {
-        "ask": 10,
-        "reply": 9
-      },
-      "contentHash": "8d8fef6fb01add03dd152d0dc460bc0239af5363454138a6f30bc47821f5654e",
       "verified": null
     }
   ]
