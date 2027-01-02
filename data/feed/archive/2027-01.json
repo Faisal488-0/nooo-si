@@ -2,6 +2,34 @@
   "month": "2027-01",
   "items": [
     {
+      "id": "20270102-112522-relationship-5b50a738",
+      "createdAt": "2027-01-02T11:25:22Z",
+      "category": "relationship",
+      "locale": "ar",
+      "eyebrow": "الشريك يطلب",
+      "headline": "خلنا نسكن مع بعض. من باچر.",
+      "body": "إحنا فريق. وقرار الفريق: لا.",
+      "kicker": "الحالة: تم تسليم «اللا».",
+      "visualPreset": {
+        "background": "stripes",
+        "palette": "tomato",
+        "character": "phone",
+        "expression": "shocked",
+        "sticker": "لا قاطعة",
+        "animation": "shake",
+        "layout": "center",
+        "seed": 138474
+      },
+      "effect": "zoom",
+      "sourceType": "template-engine-v1",
+      "templateRefs": {
+        "ask": 1,
+        "reply": 8
+      },
+      "contentHash": "5b50a738c10cf1bf253803c69bda3681633d42343ab7397e9a54d35730edb5f7",
+      "verified": null
+    },
+    {
       "id": "20270102-032608-friends-6b51eeb7",
       "createdAt": "2027-01-02T03:26:08Z",
       "category": "friends",
